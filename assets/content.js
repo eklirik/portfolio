@@ -15,7 +15,10 @@ window.CONTENT = {
   anatomy: {
     demo: 'anatomy-demo/',
     gumroad: 'https://eklirix.gumroad.com/l/muscle-anatomy-3d',
+    itch: 'https://eklirik.itch.io/muscle-anatomy-3d',
     artstation: '',
+    // отдельная страница модели для поисковиков (RU / EN)
+    page: { ru: 'anatomy/', en: 'anatomy/en/' },
   },
 
   // Музыкальные YouTube-каналы
@@ -108,6 +111,7 @@ window.CONTENT = {
       anat_buy_gumroad: 'Купить на Gumroad', anat_buy_artstation: 'ArtStation',
       anat_soon: 'Скоро в продаже на Gumroad и ArtStation', anat_ask: 'Задать вопрос',
       anat_vid_ru: 'Видеообзор на русском', anat_vid_en: 'Видеообзор на английском',
+      anat_buy_itch: 'Купить на itch.io', anat_more: 'Подробнее о модели, цены и форматы →',
       hero_kicker: 'Студия цифрового контента',
       hero_title: 'Видео, 3D,<br><em>бренды</em> и&nbsp;игры',
       hero_text: 'Снимаем без съёмок ролики для застройщиков и отелей, делаем 3D-персонажей, фирменные стили, игры для Roblox и музыку. Каждую работу можно открыть и рассмотреть крупно.',
@@ -138,6 +142,8 @@ window.CONTENT = {
       contact_t: 'Есть задача?<br>Давайте обсудим', contact_d: 'Ролик для застройщика, персонаж для игры, логотип, фирменный стиль или целая игра в Roblox. Напишите, что нужно, и мы предложим решение.',
       contact_tg: 'Наш Telegram-канал', contact_mail: 'Написать на почту',
       footer: 'Все работы на сайте сделаны студией EKLIRIK.',
+      stat_day: 'сегодня', stat_month: 'за месяц', stat_year: 'за год',
+      stat_title: 'Посетители сайта по данным Яндекс Метрики, обновлено',
       more: 'Подробнее', open: 'Открыть', soon: 'Скоро',
       anims: 'анимаций', styles: 'стиля', bones: 'костей',
       m_included: 'В комплекте', m_anims: 'Анимации', m_features: 'Особенности', m_role: 'Что мы сделали',
@@ -175,6 +181,7 @@ window.CONTENT = {
       anat_buy_gumroad: 'Buy on Gumroad', anat_buy_artstation: 'ArtStation',
       anat_soon: 'Coming soon to Gumroad and ArtStation', anat_ask: 'Ask a question',
       anat_vid_ru: 'Video tour in Russian', anat_vid_en: 'Video tour in English',
+      anat_buy_itch: 'Buy on itch.io', anat_more: 'Full details, prices and formats →',
       hero_kicker: 'Digital content studio',
       hero_title: 'Video, 3D,<br><em>brands</em> &amp;&nbsp;games',
       hero_text: 'We make videos for developers and hotels without a film crew, plus 3D characters, brand identities, Roblox games, and music. Open any project to see it up close.',
@@ -205,6 +212,8 @@ window.CONTENT = {
       contact_t: 'Have a project?<br>Let’s talk', contact_d: 'A video for a developer, a game character, a logo, a brand identity or a whole Roblox game. Tell us what you need and we will suggest a solution.',
       contact_tg: 'Our Telegram channel', contact_mail: 'Send an email',
       footer: 'All work on this site was made by EKLIRIK studio.',
+      stat_day: 'today', stat_month: 'this month', stat_year: 'this year',
+      stat_title: 'Site visitors (Yandex Metrica), updated',
       more: 'Details', open: 'Open', soon: 'Coming soon',
       anims: 'animations', styles: 'styles', bones: 'bones',
       m_included: 'What’s included', m_anims: 'Animations', m_features: 'Features', m_role: 'What we did',

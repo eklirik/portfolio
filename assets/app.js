@@ -17,6 +17,8 @@
     if (q === 'ru' || q === 'en') return q;
     const s = store.get('lang');
     if (s === 'ru' || s === 'en') return s;
+    // поисковые роботы видят корень сайта по-русски (английская версия — по адресу ?lang=en)
+    if (/bot|crawl|spider|slurp|lighthouse|yandex|google/i.test(navigator.userAgent || '')) return 'ru';
     return (navigator.language || 'ru').toLowerCase().startsWith('ru') ? 'ru' : 'en';
   })();
   const t = (k) => C.ui[lang][k] ?? C.ui.ru[k] ?? k;
@@ -58,7 +60,13 @@
   // ---------- статичные тексты ----------
   function applyStatic() {
     document.documentElement.lang = lang;
-    document.title = lang === 'ru' ? 'EKLIRIK — видео, 3D, брендинг, игры' : 'EKLIRIK — video, 3D, branding, games';
+    document.title = lang === 'ru'
+      ? 'EKLIRIK — 3D-модели, анатомия мышц 3D, видео, брендинг и игры Roblox'
+      : 'EKLIRIK — 3D models, muscle anatomy 3D, video, branding and Roblox games';
+    const md = document.querySelector('meta[name="description"]');
+    if (md) md.content = lang === 'ru'
+      ? 'Студия EKLIRIK: 3D-модель анатомии мышц человека с интерактивным атласом, 3D-персонажи для игр и Roblox, видео для застройщиков и отелей, логотипы и фирменный стиль, музыка.'
+      : 'EKLIRIK studio: a human muscle anatomy 3D model with an interactive atlas, 3D characters for games and Roblox, videos for developers and hotels, logos, brand identities and music.';
     $$('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     $$('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
     $$('[data-i18n-title]').forEach((el) => { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); });
@@ -230,6 +238,9 @@
     $('#anatShotImg').src = `media/anatomy/demo_${lang}.jpg`;
     let html = `<a class="btn btn--accent" href="${esc(demo)}" target="_blank" rel="noopener">${esc(t('anat_demo_btn'))}</a>`;
     if (A.gumroad) html += `<a class="btn btn--ghost" href="${esc(A.gumroad)}" target="_blank" rel="noopener">${esc(t('anat_buy_gumroad'))}</a>`;
+    if (A.itch) html += `<a class="btn btn--ghost" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
+    const more = $('#anatMore');
+    if (more && A.page) more.href = A.page[lang] || A.page.ru;
     if (A.artstation) html += `<a class="btn btn--ghost" href="${esc(A.artstation)}" target="_blank" rel="noopener">${esc(t('anat_buy_artstation'))}</a>`;
     if (!A.gumroad && !A.artstation) {
       html += `<a class="btn btn--ghost" href="#contact">${esc(t('anat_ask'))}</a><p class="anat__soon">${esc(t('anat_soon'))}</p>`;
@@ -274,6 +285,36 @@
     els.forEach((e) => revealObs.observe(e));
   }
 
+  // ---------- посещаемость: сегодня / за месяц / за год (Яндекс Метрика, посетители) ----------
+  // assets/stats.json обновляет задача GitHub Actions (.github/workflows/metrika-stats.yml); свежий файл берём
+  // прямо из репозитория (без пересборки сайта), запасной — копия на сайте
+  let statsData = null;
+  const STATS_URLS = ['https://raw.githubusercontent.com/eklirik/portfolio/main/assets/stats.json', 'assets/stats.json'];
+  function paintStats() {
+    const box = $('#siteStats');
+    if (!box || !statsData) return;
+    const nf = new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-US');
+    ['day', 'month', 'year'].forEach((k) => {
+      const b = box.querySelector(`[data-k="${k}"] b`);
+      if (b && typeof statsData[k] === 'number') b.textContent = nf.format(statsData[k]);
+    });
+    if (statsData.updated) {
+      const d = new Date(statsData.updated);
+      box.title = t('stat_title') + ' — ' + d.toLocaleString(lang === 'ru' ? 'ru-RU' : 'en-US', { dateStyle: 'medium', timeStyle: 'short' });
+    }
+  }
+  function renderStats() {
+    if (statsData) { paintStats(); return; }
+    const tryUrl = (i) => {
+      if (i >= STATS_URLS.length) return;
+      fetch(STATS_URLS[i] + '?t=' + Date.now(), { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((j) => { statsData = j; paintStats(); })
+        .catch(() => tryUrl(i + 1));
+    };
+    tryUrl(0);
+  }
+
   function renderAll() {
     applyStatic();
     renderReels();
@@ -283,6 +324,7 @@
     renderMusic();
     renderAnatomy();
     renderContacts();
+    renderStats();
     watchReveal();
     if (modalState.wi >= 0 && !modal.hidden) openWork(modalState.wi, modalState.si, false);
   }
