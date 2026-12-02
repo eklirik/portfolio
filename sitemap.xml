@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://eklirik.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/?lang=en"/>
+  </url>
+  <url><loc>https://eklirik.com/?lang=en</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/?lang=en"/>
+  </url>
+  <url><loc>https://eklirik.com/anatomy/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/anatomy/en/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/anatomy-demo/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority>
+  </url>
+</urlset>
