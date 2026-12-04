@@ -206,7 +206,30 @@ const fail = (msg) => { $('loadtxt').textContent = msg; $('loadbar').parentEleme
 let data;
 // data.json is revalidated on every load; model.glb carries the export stamp (data.build), so a new export is never
 // shown with an old cached model
-try { data = await (await fetch('data.json', { cache: 'no-cache' })).json(); } catch (e) { fail(t('loadFail')); throw e; }
+// protected demo (ANATOMY/tools/protect_demo.py): data + model come as one scrambled blob in parts
+let PACKED;
+try {
+  const parts = ["m0.bin", "m1.bin", "m2.bin"], size = 20760364, u8 = new Uint8Array(size);
+  let got = 0;
+  for (const p of parts) {
+    const r = await fetch(p + '?b=pc5e1c545');
+    if (!r.ok) throw new Error(p + ' ' + r.status);
+    const rd = r.body.getReader();
+    for (;;) {
+      const { done, value } = await rd.read();
+      if (done) break;
+      u8.set(value, got); got += value.length;
+      $('loadbar').style.width = (100 * got / size).toFixed(0) + '%';
+      $('loadtxt').textContent = t('loadingPct', Math.round(100 * got / size));
+    }
+  }
+  const w = new Uint32Array(u8.buffer);
+  let x = 1103268851;
+  for (let i = 0; i < w.length; i++) { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; x >>>= 0; w[i] ^= x; }
+  const dl = w[0], gl = w[1], off = 8 + dl + ((4 - (dl % 4)) % 4);
+  PACKED = { data: JSON.parse(new TextDecoder().decode(u8.subarray(8, 8 + dl))), glb: u8.buffer.slice(off, off + gl) };
+  data = PACKED.data;
+} catch (e) { fail(t('loadFail')); throw e; }
 if (data.demo) { DEMO = data.demo; applyStatic(); }
 const nm = (id) => { const r = data.muscles[id] || {}; return (lang === 'en' ? r.en : r.ru) || id; };
 const groupById = Object.fromEntries(data.groups.map((g) => [g.id, g]));
@@ -361,35 +384,9 @@ const loadProgress = (loaded, total) => {
   $('loadbar').style.width = (100 * loaded / total).toFixed(0) + '%';
   $('loadtxt').textContent = t('loadingPct', Math.round(100 * loaded / total));
 };
-// demo: the model comes in parts, XOR-scrambled with a fixed key stream (xorshift32), so the files are not a ready .glb
-async function loadDemoModel(dm) {
-  const buf = new Uint8Array(dm.size);
-  let got = 0;
-  for (const p of dm.parts) {
-    const r = await fetch(p + (data.build ? '?b=' + encodeURIComponent(data.build) : ''));
-    if (!r.ok) throw new Error(p + ' ' + r.status);
-    const rd = r.body.getReader();
-    for (;;) {
-      const { done, value } = await rd.read();
-      if (done) break;
-      buf.set(value, got); got += value.length;
-      loadProgress(got, dm.size);
-    }
-  }
-  const key = new Uint32Array(1024);
-  let x = dm.seed >>> 0;
-  for (let i = 0; i < 1024; i++) { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; key[i] = x; }
-  const w = new Uint32Array(buf.buffer);
-  for (let i = 0; i < w.length; i++) w[i] ^= key[i & 1023];
-  return buf.buffer.slice(0, dm.len);
-}
-try {
-  if (DEMO?.model) gltf = await loader.parseAsync(await loadDemoModel(DEMO.model), './');
-  else {
-    gltf = await loader.loadAsync('model.glb' + (data.build ? '?b=' + encodeURIComponent(data.build) : ''),
-      (ev) => loadProgress(ev.loaded, ev.total));
-  }
-} catch (e) { fail(t(DEMO ? 'demoLoadFail' : 'loadFail')); throw e; }
+try { gltf = await loader.parseAsync(PACKED.glb, './'); } catch (e) { fail(t('demoLoadFail')); throw e; }
+PACKED.glb = null;
+if (data.alias) gltf.scene.traverse((o) => { if (data.alias[o.name]) o.name = data.alias[o.name]; });
 const root = gltf.scene;
 scene.add(root);
 $('loading').remove();
@@ -1331,10 +1328,10 @@ buildTree();
 buildExList();
 renderCard();
 refresh();
-window.__viewer = { scene, root, camera, controls, muscles, S, selectId, selectGroup, selectExercise, refresh, focusOn,
+void ({ scene, root, camera, controls, muscles, S, selectId, selectGroup, selectExercise, refresh, focusOn,
   setTab, get hovered() { return hovered; }, get cur() { return cur; }, LEFT_X, boneItems, setLang, outwardOf,
   viewDirFor, byId, selectFace, face, treadmill,     // for checks
-  resetCard() { cardState = null; renderCard(); } };  // 2026-11-18: the promo recorder (tools/record_viewer.py)
+  resetCard() { cardState = null; renderCard(); } });  // 2026-11-18: the promo recorder (tools/record_viewer.py)
 const clock = new THREE.Clock();
 let pickTimer = 0;
 renderer.setAnimationLoop(() => {
