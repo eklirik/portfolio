@@ -360,6 +360,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 #pro3d .head__text { justify-self: start; max-width: 680px; margin-top: 12px; }
 .nw { white-space: nowrap; }
 .anat__head { margin-bottom: 28px; }
+.anat--next { margin-top: 72px; padding-top: 56px; border-top: 1px solid rgba(255, 255, 255, .1); }
 .anat__num {
   display: inline-block; padding: 5px 11px; border-radius: 99px; border: 1px solid rgba(255, 106, 43, .5); color: var(--accent-2);
   font: 700 11px/1.3 var(--text); letter-spacing: .12em; text-transform: uppercase;

@@ -20,6 +20,11 @@ window.CONTENT = {
     // отдельная страница модели для поисковиков (RU / EN)
     page: { ru: 'anatomy/', en: 'anatomy/en/' },
   },
+  // 3D: внутренние органы (Internal Organs 3D)
+  organs: {
+    demo: 'organs-demo/',
+    itch: 'https://eklirik.itch.io/internal-organs-3d',
+  },
 
   // Музыкальные YouTube-каналы
   music: [
@@ -112,6 +117,21 @@ window.CONTENT = {
       anat_soon: 'Скоро в продаже на Gumroad и ArtStation', anat_ask: 'Задать вопрос',
       anat_vid_ru: 'Видеообзор на русском', anat_vid_en: 'Видеообзор на английском',
       anat_buy_itch: 'Купить на itch.io', anat_more: 'Подробнее о модели, цены и форматы →',
+      org_num: 'Модель 02',
+      org_t: 'Внутренние органы человека в 3D',
+      org_d: '3D-модель внутренних органов взрослого мужчины для учёбы, медицины и 3D-графики: каждый орган — отдельный объект с названием. Файлы для Blender, Unity и Unreal и интерактивный атлас без интернета.',
+      org_feats: [
+        '106 объектов: пищеварительная, дыхательная, мочевыделительная, эндокринная и половая системы, селезёнка, тимус',
+        'Названия на русском, английском и латыни у каждого объекта',
+        'Карточка органа: положение по позвонкам и рёбрам, размер и объём, кровоснабжение, функция, частые болезни',
+        'Печень по 8 сегментам Куино, лёгкие — 5 долей и 20 бронхолёгочных сегментов',
+        '«Где болит»: карта тела, местная и отражённая боль',
+        '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX — около 830 000 граней',
+        'Таблицы органов и зон боли (CSV / JSON)',
+        'Тот же масштаб, что у модели мышц: обе кладутся в одну сцену',
+      ],
+      org_demo_d: 'Прямо в браузере: все 106 органов, системы, сегменты печени и лёгких. Карточки — для 12 органов, «Где болит» — для трёх областей; остальное, викторина и срезы — в полной версии.',
+      org_buy: 'Купить на itch.io',
       hero_kicker: 'Студия цифрового контента',
       hero_title: 'Видео, 3D,<br><em>бренды</em> и&nbsp;игры',
       hero_text: 'Снимаем без съёмок ролики для застройщиков и отелей, делаем 3D-персонажей, фирменные стили, игры для Roblox и музыку. Каждую работу можно открыть и рассмотреть крупно.',
@@ -185,6 +205,21 @@ window.CONTENT = {
       anat_soon: 'Coming soon to Gumroad and ArtStation', anat_ask: 'Ask a question',
       anat_vid_ru: 'Video tour in Russian', anat_vid_en: 'Video tour in English',
       anat_buy_itch: 'Buy on itch.io', anat_more: 'Full details, prices and formats →',
+      org_num: 'Model 02',
+      org_t: 'Human internal organs in 3D',
+      org_d: 'A 3D model of the internal organs of an adult male for study, medicine and 3D graphics: every organ is a separate, named object. Files for Blender, Unity and Unreal plus an interactive offline atlas.',
+      org_feats: [
+        '106 objects: digestive, respiratory, urinary, endocrine and reproductive systems, spleen, thymus',
+        'English, Russian and Latin names for every object',
+        'Organ cards: vertebral and rib levels, size and volume, blood supply, function, common diseases',
+        'Liver in 8 Couinaud segments, lungs in 5 lobes and 20 bronchopulmonary segments',
+        '“Where it hurts”: a body map with local and referred pain',
+        '3D model for Blender, Unity and Unreal: .blend, GLB, FBX — about 830,000 faces',
+        'Organ and pain-zone tables (CSV / JSON)',
+        'Same scale as the muscle model: both drop into one scene',
+      ],
+      org_demo_d: 'Right in your browser: all 106 organs, the systems, liver and lung segments. Cards for 12 organs and “Where it hurts” for three areas; the rest, the quiz and the section planes are in the full version.',
+      org_buy: 'Buy on itch.io',
       hero_kicker: 'Digital content studio',
       hero_title: 'Video, 3D,<br><em>brands</em> &amp;&nbsp;games',
       hero_text: 'We make videos for developers and hotels without a film crew, plus 3D characters, brand identities, Roblox games, and music. Open any project to see it up close.',

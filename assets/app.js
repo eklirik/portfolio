@@ -274,6 +274,20 @@
     $('.anat__videos').classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: внутренние органы ----------
+  function renderOrgans() {
+    const O = C.organs || {};
+    if (!$('#orgFeat')) return;
+    $('#orgFeat').innerHTML = (t('org_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const demo = (O.demo || 'organs-demo/') + '?lang=' + lang;
+    $('#orgShot').href = demo;
+    $('#orgShotImg').src = `media/organs/demo_${lang}.jpg`;
+    let html = `<a class="btn btn--accent" href="${esc(demo)}" target="_blank" rel="noopener">${esc(t('anat_demo_btn'))}</a>`;
+    if (O.itch) html += `<a class="btn btn--ghost" href="${esc(O.itch)}" target="_blank" rel="noopener">${esc(t('org_buy'))}</a>`;
+    $('#orgBtns').innerHTML = html;
+    $('#orgVideos').classList.toggle('en-first', lang === 'en');
+  }
+
   // промо-петля: без кнопок и звука, играет, пока окошко на экране
   function bindAnatomy() {
     const promo = $('#anatPromo');
@@ -347,6 +361,7 @@
     renderGames();
     renderMusic();
     renderAnatomy();
+    renderOrgans();
     renderContacts();
     renderStats();
     watchReveal();
