@@ -118,6 +118,7 @@ window.CONTENT = {
       hero_reels: 'Ролики для девелоперов — нажмите, чтобы посмотреть со звуком',
       srv4_t: 'Видео для недвижимости', srv4_d: 'Reels, Shorts и рекламные ролики для застройщиков, агентств недвижимости, отелей и курортов. Показываем объект, которого ещё нет.',
       srv5_t: 'Анимация и мультфильмы', srv5_d: 'Мультфильмы и анимационные ролики со своими персонажами: сценарий, анимация, озвучка, монтаж.',
+      srv7_t: '3D-модели для обучения', srv7_d: 'Профессиональные учебные 3D-модели для разных сфер: анатомия мышц для медицины и фитнеса, двигатель внутреннего сгорания в разрезе для автосервисов и автомехаников. Интерактивный атлас и файлы для Blender, Unity, Unreal.',
       srv6_t: 'Музыка и YouTube', srv6_d: 'Музыкальные YouTube-каналы под ключ: треки, видеоряд, обложки и оформление канала.',
       secvid_k: '01 — Девелопмент', secvid_t: 'Видео для девелоперов и отелей',
       secvid_d: 'Контент-маркетинг для застройщиков, агентств недвижимости, отелей и курортов: рекламные ролики, Reels и Shorts, облёты и визуализация ещё не построенных объектов. Без съёмочной группы — с помощью ИИ-видео и монтажа.',
@@ -134,9 +135,9 @@ window.CONTENT = {
       srv2_t: 'Брендинг', srv2_d: 'Логотип, палитра, шрифты, брендбук и носители: визитки, упаковка, мерч, соцсети. Стиль, который узнают с первого взгляда.',
       srv3_t: 'Игры Roblox', srv3_d: 'Геймдизайн, скрипты на Luau, свои 3D-персонажи с мутациями, иконки, обложки и трейлеры для TikTok.',
       sec3d_k: '02 — 3D', sec3d_t: '3D-персонажи',
-      sec3d_d: 'Персонажи готовы к игре: скелет, анимации, текстуры и четыре стиля в каждом паке. Здесь 15 из 35 моделей. Наведите курсор, чтобы увидеть анимацию, или откройте карточку.',
-      horror_t: 'Хоррор-монстры: 45 моделей', horror_d: 'Три пака по 15 монстров для хоррор-игр и Roblox: скелет, 8 анимаций и 4 стиля у каждого, GLB и FBX.',
-      horror_p1: 'Монстры', horror_p2: 'Жуткие существа', horror_p3: 'Страшные персонажи',
+      sec3d_d: 'Готовые к игре персонажи для Roblox, Unity, Unreal и Godot: скелет, анимации, текстуры и четыре стиля у каждого, GLB и FBX. Все модели собраны в паки — смотрите анимацию, концепты и описание на itch.io.',
+      br_t: 'Брейнроты: 66 персонажей', br_d: '6 паков, 264 модели: каждый персонаж в четырёх стилях, 14 анимаций.',
+      hr_t: 'Хоррор-монстры: 45 персонажей', hr_d: '3 пака по 15 монстров для хоррор-игр: 8 анимаций и 4 стиля у каждого.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
       secbrand_k: '03 — Брендинг', secbrand_t: 'Фирменный стиль и логотипы',
       secbrand_d: 'Знак, цвет, типографика и все носители: от визитки и упаковки до формы и мерча. Откройте любой борд, чтобы рассмотреть детали.',
       secgames_k: '04 — Игры', secgames_t: 'Игры в Roblox',
@@ -190,6 +191,7 @@ window.CONTENT = {
       hero_reels: 'Videos for property developers — tap to watch with sound',
       srv4_t: 'Real estate video', srv4_d: 'Reels, Shorts and promo videos for developers, real estate agencies, hotels and resorts. We show a building before it exists.',
       srv5_t: 'Animation & cartoons', srv5_d: 'Cartoons and animated videos with our own characters: script, animation, voice-over, editing.',
+      srv7_t: '3D models for training', srv7_d: 'Professional educational 3D models for different fields: muscle anatomy for medicine and fitness, a cutaway combustion engine for car services and mechanics. An interactive atlas plus files for Blender, Unity, Unreal.',
       srv6_t: 'Music & YouTube', srv6_d: 'Music YouTube channels end to end: tracks, visuals, thumbnails and channel design.',
       secvid_k: '01 — Development', secvid_t: 'Video for developers & hotels',
       secvid_d: 'Content marketing for developers, real estate agencies, hotels and resorts: promo videos, Reels and Shorts, fly-throughs and visualisations of buildings that are not built yet. No film crew needed — AI video plus editing.',
@@ -206,9 +208,9 @@ window.CONTENT = {
       srv2_t: 'Branding', srv2_d: 'Logo, palette, typography, brand book and touchpoints: cards, packaging, merch, social media. An identity people recognise at a glance.',
       srv3_t: 'Roblox games', srv3_d: 'Game design, Luau scripting, our own 3D characters with mutations, icons, thumbnails and TikTok trailers.',
       sec3d_k: '02 — 3D', sec3d_t: '3D characters',
-      sec3d_d: 'Game-ready characters: skeleton, animations, textures and four styles in every pack. Here are 15 of our 35 models. Hover to see the animation, or open a card.',
-      horror_t: 'Horror monsters: 45 models', horror_d: 'Three packs of 15 monsters for horror games and Roblox: skeleton, 8 animations and 4 styles each, GLB and FBX.',
-      horror_p1: 'Monsters', horror_p2: 'Creepy creatures', horror_p3: 'Scary characters',
+      sec3d_d: 'Game-ready characters for Roblox, Unity, Unreal and Godot: skeleton, animations, textures and four styles each, GLB and FBX. All models come in packs — see the animation, concepts and details on itch.io.',
+      br_t: 'Brainrots: 66 characters', br_d: '6 packs, 264 models: every character in four styles with 14 animations.',
+      hr_t: 'Horror monsters: 45 characters', hr_d: '3 packs of 15 monsters for horror games: 8 animations and 4 styles each.', pk_vol: 'Pack', pk_chars: 'characters', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
       secbrand_k: '03 — Branding', secbrand_t: 'Brand identity & logos',
       secbrand_d: 'Mark, colour, typography and every touchpoint, from business cards and packaging to uniforms and merch. Open any board to see the details.',
       secgames_k: '04 — Games', secgames_t: 'Roblox games',
@@ -316,16 +318,24 @@ window.CONTENT = {
       },
       deliv: { ru: ['11 знаков', 'Цветовые версии', 'Презентация'], en: ['11 marks', 'Colour versions', 'Presentation'] },
     },
-    {
-      id: 'eklirik', name: 'EKLIRIK', key: 'brand/eklirik', kind: 'logo',
-      type: { ru: 'Логотип студии', en: 'Studio logo' },
-      desc: {
-        ru: 'Собственный знак студии: оранжевая буква «e» в мягком квадрате с градиентом. Хорошо смотрится в аватаре, иконке и на обложках.',
-        en: 'Our own studio mark: an orange “e” in a soft gradient square. It works as an avatar, an app icon and on covers.',
-      },
-      deliv: { ru: ['Знак', 'Иконка', 'Аватар'], en: ['Mark', 'Icon', 'Avatar'] },
-    },
   ],
+
+  // паки 3D-персонажей на itch.io: карточка = анимированная обложка + концепты + ссылка
+  packs: {
+    brainrot: [
+      { id: 'br1', vol: 1, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-1' },
+      { id: 'br2', vol: 2, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-2' },
+      { id: 'br3', vol: 3, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-3' },
+      { id: 'br4', vol: 4, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-4' },
+      { id: 'br5', vol: 5, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-5' },
+      { id: 'br6', vol: 6, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-6' },
+    ],
+    horror: [
+      { id: 'hr1', chars: 15, name: { ru: 'Монстры', en: 'Monsters' }, url: 'https://eklirik.itch.io/horror-3d-models-monsters' },
+      { id: 'hr2', chars: 15, name: { ru: 'Жуткие существа', en: 'Creepy creatures' }, url: 'https://eklirik.itch.io/horror-3d-models-creepy-creatures' },
+      { id: 'hr3', chars: 15, name: { ru: 'Страшные персонажи', en: 'Scary characters' }, url: 'https://eklirik.itch.io/horror-3d-models-scary-characters' },
+    ],
+  },
 
   games: [
     {

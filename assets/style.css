@@ -123,23 +123,32 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .section--dark .head__text { color: var(--on-dark-muted); }
 
 /* ---------- 3D grid ---------- */
-.grid3d { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-.grid3d .c3d__badge { display: none; }
-.grid3d .c3d__body { padding: 8px 4px 2px; }
-.grid3d .c3d__name { font-size: 13px; }
-.grid3d .c3d__meta { margin-top: 3px; font-size: 11.5px; }
-/* хоррор-монстры: один общий ролик всех паков */
-.horror { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 28px; align-items: center; }
-.horror__media { position: relative; aspect-ratio: 1000 / 340; border-radius: var(--radius); overflow: hidden; background: #2a0b0b; }
-.horror__media img, .horror__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.horror__media video { opacity: 0; transition: opacity .35s; }
-.horror.playing video { opacity: 1; }
-.horror__body h3 { font: 600 22px/1.2 var(--display); margin: 0 0 10px; }
-.horror__body p { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
-.horror__links { display: flex; flex-wrap: wrap; gap: 8px; }
-.horror__links .btn { padding: 9px 14px; font-size: 13px; color: var(--ink); border-color: var(--line); }
-.horror__links .btn:hover { border-color: var(--accent); }
-@media (max-width: 860px) { .horror { grid-template-columns: 1fr; gap: 16px; } }
+/* паки 3D-персонажей (itch.io): анимированная обложка + концепты + ссылка */
+.packs__head { margin: 6px 0 18px; display: flex; align-items: baseline; gap: 6px 18px; flex-wrap: wrap; }
+.packs__head h3 { font: 600 24px/1.2 var(--display); margin: 0; }
+.packs__head p { margin: 0; color: var(--muted); font-size: 15px; }
+.packs__head--hr { margin-top: 56px; }
+.packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pack { background: #fff; border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
+.pack:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -32px rgba(0, 0, 0, .4); }
+.pack__media { position: relative; display: block; aspect-ratio: 504 / 400; background: #1d4a52; overflow: hidden; }
+.packs--hr .pack__media { aspect-ratio: 640 / 652; background: #2a0b0b; }
+.pack__media img, .pack__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pack__media video { opacity: 0; transition: opacity .35s; }
+.pack.playing .pack__media video { opacity: 1; }
+.pack__body { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px 14px; }
+.pack__name { display: block; font: 600 16px/1.2 var(--display); }
+.pack__meta { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+.pack__links { display: flex; gap: 6px; flex-shrink: 0; }
+.pack__btn { padding: 7px 11px; border-radius: 99px; border: 1px solid var(--line); background: none; color: var(--ink); font: 600 12px/1 var(--text); text-decoration: none; cursor: pointer; white-space: nowrap; }
+.pack__btn:hover { border-color: var(--accent); }
+.pack__btn--acc { background: var(--accent); border-color: var(--accent); color: #fff; }
+.lb { padding: 0; border: 0; border-radius: var(--radius); max-width: min(1100px, 94vw); max-height: 92vh; background: #111; overflow: auto; }
+.lb::backdrop { background: rgba(0, 0, 0, .78); }
+.lb img { display: block; width: 100%; height: auto; }
+.lb__x { position: sticky; top: 10px; float: right; margin: 10px 10px -46px 0; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .9); font-size: 16px; cursor: pointer; }
+@media (max-width: 860px) { .packs { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+@media (max-width: 560px) { .packs { grid-template-columns: 1fr; } .packs__head h3 { font-size: 20px; } }
 .c3d {
   position: relative; border: 0; padding: 0; text-align: left; background: none; border-radius: var(--radius);
   overflow: hidden; transition: transform .3s;
@@ -428,7 +437,6 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
   .reels { gap: 12px; }
   .reel__name { font-size: 14px; }
   .reel__play { width: 46px; height: 46px; margin: -23px 0 0 -23px; }
-  .grid3d { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .c3d__name { font-size: 13.5px; }
   .c3d__meta { font-size: 12px; }
   .c3d__badge { display: none; }

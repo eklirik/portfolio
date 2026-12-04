@@ -106,21 +106,45 @@
   }
 
   // ---------- 3D ----------
+  // паки на itch.io: анимированная обложка (крутится, пока на экране) + концепты + ссылка
+  function packCard(p, i, horror) {
+    const name = horror ? L(p.name) : `${t('pk_vol')} ${p.vol}`;
+    const src = `media/3d/pack-${p.id}`;
+    return `
+      <article class="pack reveal" style="transition-delay:${(i % 3) * 60}ms">
+        <a class="pack__media" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} — itch.io">
+          <img src="${src}.webp" alt="${esc(name)}" loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" data-src="${src}.mp4"></video>
+        </a>
+        <div class="pack__body">
+          <div><span class="pack__name">${esc(name)}</span><span class="pack__meta">${p.chars} ${esc(t('pk_chars'))}</span></div>
+          <div class="pack__links">
+            <button class="pack__btn" type="button" data-concepts="${src}-concepts.webp">${esc(t('pk_concepts'))}</button>
+            <a class="pack__btn pack__btn--acc" href="${esc(p.url)}" target="_blank" rel="noopener">itch.io ↗</a>
+          </div>
+        </div>
+      </article>`;
+  }
+  let packObs;
   function render3d() {
-    $('#grid3d').innerHTML = M.models.map((m, i) => `
-      <button class="c3d reveal" type="button" data-work="${esc(m.id)}" style="transition-delay:${(i % 4) * 60}ms">
-        <div class="c3d__media">
-          <span class="c3d__badge">${esc(t('shot_anim'))}</span>
-          <img class="still" src="${m.card}" alt="${esc(prettyName(m.name))}" loading="lazy" decoding="async" width="${m.cardW}" height="${m.cardH}">
-          <video muted loop playsinline preload="none" data-src="${m.video}"></video>
-        </div>
-        <div class="c3d__body">
-          <div class="c3d__name">${esc(prettyName(m.name))}</div>
-          <div class="c3d__meta">${m.anims.length} ${esc(t('anims'))} · 4 ${esc(t('styles'))}</div>
-        </div>
-      </button>`).join('');
+    const P = C.packs || { brainrot: [], horror: [] };
+    $('#packsBr').innerHTML = P.brainrot.map((p, i) => packCard(p, i, false)).join('');
+    $('#packsHr').innerHTML = P.horror.map((p, i) => packCard(p, i, true)).join('');
+    if (packObs) packObs.disconnect();
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      packObs = new IntersectionObserver((ents) => ents.forEach((e) => playCard(e.target, e.isIntersecting)), { threshold: 0.4 });
+      $$('.pack').forEach((c) => packObs.observe(c));
+    }
     bindVideoCards();
   }
+  // концепты паков — простое окно с картинкой
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-concepts]');
+    const lb = $('#lb');
+    if (!lb) return;
+    if (b) { $('img', lb).src = b.dataset.concepts; lb.showModal(); return; }
+    if (lb.open && (e.target === lb || e.target.closest('.lb__x'))) lb.close();
+  });
 
   function playCard(card, on) {
     const v = $('video', card);
@@ -153,16 +177,6 @@
       }, { threshold: [0, 0.7] });
       cards.forEach((c) => cardObserver.observe(c));
     }
-    bindHorror();
-  }
-
-  // хоррор-монстры: общий ролик всех паков, крутится, пока блок на экране
-  let horrorObs;
-  function bindHorror() {
-    const box = $('.horror');
-    if (!box || horrorObs || reduceMotion || !('IntersectionObserver' in window)) return;
-    horrorObs = new IntersectionObserver((ents) => ents.forEach((e) => playCard(box, e.isIntersecting)), { threshold: 0.35 });
-    horrorObs.observe(box);
   }
 
   // ---------- брендинг ----------
