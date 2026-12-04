@@ -153,6 +153,16 @@
       }, { threshold: [0, 0.7] });
       cards.forEach((c) => cardObserver.observe(c));
     }
+    bindHorror();
+  }
+
+  // хоррор-монстры: общий ролик всех паков, крутится, пока блок на экране
+  let horrorObs;
+  function bindHorror() {
+    const box = $('.horror');
+    if (!box || horrorObs || reduceMotion || !('IntersectionObserver' in window)) return;
+    horrorObs = new IntersectionObserver((ents) => ents.forEach((e) => playCard(box, e.isIntersecting)), { threshold: 0.35 });
+    horrorObs.observe(box);
   }
 
   // ---------- брендинг ----------
