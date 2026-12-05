@@ -156,7 +156,7 @@ window.CONTENT = {
       srv3_t: 'Игры Roblox', srv3_d: 'Геймдизайн, скрипты на Luau, свои 3D-персонажи с мутациями, иконки, обложки и трейлеры для TikTok.',
       sec3d_k: '02 — 3D', sec3d_t: '3D-персонажи',
       sec3d_d: 'Готовые к игре персонажи для Roblox, Unity, Unreal и Godot: скелет, анимации, текстуры и четыре стиля у каждого, GLB и FBX. Все модели собраны в паки — смотрите анимацию, концепты и описание на itch.io.',
-      br_t: 'Брейнроты: 66 персонажей', br_d: '6 паков, 264 модели: каждый персонаж в четырёх стилях, 14 анимаций.',
+      br_t: 'Брейнроты: 66 персонажей', br_d: '4 пака, 264 модели: каждый персонаж в четырёх стилях, 13–15 анимаций.',
       hr_t: 'Хоррор-монстры: 45 персонажей', hr_d: '3 пака по 15 монстров для хоррор-игр: 8 анимаций и 4 стиля у каждого.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
       secbrand_k: '03 — Брендинг', secbrand_t: 'Фирменный стиль и логотипы',
       secbrand_d: 'Знак, цвет, типографика и все носители: от визитки и упаковки до формы и мерча. Откройте любой борд, чтобы рассмотреть детали.',
@@ -244,7 +244,7 @@ window.CONTENT = {
       srv3_t: 'Roblox games', srv3_d: 'Game design, Luau scripting, our own 3D characters with mutations, icons, thumbnails and TikTok trailers.',
       sec3d_k: '02 — 3D', sec3d_t: '3D characters',
       sec3d_d: 'Game-ready characters for Roblox, Unity, Unreal and Godot: skeleton, animations, textures and four styles each, GLB and FBX. All models come in packs — see the animation, concepts and details on itch.io.',
-      br_t: 'Brainrots: 66 characters', br_d: '6 packs, 264 models: every character in four styles with 14 animations.',
+      br_t: 'Brainrots: 66 characters', br_d: '4 packs, 264 models: every character in four styles with 13–15 animations.',
       hr_t: 'Horror monsters: 45 characters', hr_d: '3 packs of 15 monsters for horror games: 8 animations and 4 styles each.', pk_vol: 'Pack', pk_chars: 'characters', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
       secbrand_k: '03 — Branding', secbrand_t: 'Brand identity & logos',
       secbrand_d: 'Mark, colour, typography and every touchpoint, from business cards and packaging to uniforms and merch. Open any board to see the details.',
@@ -358,12 +358,10 @@ window.CONTENT = {
   // паки 3D-персонажей на itch.io: карточка = анимированная обложка + концепты + ссылка
   packs: {
     brainrot: [
-      { id: 'br1', vol: 1, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-1' },
-      { id: 'br2', vol: 2, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-2' },
-      { id: 'br3', vol: 3, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-3' },
-      { id: 'br4', vol: 4, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-4' },
-      { id: 'br5', vol: 5, chars: 10, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-5' },
-      { id: 'br6', vol: 6, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-6' },
+      { id: 'br1', vol: 1, chars: 17, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-1' },
+      { id: 'br2', vol: 2, chars: 17, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-2' },
+      { id: 'br3', vol: 3, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-3' },
+      { id: 'br4', vol: 4, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-4' },
     ],
     horror: [
       { id: 'hr1', chars: 15, name: { ru: 'Монстры', en: 'Monsters' }, url: 'https://eklirik.itch.io/horror-3d-models-monsters' },

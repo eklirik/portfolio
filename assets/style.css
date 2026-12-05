@@ -147,6 +147,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .lb::backdrop { background: rgba(0, 0, 0, .78); }
 .lb img { display: block; width: 100%; height: auto; }
 .lb__x { position: sticky; top: 10px; float: right; margin: 10px 10px -46px 0; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .9); font-size: 16px; cursor: pointer; }
+.packs--br { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .packs--br { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) { .packs { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
 @media (max-width: 560px) { .packs { grid-template-columns: 1fr; } .packs__head h3 { font-size: 20px; } }
 .c3d {
