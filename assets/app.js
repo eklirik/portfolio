@@ -268,18 +268,10 @@
   function renderAnatomy() {
     const A = C.anatomy || {};
     $('#anatFeat').innerHTML = (t('anat_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
-    const demo = (A.demo || 'anatomy-demo/') + '?lang=' + lang;
-    $('#anatShot').href = demo;
-    $('#anatShotImg').src = `media/anatomy/demo_${lang}.jpg`;
-    let html = `<a class="btn btn--accent" href="${esc(demo)}" target="_blank" rel="noopener">${esc(t('anat_demo_btn'))}</a>`;
-    if (A.gumroad) html += `<a class="btn btn--ghost" href="${esc(A.gumroad)}" target="_blank" rel="noopener">${esc(t('anat_buy_gumroad'))}</a>`;
+    // кнопки: страница модели (цены и форматы) и покупка — только itch.io; демо на сайте нет
+    const page = A.page ? (A.page[lang] || A.page.ru) : 'anatomy/';
+    let html = `<a class="btn btn--accent anat__more" id="anatMore" href="${esc(page)}">${esc(t('anat_more'))}</a>`;
     if (A.itch) html += `<a class="btn btn--ghost" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
-    const more = $('#anatMore');
-    if (more && A.page) more.href = A.page[lang] || A.page.ru;
-    if (A.artstation) html += `<a class="btn btn--ghost" href="${esc(A.artstation)}" target="_blank" rel="noopener">${esc(t('anat_buy_artstation'))}</a>`;
-    if (!A.gumroad && !A.artstation && !A.itch) {
-      html += `<a class="btn btn--ghost" href="#contact">${esc(t('anat_ask'))}</a><p class="anat__soon">${esc(t('anat_soon'))}</p>`;
-    }
     $('#anatBtns').innerHTML = html;
     // ролик на языке посетителя — первым
     $('.anat__videos').classList.toggle('en-first', lang === 'en');
@@ -290,14 +282,10 @@
     const O = C.organs || {};
     if (!$('#orgFeat')) return;
     $('#orgFeat').innerHTML = (t('org_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
-    const demo = (O.demo || 'organs-demo/') + '?lang=' + lang;
-    $('#orgShot').href = demo;
-    $('#orgShotImg').src = `media/organs/demo_${lang}.jpg`;
-    let html = `<a class="btn btn--accent" href="${esc(demo)}" target="_blank" rel="noopener">${esc(t('anat_demo_btn'))}</a>`;
+    const page = O.page ? (O.page[lang] || O.page.ru) : 'organs/';
+    let html = `<a class="btn btn--accent anat__more" id="orgMore" href="${esc(page)}">${esc(t('anat_more'))}</a>`;
     if (O.itch) html += `<a class="btn btn--ghost" href="${esc(O.itch)}" target="_blank" rel="noopener">${esc(t('org_buy'))}</a>`;
     $('#orgBtns').innerHTML = html;
-    const more = $('#orgMore');
-    if (more && O.page) more.href = O.page[lang] || O.page.ru;
     // промо-петля органов — 45-секундный ролик с подписями на языке посетителя
     const pv = $('#orgPromo');
     if (pv) {

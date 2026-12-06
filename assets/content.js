@@ -13,7 +13,6 @@ window.CONTENT = {
 
   // 3D-анатомия: ссылки на магазины (пусто = кнопка не показывается, вместо неё «Скоро в продаже»)
   anatomy: {
-    demo: 'anatomy-demo/',
     gumroad: '', // ссылки на модели — только itch.io (решение автора 2026-12-06)
     itch: 'https://eklirik.itch.io/muscle-anatomy-3d',
     artstation: '',
@@ -22,7 +21,6 @@ window.CONTENT = {
   },
   // 3D: внутренние органы (Internal Organs 3D)
   organs: {
-    demo: 'organs-demo/',
     itch: 'https://eklirik.itch.io/internal-organs-3d',
     page: { ru: 'organs/', en: 'organs/en/' },
   },
@@ -96,7 +94,7 @@ window.CONTENT = {
       nav_video: 'Видео', nav_3d: '3D', nav_brand: 'Брендинг', nav_games: 'Игры', nav_anim: 'Анимация', nav_music: 'Музыка', nav_contact: 'Контакты',
       nav_pro: '3D Pro',
       secpro_k: 'Новинка — 3D Pro', secpro_t: 'Профессиональные <span class="nw">3D-модели</span>',
-      secpro_d: 'Не игровые персонажи, а точные модели для работы: обучение, медицина, фитнес, визуализация. К каждой — интерактивный просмотрщик и файлы для Blender, Unity и Unreal.',
+      secpro_d: 'Не игровые персонажи, а точные модели для работы: обучение, медицина, фитнес, визуализация. К каждой — интерактивный атлас (просмотрщик) и файлы для Blender, Unity и Unreal.',
       anat_num: 'Модель 01',
       secanat_t: 'Анатомия мышц человека в 3D',
       secanat_d: 'Интерактивный атлас мышц и анимированная 3D-модель для учёбы, тренеров, массажистов, косметологов и 3D-художников. Работает в браузере и на Windows без интернета.',
@@ -111,9 +109,6 @@ window.CONTENT = {
         '3D-модель для Blender, Unity и Unreal: .blend, FBX, GLB с ригом и анимациями',
         'Таблицы мышц, костей и упражнений (CSV / JSON)',
       ],
-      anat_badge: 'Демо', anat_demo_btn: 'Открыть демо ↗',
-      anat_demo_t: 'Попробуйте демо-версию',
-      anat_demo_d: 'Прямо в браузере: вся анатомия, карточки мышц и слои. Из упражнений и мимики — по три на выбор, остальное в полной версии.',
       anat_buy_gumroad: 'Купить на Gumroad', anat_buy_artstation: 'ArtStation',
       anat_soon: 'Скоро в продаже на itch.io', anat_ask: 'Задать вопрос',
       anat_vid_ru: 'Видеообзор на русском', anat_vid_en: 'Видеообзор на английском',
@@ -131,7 +126,6 @@ window.CONTENT = {
         'Таблицы органов и зон боли (CSV / JSON)',
         'Тот же масштаб, что у модели мышц: обе кладутся в одну сцену',
       ],
-      org_demo_d: 'Прямо в браузере: все 106 органов, системы, сегменты печени и лёгких. Карточки — для 12 органов, «Где болит» — для трёх областей; остальное, викторина и срезы — в полной версии.',
       org_buy: 'Купить на itch.io',
       hero_kicker: 'Студия цифрового контента',
       hero_title: 'Видео, 3D,<br><em>бренды</em> и&nbsp;игры',
@@ -184,7 +178,7 @@ window.CONTENT = {
       nav_video: 'Video', nav_3d: '3D', nav_brand: 'Branding', nav_games: 'Games', nav_anim: 'Animation', nav_music: 'Music', nav_contact: 'Contact',
       nav_pro: '3D Pro',
       secpro_k: 'New — 3D Pro', secpro_t: 'Professional <span class="nw">3D models</span>',
-      secpro_d: 'Not game characters but precise models for real work: education, medicine, fitness and visualisation. Each comes with an interactive viewer and files for Blender, Unity and Unreal.',
+      secpro_d: 'Not game characters but precise models for real work: education, medicine, fitness and visualisation. Each comes with an interactive atlas (viewer) and files for Blender, Unity and Unreal.',
       anat_num: 'Model 01',
       secanat_t: 'Human muscle anatomy in 3D',
       secanat_d: 'An interactive muscle atlas and an animated 3D model for students, coaches, massage therapists, cosmetologists and 3D artists. Runs in the browser and on Windows, no internet needed.',
@@ -199,9 +193,6 @@ window.CONTENT = {
         '3D model for Blender, Unity and Unreal: .blend, FBX, GLB, rigged and animated',
         'Muscle, bone and exercise tables (CSV / JSON)',
       ],
-      anat_badge: 'Demo', anat_demo_btn: 'Open the demo ↗',
-      anat_demo_t: 'Try the demo',
-      anat_demo_d: 'Right in your browser: the whole anatomy, muscle cards and layers. Three exercises and three facial expressions; the rest is in the full version.',
       anat_buy_gumroad: 'Buy on Gumroad', anat_buy_artstation: 'ArtStation',
       anat_soon: 'Coming soon to itch.io', anat_ask: 'Ask a question',
       anat_vid_ru: 'Video tour in Russian', anat_vid_en: 'Video tour in English',
@@ -219,7 +210,6 @@ window.CONTENT = {
         'Organ and pain-zone tables (CSV / JSON)',
         'Same scale as the muscle model: both drop into one scene',
       ],
-      org_demo_d: 'Right in your browser: all 106 organs, the systems, liver and lung segments. Cards for 12 organs and “Where it hurts” for three areas; the rest, the quiz and the section planes are in the full version.',
       org_buy: 'Buy on itch.io',
       hero_kicker: 'Digital content studio',
       hero_title: 'Video, 3D,<br><em>brands</em> &amp;&nbsp;games',
