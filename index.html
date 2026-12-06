@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2026-12-06a">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-07a">
 </head>
 <body>
 
@@ -117,7 +117,7 @@
   </section>
 
   <!-- Профессиональные 3D-модели (отдельно от игровых персонажей). Первая: анатомия мышц — промо-петля,
-       демо-просмотрщик, ролики RU/EN, покупка -->
+       промо-петля, «Что внутри», ролики RU/EN, покупка -->
   <section class="section section--dark" id="pro3d">
     <div class="wrap">
       <div class="head">
@@ -130,26 +130,16 @@
         <span class="anat__num" data-i18n="anat_num">Модель 01</span>
         <h3 class="anat__title" data-i18n="secanat_t">Анатомия мышц человека в 3D</h3>
         <p class="anat__lead" data-i18n="secanat_d">Интерактивный атлас мышц и анимированная 3D-модель для учёбы, тренеров, массажистов, косметологов и 3D-художников. Работает в браузере и на Windows без интернета.</p>
-        <a class="anat__more" id="anatMore" href="anatomy/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a>
-      </div>
-      <div class="anat__promo reveal">
-        <video id="anatPromo" muted loop playsinline preload="none" disablepictureinpicture
-          poster="media/anatomy/promo.jpg" data-src="media/anatomy/promo.mp4" aria-hidden="true"></video>
+        <div class="anat__btns" id="anatBtns"><a class="btn btn--accent anat__more" id="anatMore" href="anatomy/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a><a class="btn btn--ghost" href="https://eklirik.itch.io/muscle-anatomy-3d" target="_blank" rel="noopener">Купить на itch.io</a></div>
       </div>
       <div class="anat__grid">
+        <div class="anat__promo reveal">
+          <video id="anatPromo" muted loop playsinline preload="none" disablepictureinpicture
+            poster="media/anatomy/promo.jpg" data-src="media/anatomy/promo.mp4" aria-hidden="true"></video>
+        </div>
         <div class="anat__feat reveal">
           <h3 data-i18n="anat_feat_t">Что внутри</h3>
           <ul id="anatFeat"><li>384 мышцы и 274 кости с названиями на русском, английском и латыни</li><li>Карточка каждой мышцы: начало, прикрепление, функция, иннервация</li><li>31 упражнение: в каждом кадре видно, какие мышцы работают и насколько сильно</li><li>Ходьба и бег на беговой дорожке по нормам биомеханики</li><li>16 выражений лица по системе FACS с работающими мимическими мышцами</li><li>Слои мышц от поверхностных до глубоких и скелет отдельно</li><li>3D-модель для Blender, Unity и Unreal: .blend, FBX, GLB с ригом и анимациями</li><li>Таблицы мышц, костей и упражнений (CSV / JSON)</li></ul>
-        </div>
-        <div class="anat__demo reveal">
-          <a class="anat__shot" id="anatShot" href="anatomy-demo/" target="_blank" rel="noopener">
-            <img id="anatShotImg" src="media/anatomy/demo_ru.jpg" alt="" loading="lazy" width="1200" height="675">
-            <span class="anat__badge" data-i18n="anat_badge">Демо</span>
-            <span class="anat__open" data-i18n="anat_demo_btn">Открыть демо ↗</span>
-          </a>
-          <h3 data-i18n="anat_demo_t">Попробуйте демо-версию</h3>
-          <p data-i18n="anat_demo_d">Прямо в браузере: вся анатомия, карточки мышц и слои. Из упражнений и мимики — по три на выбор, остальное в полной версии.</p>
-          <div class="anat__btns" id="anatBtns"><a class="btn btn--accent" href="anatomy-demo/?lang=ru" target="_blank" rel="noopener">Открыть демо ↗</a><a class="btn btn--ghost" href="https://eklirik.itch.io/muscle-anatomy-3d" target="_blank" rel="noopener">Купить на itch.io</a></div>
         </div>
       </div>
       <div class="anat__videos">
@@ -174,26 +164,16 @@
         <span class="anat__num" data-i18n="org_num">Модель 02</span>
         <h3 class="anat__title" data-i18n="org_t">Внутренние органы человека в 3D</h3>
         <p class="anat__lead" data-i18n="org_d">3D-модель внутренних органов взрослого мужчины для учёбы, медицины и 3D-графики: каждый орган — отдельный объект с названием. Файлы для Blender, Unity и Unreal и интерактивный атлас без интернета.</p>
-        <a class="anat__more" id="orgMore" href="organs/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a>
-      </div>
-      <div class="anat__promo reveal" id="orgVideos">
-        <video id="orgPromo" muted loop playsinline preload="none" disablepictureinpicture
-          poster="media/organs/tour_ru.jpg" data-src="media/organs/tour_ru.mp4" aria-hidden="true"></video>
+        <div class="anat__btns" id="orgBtns"><a class="btn btn--accent anat__more" id="orgMore" href="organs/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a><a class="btn btn--ghost" href="https://eklirik.itch.io/internal-organs-3d" target="_blank" rel="noopener">Купить на itch.io</a></div>
       </div>
       <div class="anat__grid">
+        <div class="anat__promo reveal" id="orgVideos">
+          <video id="orgPromo" muted loop playsinline preload="none" disablepictureinpicture
+            poster="media/organs/tour_ru.jpg" data-src="media/organs/tour_ru.mp4" aria-hidden="true"></video>
+        </div>
         <div class="anat__feat reveal">
           <h3 data-i18n="anat_feat_t">Что внутри</h3>
           <ul id="orgFeat"><li>106 объектов: пищеварительная, дыхательная, мочевыделительная, эндокринная и половая системы, селезёнка, тимус</li><li>Названия на русском, английском и латыни у каждого объекта</li><li>Карточка органа: положение по позвонкам и рёбрам, размер и объём, кровоснабжение, функция, частые болезни</li><li>Печень по 8 сегментам Куино, лёгкие — 5 долей и 20 бронхолёгочных сегментов</li><li>«Где болит»: карта тела, местная и отражённая боль</li><li>3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX — около 830 000 граней</li><li>Таблицы органов и зон боли (CSV / JSON)</li><li>Тот же масштаб, что у модели мышц: обе кладутся в одну сцену</li></ul>
-        </div>
-        <div class="anat__demo reveal">
-          <a class="anat__shot" id="orgShot" href="organs-demo/" target="_blank" rel="noopener">
-            <img id="orgShotImg" src="media/organs/demo_ru.jpg" alt="" loading="lazy" width="1200" height="675">
-            <span class="anat__badge" data-i18n="anat_badge">Демо</span>
-            <span class="anat__open" data-i18n="anat_demo_btn">Открыть демо ↗</span>
-          </a>
-          <h3 data-i18n="anat_demo_t">Попробуйте демо-версию</h3>
-          <p data-i18n="org_demo_d">Прямо в браузере: все 106 органов, системы, сегменты печени и лёгких. Карточки — для 12 органов, «Где болит» — для трёх областей; остальное, викторина и срезы — в полной версии.</p>
-          <div class="anat__btns" id="orgBtns"><a class="btn btn--accent" href="organs-demo/?lang=ru" target="_blank" rel="noopener">Открыть демо ↗</a><a class="btn btn--ghost" href="https://eklirik.itch.io/internal-organs-3d" target="_blank" rel="noopener">Купить на itch.io</a></div>
         </div>
       </div>
       </div>
@@ -393,7 +373,7 @@
 </div>
 
 <script src="assets/media.js"></script>
-<script src="assets/content.js?v=2026-12-06a"></script>
-<script src="assets/app.js?v=2026-12-06a"></script>
+<script src="assets/content.js?v=2026-12-07a"></script>
+<script src="assets/app.js?v=2026-12-07a"></script>
 </body>
 </html>
