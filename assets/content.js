@@ -14,7 +14,7 @@ window.CONTENT = {
   // 3D-анатомия: ссылки на магазины (пусто = кнопка не показывается, вместо неё «Скоро в продаже»)
   anatomy: {
     demo: 'anatomy-demo/',
-    gumroad: 'https://eklirix.gumroad.com/l/muscle-anatomy-3d',
+    gumroad: '', // ссылки на модели — только itch.io (решение автора 2026-12-06)
     itch: 'https://eklirik.itch.io/muscle-anatomy-3d',
     artstation: '',
     // отдельная страница модели для поисковиков (RU / EN)
@@ -24,6 +24,7 @@ window.CONTENT = {
   organs: {
     demo: 'organs-demo/',
     itch: 'https://eklirik.itch.io/internal-organs-3d',
+    page: { ru: 'organs/', en: 'organs/en/' },
   },
 
   // Музыкальные YouTube-каналы
@@ -114,7 +115,7 @@ window.CONTENT = {
       anat_demo_t: 'Попробуйте демо-версию',
       anat_demo_d: 'Прямо в браузере: вся анатомия, карточки мышц и слои. Из упражнений и мимики — по три на выбор, остальное в полной версии.',
       anat_buy_gumroad: 'Купить на Gumroad', anat_buy_artstation: 'ArtStation',
-      anat_soon: 'Скоро в продаже на Gumroad и ArtStation', anat_ask: 'Задать вопрос',
+      anat_soon: 'Скоро в продаже на itch.io', anat_ask: 'Задать вопрос',
       anat_vid_ru: 'Видеообзор на русском', anat_vid_en: 'Видеообзор на английском',
       anat_buy_itch: 'Купить на itch.io', anat_more: 'Подробнее о модели, цены и форматы →',
       org_num: 'Модель 02',
@@ -138,7 +139,7 @@ window.CONTENT = {
       hero_reels: 'Ролики для девелоперов — нажмите, чтобы посмотреть со звуком',
       srv4_t: 'Видео для недвижимости', srv4_d: 'Reels, Shorts и рекламные ролики для застройщиков, агентств недвижимости, отелей и курортов. Показываем объект, которого ещё нет.',
       srv5_t: 'Анимация и мультфильмы', srv5_d: 'Мультфильмы и анимационные ролики со своими персонажами: сценарий, анимация, озвучка, монтаж.',
-      srv7_t: '3D-модели для обучения', srv7_d: 'Профессиональные учебные 3D-модели для разных сфер: анатомия мышц для медицины и фитнеса, двигатель внутреннего сгорания в разрезе для автосервисов и автомехаников. Интерактивный атлас и файлы для Blender, Unity, Unreal.',
+      srv7_t: '3D-модели для обучения', srv7_d: 'Профессиональные учебные 3D-модели для разных сфер: анатомия мышц и внутренние органы человека для медицины и фитнеса, двигатели внутреннего сгорания в разрезе для автосервисов и автомехаников. Интерактивный атлас и файлы для Blender, Unity, Unreal.',
       srv6_t: 'Музыка и YouTube', srv6_d: 'Музыкальные YouTube-каналы под ключ: треки, видеоряд, обложки и оформление канала.',
       secvid_k: '01 — Девелопмент', secvid_t: 'Видео для девелоперов и отелей',
       secvid_d: 'Контент-маркетинг для застройщиков, агентств недвижимости, отелей и курортов: рекламные ролики, Reels и Shorts, облёты и визуализация ещё не построенных объектов. Без съёмочной группы — с помощью ИИ-видео и монтажа.',
@@ -149,15 +150,15 @@ window.CONTENT = {
       soon_text: 'Работы скоро появятся здесь.',
       label_video: 'Видео для девелоперов', m_done: 'Что мы сделали', sec: 'с',
       hero_cta1: 'Смотреть работы', hero_cta2: 'Обсудить проект',
-      s1: '3D-персонажей', s2: 'анимаций у каждого', s3: 'стиля на модель', s4: 'игры в Roblox',
+      s1: '3D-персонажей', s2: 'анимаций у каждого', s3: 'стиля на модель', s4: 'образов в версии Ready to Roblox',
       srv_t: 'Что мы делаем',
-      srv1_t: '3D-персонажи', srv1_d: 'Моделинг, скелет, 14 анимаций и четыре стиля: мультяшный, детальный, low-poly и кубический. Форматы GLB и FBX для Unity, Unreal, Godot, three.js и Roblox.',
+      srv1_t: '3D-персонажи', srv1_d: 'Моделинг, скелет, до 15 анимаций и четыре стиля: мультяшный, детальный, low-poly и кубический. Форматы GLB и FBX для Unity, Unreal, Godot, three.js и Roblox.',
       srv2_t: 'Брендинг', srv2_d: 'Логотип, палитра, шрифты, брендбук и носители: визитки, упаковка, мерч, соцсети. Стиль, который узнают с первого взгляда.',
       srv3_t: 'Игры Roblox', srv3_d: 'Геймдизайн, скрипты на Luau, свои 3D-персонажи с мутациями, иконки, обложки и трейлеры для TikTok.',
       sec3d_k: '02 — 3D', sec3d_t: '3D-персонажи',
       sec3d_d: 'Готовые к игре персонажи для Roblox, Unity, Unreal и Godot: скелет, анимации, текстуры и четыре стиля у каждого, GLB и FBX. Все модели собраны в паки — смотрите анимацию, концепты и описание на itch.io.',
-      br_t: 'Брейнроты: 66 персонажей', br_d: '4 пака, 264 модели: каждый персонаж в четырёх стилях, 13–15 анимаций.',
-      hr_t: 'Хоррор-монстры: 45 персонажей', hr_d: '3 пака по 15 монстров для хоррор-игр: 8 анимаций и 4 стиля у каждого.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
+      br_t: 'Брейнроты: 66 персонажей', br_d: '2 пака уникальных моделей: каждый персонаж в четырёх стилях, 13–15 анимаций. И 2 сета Ready to Roblox: оригинал и 14 мутаций в трёх стилях.',
+      hr_t: 'Хоррор-монстры: 45 персонажей', hr_d: '2 пака монстров для хоррор-игр и Roblox: 8 анимаций и 4 стиля у каждого.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_models: 'моделей', m_pack: 'Где купить', m_pack_u: 'Пак на itch.io', m_pack_r: 'Версия для Roblox', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
       secbrand_k: '03 — Брендинг', secbrand_t: 'Фирменный стиль и логотипы',
       secbrand_d: 'Знак, цвет, типографика и все носители: от визитки и упаковки до формы и мерча. Откройте любой борд, чтобы рассмотреть детали.',
       secgames_k: '04 — Игры', secgames_t: 'Игры в Roblox',
@@ -202,7 +203,7 @@ window.CONTENT = {
       anat_demo_t: 'Try the demo',
       anat_demo_d: 'Right in your browser: the whole anatomy, muscle cards and layers. Three exercises and three facial expressions; the rest is in the full version.',
       anat_buy_gumroad: 'Buy on Gumroad', anat_buy_artstation: 'ArtStation',
-      anat_soon: 'Coming soon to Gumroad and ArtStation', anat_ask: 'Ask a question',
+      anat_soon: 'Coming soon to itch.io', anat_ask: 'Ask a question',
       anat_vid_ru: 'Video tour in Russian', anat_vid_en: 'Video tour in English',
       anat_buy_itch: 'Buy on itch.io', anat_more: 'Full details, prices and formats →',
       org_num: 'Model 02',
@@ -226,7 +227,7 @@ window.CONTENT = {
       hero_reels: 'Videos for property developers — tap to watch with sound',
       srv4_t: 'Real estate video', srv4_d: 'Reels, Shorts and promo videos for developers, real estate agencies, hotels and resorts. We show a building before it exists.',
       srv5_t: 'Animation & cartoons', srv5_d: 'Cartoons and animated videos with our own characters: script, animation, voice-over, editing.',
-      srv7_t: '3D models for training', srv7_d: 'Professional educational 3D models for different fields: muscle anatomy for medicine and fitness, a cutaway combustion engine for car services and mechanics. An interactive atlas plus files for Blender, Unity, Unreal.',
+      srv7_t: '3D models for training', srv7_d: 'Professional educational 3D models for different fields: muscle anatomy and human internal organs for medicine and fitness, cutaway combustion engines for car services and mechanics. An interactive atlas plus files for Blender, Unity, Unreal.',
       srv6_t: 'Music & YouTube', srv6_d: 'Music YouTube channels end to end: tracks, visuals, thumbnails and channel design.',
       secvid_k: '01 — Development', secvid_t: 'Video for developers & hotels',
       secvid_d: 'Content marketing for developers, real estate agencies, hotels and resorts: promo videos, Reels and Shorts, fly-throughs and visualisations of buildings that are not built yet. No film crew needed — AI video plus editing.',
@@ -237,15 +238,15 @@ window.CONTENT = {
       soon_text: 'Projects are coming soon.',
       label_video: 'Video for developers', m_done: 'What we did', sec: 's',
       hero_cta1: 'See the work', hero_cta2: 'Start a project',
-      s1: '3D characters', s2: 'animations each', s3: 'styles per model', s4: 'Roblox games',
+      s1: '3D characters', s2: 'animations each', s3: 'styles per model', s4: 'looks in the Ready to Roblox edition',
       srv_t: 'What we do',
-      srv1_t: '3D characters', srv1_d: 'Modelling, rigging, 14 animations and four styles: cartoon, high-detail, low-poly and blocky. GLB and FBX for Unity, Unreal, Godot, three.js and Roblox.',
+      srv1_t: '3D characters', srv1_d: 'Modelling, rigging, up to 15 animations and four styles: cartoon, high-detail, low-poly and blocky. GLB and FBX for Unity, Unreal, Godot, three.js and Roblox.',
       srv2_t: 'Branding', srv2_d: 'Logo, palette, typography, brand book and touchpoints: cards, packaging, merch, social media. An identity people recognise at a glance.',
       srv3_t: 'Roblox games', srv3_d: 'Game design, Luau scripting, our own 3D characters with mutations, icons, thumbnails and TikTok trailers.',
       sec3d_k: '02 — 3D', sec3d_t: '3D characters',
       sec3d_d: 'Game-ready characters for Roblox, Unity, Unreal and Godot: skeleton, animations, textures and four styles each, GLB and FBX. All models come in packs — see the animation, concepts and details on itch.io.',
-      br_t: 'Brainrots: 66 characters', br_d: '4 packs, 264 models: every character in four styles with 13–15 animations.',
-      hr_t: 'Horror monsters: 45 characters', hr_d: '3 packs of 15 monsters for horror games: 8 animations and 4 styles each.', pk_vol: 'Pack', pk_chars: 'characters', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
+      br_t: 'Brainrots: 66 characters', br_d: '2 Unique packs: every character in four styles with 13–15 animations. And 2 Ready to Roblox sets: the original plus 14 mutations in three styles.',
+      hr_t: 'Horror monsters: 45 characters', hr_d: '2 packs of monsters for horror games and Roblox: 8 animations and 4 styles each.', pk_vol: 'Pack', pk_chars: 'characters', pk_models: 'models', m_pack: 'Where to buy', m_pack_u: 'Pack on itch.io', m_pack_r: 'Roblox edition', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
       secbrand_k: '03 — Branding', secbrand_t: 'Brand identity & logos',
       secbrand_d: 'Mark, colour, typography and every touchpoint, from business cards and packaging to uniforms and merch. Open any board to see the details.',
       secgames_k: '04 — Games', secgames_t: 'Roblox games',
@@ -355,18 +356,18 @@ window.CONTENT = {
     },
   ],
 
-  // паки 3D-персонажей на itch.io: карточка = анимированная обложка + концепты + ссылка
+  // паки 3D-персонажей на itch.io (2026-12-06: 2 пака уникальных брейнротов, 2 сета Ready to Roblox, 2 хоррор-пака):
+  // карточка = анимированная обложка + концепты + ссылка; members — для ссылки «в каком паке» из окна персонажа
   packs: {
     brainrot: [
-      { id: 'br1', vol: 1, chars: 17, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-1' },
-      { id: 'br2', vol: 2, chars: 17, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-2' },
-      { id: 'br3', vol: 3, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-3' },
-      { id: 'br4', vol: 4, chars: 16, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-4' },
+      { id: 'bu1', chars: 34, models: 136, name: { ru: 'Уникальные · Пак 1', en: 'Unique · Pack 1' }, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-1', members: ["Cipollino Lupo Piangente", "Bubblegum Crocstar", "Cactusino Sombrero Lamantino", "Chitarra Granchio Mariachi", "Panettone Fenicottero Natalizio", "Clucky Old Squeaker", "Tropicilla Pounder", "Pomodoro Pantera Ninja", "Looksmaksino Brokolle", "Pineapple Pigeone", "Pugmelone", "KiwiByBara", "Mopsinito Bananito", "Mopsino Bananino", "Gelato Giraffa Spaziale", "Pizzolino Crocodrillo", "Broccolo Elefantello Dentista", "Popcornio Rinoceronte Cinemo", "Bicicletta Ippopotamo Pizzaiolo", "Aspirapolvere Struzzo Turbo", "Bananazilla TV", "Cornetto Corvo Barista", "Donutto Bufalo Motorino", "Gelatino Pinguino Boxero", "Tacco Squalo Bandito", "Sushi Dragonetto Skatero", "Tung Bananung", "Hamburgo Hippopotamo Gamero", "Motocicletta Gorilla Burrito", "Hawaiian Cool Doggo", "Octopus Tentacle Tycoon", "Sprinterito Tempo Snail", "Ombrello Medusa Pioggia", "Uvaccio Peluche Cubetto"] },
+      { id: 'bu2', chars: 32, models: 128, name: { ru: 'Уникальные · Пак 2', en: 'Unique · Pack 2' }, url: 'https://eklirik.itch.io/unique-3d-brainrots-vol-3', members: ["Frigorifero Orso Notturno", "Lavatrice Tigrotto", "Conditionero Raccoone", "Gatto Tostapanino", "Cuscino Procione Dormiglione", "Teacup Dollface", "Gingero Fancy CatBoss", "Capuchino Flamingo Ballerino", "Lampadino Gufo Professore", "Mopsino Tosterino", "Raccoono Microwave", "Humano Televisione", "Cardboard Sigma TVilet", "Jenga Junkbot", "Cocomero Camaleonte Dj", "Crocso Copterino", "Aluminumo Fluffydo", "Bananito Crocodillo", "Tartaruga Sneakerheado", "Caffettiera Gallo Mattutino", "Telefonino Cobra Disco", "Lampadario Pinguino Nero", "Spaghettini Orso Kaboomo", "Orologio Coccodrillo Robotico", "Biscottino Bassotto", "Teiera Elefantino", "Pancakino Rana", "Muffino Riccio", "Ghiacciolo Sciacallo Enduro", "Espresso Koala", "Pistacchio Leopardo Scooterino", "Sharkoni Spaghettoni"] },
+      { id: 'rb1', chars: 34, models: 1530, roblox: true, name: { ru: 'Ready to Roblox · Сет 1', en: 'Ready to Roblox · Set 1' }, url: 'https://eklirik.itch.io/ready-to-roblox-brainrots-vol-1', members: ["Lavatrice Tigrotto", "Conditionero Raccoone", "Gatto Tostapanino", "Cuscino Procione Dormiglione", "Hawaiian Cool Doggo", "KiwiByBara", "Gelato Giraffa Spaziale", "Frigorifero Orso Notturno", "Aspirapolvere Struzzo Turbo", "Aluminumo Fluffydo", "Crocso Copterino", "Bananito Crocodillo", "Tartaruga Sneakerheado", "Chitarra Granchio Mariachi", "Telefonino Cobra Disco", "Hamburgo Hippopotamo Gamero", "Mopsinito Bananito", "Bubblegum Crocstar", "Lampadino Gufo Professore", "Looksmaksino Brokolle", "Octopus Tentacle Tycoon", "Motocicletta Gorilla Burrito", "Mopsino Tosterino", "Pugmelone", "Ombrello Medusa Pioggia", "Raccoono Microwave", "Mopsino Bananino", "Pineapple Pigeone", "Uvaccio Peluche Cubetto", "Jenga Junkbot", "Cardboard Sigma TVilet", "Humano Televisione", "Bicicletta Ippopotamo Pizzaiolo", "Cactusino Sombrero Lamantino"] },
+      { id: 'rb2', chars: 32, models: 1440, roblox: true, name: { ru: 'Ready to Roblox · Сет 2', en: 'Ready to Roblox · Set 2' }, url: 'https://eklirik.itch.io/ready-to-roblox-brainrots-vol-3', members: ["Cornetto Corvo Barista", "Gelatino Pinguino Boxero", "Donutto Bufalo Motorino", "Cocomero Camaleonte Dj", "Pomodoro Pantera Ninja", "Popcornio Rinoceronte Cinemo", "Bananazilla TV", "Gingero Fancy CatBoss", "Pizzolino Crocodrillo", "Sushi Dragonetto Skatero", "Tacco Squalo Bandito", "Panettone Fenicottero Natalizio", "Cipollino Lupo Piangente", "Broccolo Elefantello Dentista", "Tropicilla Pounder", "Clucky Old Squeaker", "Tung Bananung", "Caffettiera Gallo Mattutino", "Capuchino Flamingo Ballerino", "Teacup Dollface", "Sprinterito Tempo Snail", "Lampadario Pinguino Nero", "Spaghettini Orso Kaboomo", "Orologio Coccodrillo Robotico", "Biscottino Bassotto", "Teiera Elefantino", "Pancakino Rana", "Muffino Riccio", "Ghiacciolo Sciacallo Enduro", "Espresso Koala", "Pistacchio Leopardo Scooterino", "Sharkoni Spaghettoni"] },
     ],
     horror: [
-      { id: 'hr1', chars: 15, name: { ru: 'Монстры', en: 'Monsters' }, url: 'https://eklirik.itch.io/horror-3d-models-monsters' },
-      { id: 'hr2', chars: 15, name: { ru: 'Жуткие существа', en: 'Creepy creatures' }, url: 'https://eklirik.itch.io/horror-3d-models-creepy-creatures' },
-      { id: 'hr3', chars: 15, name: { ru: 'Страшные персонажи', en: 'Scary characters' }, url: 'https://eklirik.itch.io/horror-3d-models-scary-characters' },
+      { id: 'hr2', chars: 23, name: { ru: 'Жуткие существа', en: 'Creepy creatures' }, url: 'https://eklirik.itch.io/horror-3d-models-creepy-creatures' },
+      { id: 'hr1', chars: 22, name: { ru: 'Монстры', en: 'Monsters' }, url: 'https://eklirik.itch.io/horror-3d-models-monsters' },
     ],
   },
 

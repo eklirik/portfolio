@@ -34,13 +34,17 @@
   const workIndex = (id) => works.findIndex((w) => w.id === id);
   const prettyName = (s) => s.replace(/_/g, ' ');
 
+  const SHOW_SHOTS = ['01_Cover', '02_Styles', '04_Specs'];
+  // пак на itch.io, где продаётся персонаж (уникальный пак и сет Ready to Roblox)
+  const packsOf = (name) => ((C.packs && C.packs.brainrot) || []).filter((p) => (p.members || []).includes(name));
   function shotsOf(w) {
     if (w.type === 'reel') return [{ kind: 'video', src: w.v.src, poster: w.v.poster, thumb: w.v.poster, sound: true }];
     if (w.type === '3d') {
       const m = w.m;
       return [
         { kind: 'video', src: m.video, poster: m.poster, thumb: m.poster, label: t('shot_anim') },
-        ...m.shots.map((s) => ({
+        // в окне — только обложка, 4 стиля и характеристики (решение автора 2026-12-06)
+        ...m.shots.filter((s) => SHOW_SHOTS.includes(s.key)).map((s) => ({
           kind: 'img', src: s.src, thumb: s.thumb, w: s.w, h: s.h,
           label: t('shot_' + s.key),
         })),
@@ -108,8 +112,15 @@
   // ---------- 3D ----------
   // паки на itch.io: анимированная обложка (крутится, пока на экране) + концепты + ссылка
   function packCard(p, i, horror) {
-    const name = horror ? L(p.name) : `${t('pk_vol')} ${p.vol}`;
+    const name = p.name ? L(p.name) : `${t('pk_vol')} ${p.vol}`;
     const src = `media/3d/pack-${p.id}`;
+    const plural = (n, ru, en) => {
+      if (lang !== 'ru') return en;
+      const a = n % 10, b = n % 100;
+      return a === 1 && b !== 11 ? ru[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? ru[1] : ru[2];
+    };
+    const meta = `${p.chars} ${plural(p.chars, ['персонаж', 'персонажа', 'персонажей'], t('pk_chars'))}`
+      + (p.models ? ` · ${p.models.toLocaleString(lang === 'ru' ? 'ru-RU' : 'en-US')} ${plural(p.models, ['модель', 'модели', 'моделей'], t('pk_models'))}` : '');
     return `
       <article class="pack reveal" style="transition-delay:${(i % 3) * 60}ms">
         <a class="pack__media" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} — itch.io">
@@ -117,7 +128,7 @@
           <video muted loop playsinline preload="none" data-src="${src}.mp4"></video>
         </a>
         <div class="pack__body">
-          <div><span class="pack__name">${esc(name)}</span><span class="pack__meta">${p.chars} ${esc(t('pk_chars'))}</span></div>
+          <div><span class="pack__name">${esc(name)}</span><span class="pack__meta">${esc(meta)}</span></div>
           <div class="pack__links">
             <button class="pack__btn" type="button" data-concepts="${src}-concepts.webp">${esc(t('pk_concepts'))}</button>
             <a class="pack__btn pack__btn--acc" href="${esc(p.url)}" target="_blank" rel="noopener">itch.io ↗</a>
@@ -266,7 +277,7 @@
     const more = $('#anatMore');
     if (more && A.page) more.href = A.page[lang] || A.page.ru;
     if (A.artstation) html += `<a class="btn btn--ghost" href="${esc(A.artstation)}" target="_blank" rel="noopener">${esc(t('anat_buy_artstation'))}</a>`;
-    if (!A.gumroad && !A.artstation) {
+    if (!A.gumroad && !A.artstation && !A.itch) {
       html += `<a class="btn btn--ghost" href="#contact">${esc(t('anat_ask'))}</a><p class="anat__soon">${esc(t('anat_soon'))}</p>`;
     }
     $('#anatBtns').innerHTML = html;
@@ -285,18 +296,29 @@
     let html = `<a class="btn btn--accent" href="${esc(demo)}" target="_blank" rel="noopener">${esc(t('anat_demo_btn'))}</a>`;
     if (O.itch) html += `<a class="btn btn--ghost" href="${esc(O.itch)}" target="_blank" rel="noopener">${esc(t('org_buy'))}</a>`;
     $('#orgBtns').innerHTML = html;
-    $('#orgVideos').classList.toggle('en-first', lang === 'en');
+    const more = $('#orgMore');
+    if (more && O.page) more.href = O.page[lang] || O.page.ru;
+    // промо-петля органов — 45-секундный ролик с подписями на языке посетителя
+    const pv = $('#orgPromo');
+    if (pv) {
+      const src = `media/organs/tour_${lang}.mp4`;
+      pv.poster = `media/organs/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
   }
 
   // промо-петля: без кнопок и звука, играет, пока окошко на экране
   function bindAnatomy() {
-    const promo = $('#anatPromo');
+    const promos = $$('.anat__promo video');
     const vids = $$('.anat__vid video');
     // базовая защита роликов: без пункта «Сохранить видео» в меню
-    [promo, ...vids].forEach((v) => v && v.addEventListener('contextmenu', (e) => e.preventDefault()));
+    [...promos, ...vids].forEach((v) => v && v.addEventListener('contextmenu', (e) => e.preventDefault()));
     // одновременно играет только один ролик
     vids.forEach((v) => v.addEventListener('play', () => vids.forEach((o) => { if (o !== v) o.pause(); })));
-    if (!promo) return;
+    promos.forEach(bindPromo);
+  }
+  function bindPromo(promo) {
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const start = () => {
       if (still) return;
@@ -418,6 +440,11 @@
       h += `<p class="info__desc">${esc(d.desc)}</p>`;
       h += `<h4>${esc(t('m_anims'))}</h4>${chips(m.anims)}`;
       h += `<h4>${esc(t('m_included'))}</h4>${list(d.included)}`;
+      const pk = packsOf(prettyName(m.name));
+      if (pk.length) {
+        h += `<h4>${esc(t('m_pack'))}</h4><div class="info__packs">` + pk.map((p) =>
+          `<a class="btn btn--accent" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t(p.roblox ? 'm_pack_r' : 'm_pack_u'))}: ${esc(L(p.name))} ↗</a>`).join('') + '</div>';
+      }
     } else if (w.type === 'brand') {
       const b = w.b;
       h += `<p class="kicker">${esc(t(b.kind === 'logo' ? 'label_logo' : 'label_brand'))}</p><h2 id="mTitle">${esc(workName(w))}</h2>`;
