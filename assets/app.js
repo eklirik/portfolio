@@ -301,8 +301,10 @@
     const H = C.horse || {};
     if (!$('#horseFeat')) return;
     $('#horseFeat').innerHTML = (t('horse_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
-    $('#horseBtns').innerHTML = H.itch
-      ? `<a class="btn btn--accent" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('horse_buy'))}</a>` : '';
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('horse_buy'))}</a>`;
+    $('#horseBtns').innerHTML = html;
     const pv = $('#horsePromo');
     if (pv) {
       const src = `media/horse/tour_${lang}.mp4`;
@@ -319,8 +321,10 @@
     const H = C.head || {};
     if (!$('#headFeat')) return;
     $('#headFeat').innerHTML = (t('head_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
-    $('#headBtns').innerHTML = H.itch
-      ? `<a class="btn btn--accent" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('head_buy'))}</a>` : '';
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('head_buy'))}</a>`;
+    $('#headBtns').innerHTML = html;
     const pv = $('#headPromo');
     if (pv) {
       const src = `media/head/tour_${lang}.mp4`;
@@ -343,14 +347,16 @@
     if (!box) return;
     box.innerHTML = (C.engines || []).map((g) => {
       const page = g.page ? (g.page[lang] || g.page.ru) : '';
-      const href = page || g.itch;
+      const href = page || g.itch || g.buy || '';
       const ext = page ? '' : ' target="_blank" rel="noopener"';
       const name = g.name[lang] || g.name.ru;
-      return `<a class="eng reveal" href="${esc(href)}"${ext}>
+      const cta = page ? 'eng_more' : g.itch ? 'eng_itch' : g.buy ? 'eng_buy' : 'eng_soon';
+      const tag = href ? 'a' : 'div';
+      return `<${tag} class="eng reveal${href ? '' : ' eng--soon'}"${href ? ` href="${esc(href)}"${ext}` : ''}>
         <span class="eng__img"><img src="media/engines/card-${esc(g.id)}.webp" alt="${esc(name)} — 3D" loading="lazy" decoding="async" width="640" height="480"></span>
         <span class="eng__body"><span class="eng__name">${esc(name)}</span><span class="eng__sub">${esc(g.sub[lang] || g.sub.ru)}</span>
         <span class="eng__meta">${g.objects} ${esc(partsWord(g.objects))} · $99</span>
-        <span class="eng__cta">${esc(t(page ? 'eng_more' : 'eng_itch'))}</span></span></a>`;
+        <span class="eng__cta">${esc(t(cta))}</span></span></${tag}>`;
     }).join('');
   }
 

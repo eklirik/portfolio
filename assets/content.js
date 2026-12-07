@@ -27,10 +27,12 @@ window.CONTENT = {
   // 3D: анатомия лошади (Horse Anatomy 3D, eklirik\VET) — блок #horse, ролики media/horse/tour_{ru,en}.mp4
   horse: {
     itch: 'https://eklirik.itch.io/horse-anatomy-3d',
+    page: { ru: 'horse/', en: 'horse/en/' },
   },
   // 3D: голова (Head 3D, eklirik\HEAD) — блок #head, ролики media/head/tour_{ru,en}.mp4
   head: {
     itch: 'https://eklirik.itch.io/head-3d-brain-anatomy',
+    page: { ru: 'head/', en: 'head/en/' },
   },
   // 3D: двигатели в разрезе — карточка на каждый двигатель (#engines); page = своя страница (tools/seo_engines.py),
   // без страницы карточка ведёт на itch.io
@@ -39,10 +41,24 @@ window.CONTENT = {
       name: { ru: 'Рядный 4-цилиндровый', en: 'Inline-4' }, sub: { ru: 'Бензиновый DOHC 16V, цепь ГРМ', en: 'Petrol DOHC 16V, timing chain' } },
     { id: 'v8', objects: 1009, itch: 'https://eklirik.itch.io/v8-engine-3d', page: { ru: 'engines/v8/', en: 'engines/v8/en/' },
       name: { ru: 'V8', en: 'V8' }, sub: { ru: 'V-образный 90°, DOHC 32V', en: '90° DOHC 32V' } },
-    { id: 'diesel', objects: 496, itch: 'https://eklirik.itch.io/turbo-diesel-engine-3d',
+    // остальные — без ссылки (на itch только I4 и V8; страницы itch дизеля, ТРДД и V-twin отданы сердцу, голове
+    // и лошади). Ссылки на другие площадки добавить позже: поле buy = URL.
+    { id: 'diesel', objects: 496,
       name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
-    // Турбовентиляторный снят с продажи 2026-12-07: его страница itch отдана голове (решение пользователя)
-    // V-twin снят с продажи 2026-12-07: его страница itch отдана лошади (решение пользователя)
+    { id: 'boxer', objects: 675,
+      name: { ru: 'Оппозитный', en: 'Boxer' }, sub: { ru: '4 цилиндра, DOHC 16V', en: 'Flat-four, DOHC 16V' } },
+    { id: 'rotary', objects: 80,
+      name: { ru: 'Роторный (Ванкель)', en: 'Rotary (Wankel)' }, sub: { ru: 'Двухроторный, 2 × 654 см³', en: 'Twin-rotor, 2 × 654 cc' } },
+    { id: 'turbofan', objects: 104,
+      name: { ru: 'Турбовентиляторный', en: 'Turbofan' }, sub: { ru: 'Двухвальный, большая двухконтурность', en: 'Two-spool, high bypass' } },
+    { id: 'turboshaft', objects: 60,
+      name: { ru: 'Турбовальный', en: 'Turboshaft' }, sub: { ru: 'Вертолётный, свободная турбина', en: 'Helicopter, free turbine' } },
+    { id: 'vtwin', objects: 591,
+      name: { ru: 'Мото V-twin', en: 'Motorcycle V-twin' }, sub: { ru: '90°, DOHC 8V, сцепление, 6 передач', en: '90°, DOHC 8V, clutch, 6-speed' } },
+    { id: 'single', objects: 341,
+      name: { ru: 'Мото одноцилиндровый 4Т', en: 'Motorcycle single 4-stroke' }, sub: { ru: 'DOHC 4V, балансирный вал, 6 передач', en: 'DOHC 4V, balance shaft, 6-speed' } },
+    { id: 'twostroke', objects: 122,
+      name: { ru: 'Мото двухтактный 2Т', en: 'Motorcycle two-stroke' }, sub: { ru: '250 см³, лепестковый клапан, 6 передач', en: '250 cc, reed valve, 6-speed' } },
   ],
 
   // Музыкальные YouTube-каналы
@@ -175,10 +191,10 @@ window.CONTENT = {
         'Полный пакет — $99 на itch.io; лицензия для приложений и игр — $299',
       ],
       head_buy: 'Купить на itch.io',
-      eng_num: 'Модели 05 — 07',
+      eng_num: 'Модели 05 — 14',
       eng_t: 'Двигатели в разрезе 3D',
-      eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя.',
-      eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_parts: 'деталей',
+      eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя; ссылки на покупку остальных двигателей скоро появятся.',
+      eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_buy: 'Где купить ↗', eng_soon: 'Ссылка на покупку — скоро', eng_parts: 'деталей',
       hero_kicker: 'Студия цифрового контента',
       hero_title: 'Видео, 3D,<br><em>бренды</em> и&nbsp;игры',
       hero_text: 'Снимаем без съёмок ролики для застройщиков и отелей, делаем 3D-персонажей, фирменные стили, игры для Roblox и музыку. Каждую работу можно открыть и рассмотреть крупно.',
@@ -291,10 +307,10 @@ window.CONTENT = {
         'Complete package — $99 on itch.io; the app and game licence — $299',
       ],
       head_buy: 'Buy on itch.io',
-      eng_num: 'Models 05 — 07',
+      eng_num: 'Models 05 — 14',
       eng_t: 'Engine cutaways in 3D',
-      eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page.',
-      eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_parts: 'parts',
+      eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page; purchase links for the other engines are coming soon.',
+      eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_buy: 'Where to buy ↗', eng_soon: 'Purchase link coming soon', eng_parts: 'parts',
       hero_kicker: 'Digital content studio',
       hero_title: 'Video, 3D,<br><em>brands</em> &amp;&nbsp;games',
       hero_text: 'We make videos for developers and hotels without a film crew, plus 3D characters, brand identities, Roblox games, and music. Open any project to see it up close.',

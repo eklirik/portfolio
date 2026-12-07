@@ -419,6 +419,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .eng__meta { font-size: 12px; color: #d3cfc8; margin-top: 4px; }
 .eng__cta { margin-top: auto; padding-top: 10px; font: 600 13px/1 var(--text); color: var(--accent-2); transition: letter-spacing .3s; }
 .eng:hover .eng__cta { letter-spacing: .02em; }
+.eng--soon .eng__cta { color: var(--on-dark-muted); font-weight: 500; }
+.eng--soon:hover .eng__cta { letter-spacing: 0; }
 @media (prefers-reduced-motion: reduce) { .eng, .eng__img img, .eng__img::after { transition: none; } }
 
 /* ---------- responsive ---------- */
