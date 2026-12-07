@@ -296,6 +296,24 @@
     }
   }
 
+  // ---------- 3D: анатомия лошади — промо-петля, «Что внутри», ролики RU/EN (#horseVideos), покупка на itch ----------
+  function renderHorse() {
+    const H = C.horse || {};
+    if (!$('#horseFeat')) return;
+    $('#horseFeat').innerHTML = (t('horse_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    $('#horseBtns').innerHTML = H.itch
+      ? `<a class="btn btn--accent" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('horse_buy'))}</a>` : '';
+    const pv = $('#horsePromo');
+    if (pv) {
+      const src = `media/horse/tour_${lang}.mp4`;
+      pv.poster = `media/horse/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#horseVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -394,6 +412,7 @@
     renderMusic();
     renderAnatomy();
     renderOrgans();
+    renderHorse();
     renderEngines();
     renderContacts();
     renderStats();

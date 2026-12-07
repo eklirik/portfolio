@@ -24,6 +24,10 @@ window.CONTENT = {
     itch: 'https://eklirik.itch.io/internal-organs-3d',
     page: { ru: 'organs/', en: 'organs/en/' },
   },
+  // 3D: анатомия лошади (Horse Anatomy 3D, eklirik\VET) — блок #horse, ролики media/horse/tour_{ru,en}.mp4
+  horse: {
+    itch: 'https://eklirik.itch.io/horse-anatomy-3d',
+  },
   // 3D: двигатели в разрезе — карточка на каждый двигатель (#engines); page = своя страница (tools/seo_engines.py),
   // без страницы карточка ведёт на itch.io
   engines: [
@@ -35,8 +39,7 @@ window.CONTENT = {
       name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
     { id: 'turbofan', objects: 104, itch: 'https://eklirik.itch.io/turbofan-engine-3d',
       name: { ru: 'Турбо­вентиляторный', en: 'Turbofan' }, sub: { ru: 'Авиационный двухвальный ТРДД', en: 'Two-spool high-bypass jet engine' } },
-    { id: 'vtwin', objects: 591, itch: 'https://eklirik.itch.io/v-twin-motorcycle-engine-3d',
-      name: { ru: 'Мотоциклетный V-twin', en: 'Motorcycle V-twin' }, sub: { ru: '90°, DOHC 8V, сцепление, 6-ступенчатая КПП', en: '90°, DOHC 8V, clutch, 6-speed gearbox' } },
+    // V-twin снят с продажи 2026-12-07: его страница itch отдана лошади (решение пользователя)
   ],
 
   // Музыкальные YouTube-каналы
@@ -141,7 +144,21 @@ window.CONTENT = {
         'Тот же масштаб, что у модели мышц: обе кладутся в одну сцену',
       ],
       org_buy: 'Купить на itch.io',
-      eng_num: 'Модели 03 — 07',
+      horse_num: 'Модель 03',
+      horse_t: 'Анатомия лошади в 3D',
+      horse_d: '3D-модель лошади для ветеринаров, студентов, тренеров и массажистов лошадей и 3D-художников: 668 мышц, сухожилий, связок и костей — каждая часть отдельным объектом с названием. Файлы для Blender, Unity и Unreal и интерактивный просмотрщик без интернета.',
+      horse_feats: [
+        '668 объектов: 161 мышца и группа мышц, 41 сухожилие, 25 связок, 177 костей с зубами, 94 хряща, глаза',
+        'Названия на русском, английском и латыни у каждой части',
+        'Карточка каждой мышцы: начало, прикрепление и функция',
+        'Слои мышц от кожных до глубоких и скелет отдельно; щелчком можно убрать мышцу и увидеть, что под ней',
+        'Голова, шея, туловище, передняя и задняя нога до копытной кости, хвост',
+        '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX — около 3 миллионов граней, натуральный размер',
+        'Таблица частей (CSV / JSON): размер, объём и длина каждой мышцы',
+        'Полный пакет — $99 на itch.io; лицензия для приложений и игр — отдельно',
+      ],
+      horse_buy: 'Купить на itch.io',
+      eng_num: 'Модели 04 — 07',
       eng_t: 'Двигатели в разрезе 3D',
       eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя.',
       eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_parts: 'деталей',
@@ -229,7 +246,21 @@ window.CONTENT = {
         'Same scale as the muscle model: both drop into one scene',
       ],
       org_buy: 'Buy on itch.io',
-      eng_num: 'Models 03 — 07',
+      horse_num: 'Model 03',
+      horse_t: 'Horse anatomy in 3D',
+      horse_d: 'A 3D horse for vets, students, equine trainers and massage therapists and 3D artists: 668 muscles, tendons, ligaments and bones — every part a separate, named object. Files for Blender, Unity and Unreal plus an interactive offline viewer.',
+      horse_feats: [
+        '668 objects: 161 muscles and muscle groups, 41 tendons, 25 ligaments, 177 bones with the teeth, 94 cartilages, the eyes',
+        'English, Russian and Latin names for every part',
+        'A card for every muscle: origin, insertion and action',
+        'Muscle layers from cutaneous to deep and the bare skeleton; click a muscle away to see what lies under it',
+        'Head, neck, trunk, forelimb and hind limb down to the coffin bone, tail',
+        '3D model for Blender, Unity and Unreal: .blend, GLB, FBX — about 3 million faces, life size',
+        'Part table (CSV / JSON): size, volume and length of every muscle',
+        'Complete package — $99 on itch.io; the app and game licence is sold separately',
+      ],
+      horse_buy: 'Buy on itch.io',
+      eng_num: 'Models 04 — 07',
       eng_t: 'Engine cutaways in 3D',
       eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page.',
       eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_parts: 'parts',
