@@ -314,6 +314,24 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: голова — промо-петля, «Что внутри», ролики RU/EN (#headVideos), покупка на itch ----------
+  function renderHead() {
+    const H = C.head || {};
+    if (!$('#headFeat')) return;
+    $('#headFeat').innerHTML = (t('head_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    $('#headBtns').innerHTML = H.itch
+      ? `<a class="btn btn--accent" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('head_buy'))}</a>` : '';
+    const pv = $('#headPromo');
+    if (pv) {
+      const src = `media/head/tour_${lang}.mp4`;
+      pv.poster = `media/head/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#headVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -413,6 +431,7 @@
     renderAnatomy();
     renderOrgans();
     renderHorse();
+    renderHead();
     renderEngines();
     renderContacts();
     renderStats();

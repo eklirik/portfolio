@@ -28,6 +28,10 @@ window.CONTENT = {
   horse: {
     itch: 'https://eklirik.itch.io/horse-anatomy-3d',
   },
+  // 3D: голова (Head 3D, eklirik\HEAD) — блок #head, ролики media/head/tour_{ru,en}.mp4
+  head: {
+    itch: 'https://eklirik.itch.io/head-3d-brain-anatomy',
+  },
   // 3D: двигатели в разрезе — карточка на каждый двигатель (#engines); page = своя страница (tools/seo_engines.py),
   // без страницы карточка ведёт на itch.io
   engines: [
@@ -37,8 +41,7 @@ window.CONTENT = {
       name: { ru: 'V8', en: 'V8' }, sub: { ru: 'V-образный 90°, DOHC 32V', en: '90° DOHC 32V' } },
     { id: 'diesel', objects: 496, itch: 'https://eklirik.itch.io/turbo-diesel-engine-3d',
       name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
-    { id: 'turbofan', objects: 104, itch: 'https://eklirik.itch.io/turbofan-engine-3d',
-      name: { ru: 'Турбо­вентиляторный', en: 'Turbofan' }, sub: { ru: 'Авиационный двухвальный ТРДД', en: 'Two-spool high-bypass jet engine' } },
+    // Турбовентиляторный снят с продажи 2026-12-07: его страница itch отдана голове (решение пользователя)
     // V-twin снят с продажи 2026-12-07: его страница itch отдана лошади (решение пользователя)
   ],
 
@@ -158,7 +161,21 @@ window.CONTENT = {
         'Полный пакет — $99 на itch.io; лицензия для приложений и игр — отдельно',
       ],
       horse_buy: 'Купить на itch.io',
-      eng_num: 'Модели 04 — 07',
+      head_num: 'Модель 04',
+      head_t: 'Голова в 3D: мозг, артерии, глаза, зубы',
+      head_d: '3D-модель головы для студентов-медиков и стоматологов, преподавателей, врачей и 3D-художников: головной мозг с извилинами, 108 артерий мозга с виллизиевым кругом, оба глаза с глазницей и 28 зубов — 332 объекта с названиями. Файлы для Blender, Unity и Unreal и интерактивный просмотрщик без интернета.',
+      head_feats: [
+        '332 объекта: мозг (104), артерии мозга (108), глаза и глазница (90), зубы и дёсны (30)',
+        'Названия на русском, английском и латыни у каждой части',
+        'Карточки: где находится, функция, кровоснабжение, заболевания, размеры по модели',
+        '15 функциональных зон коры, бассейны артерий, 7 путей по шагам — ликвор, зрение, слух…',
+        'Зубная формула FDI, Universal и Palmer; викторина, срезы, разнесение частей',
+        '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX — около 1,5 миллиона граней',
+        'Тот же масштаб, что у моделей мышц и органов: кладутся в одну сцену',
+        'Полный пакет — $99 на itch.io; лицензия для приложений и игр — $299',
+      ],
+      head_buy: 'Купить на itch.io',
+      eng_num: 'Модели 05 — 07',
       eng_t: 'Двигатели в разрезе 3D',
       eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя.',
       eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_parts: 'деталей',
@@ -260,7 +277,21 @@ window.CONTENT = {
         'Complete package — $99 on itch.io; the app and game licence is sold separately',
       ],
       horse_buy: 'Buy on itch.io',
-      eng_num: 'Models 04 — 07',
+      head_num: 'Model 04',
+      head_t: 'Head in 3D: brain, arteries, eyes, teeth',
+      head_d: 'A 3D head for medical and dental students, teachers, doctors and 3D artists: the brain with its gyri, 108 cerebral arteries with the circle of Willis, both eyes with the orbit and 28 teeth — 332 named objects. Files for Blender, Unity and Unreal plus an interactive offline viewer.',
+      head_feats: [
+        '332 objects: brain (104), cerebral arteries (108), eyes and orbit (90), teeth and gums (30)',
+        'English, Russian and Latin names for every part',
+        'Cards: location, function, blood supply, disorders, sizes measured on the model',
+        '15 functional areas of the cortex, artery territories, 7 pathways step by step — CSF, vision, hearing…',
+        'Dental chart in FDI, Universal and Palmer; quiz, sections, exploded view',
+        '3D model for Blender, Unity and Unreal: .blend, GLB, FBX — about 1.5 million faces',
+        'Same scale as the muscle and organ models: they drop into one scene',
+        'Complete package — $99 on itch.io; the app and game licence — $299',
+      ],
+      head_buy: 'Buy on itch.io',
+      eng_num: 'Models 05 — 07',
       eng_t: 'Engine cutaways in 3D',
       eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page.',
       eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_parts: 'parts',
