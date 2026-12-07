@@ -29,7 +29,7 @@ window.CONTENT = {
   engines: [
     { id: 'i4', objects: 522, itch: 'https://eklirik.itch.io/inline-4-engine-3d', page: { ru: 'engines/i4/', en: 'engines/i4/en/' },
       name: { ru: 'Рядный 4-цилиндровый', en: 'Inline-4' }, sub: { ru: 'Бензиновый DOHC 16V, цепь ГРМ', en: 'Petrol DOHC 16V, timing chain' } },
-    { id: 'v8', objects: 1009, itch: 'https://eklirik.itch.io/v8-engine-3d',
+    { id: 'v8', objects: 1009, itch: 'https://eklirik.itch.io/v8-engine-3d', page: { ru: 'engines/v8/', en: 'engines/v8/en/' },
       name: { ru: 'V8', en: 'V8' }, sub: { ru: 'V-образный 90°, DOHC 32V', en: '90° DOHC 32V' } },
     { id: 'diesel', objects: 496, itch: 'https://eklirik.itch.io/turbo-diesel-engine-3d',
       name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
