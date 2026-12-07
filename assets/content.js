@@ -34,7 +34,7 @@ window.CONTENT = {
     { id: 'diesel', objects: 496, itch: 'https://eklirik.itch.io/turbo-diesel-engine-3d',
       name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
     { id: 'turbofan', objects: 104, itch: 'https://eklirik.itch.io/turbofan-engine-3d',
-      name: { ru: 'Турбовентиляторный', en: 'Turbofan' }, sub: { ru: 'Авиационный двухвальный ТРДД', en: 'Two-spool high-bypass jet engine' } },
+      name: { ru: 'Турбо­вентиляторный', en: 'Turbofan' }, sub: { ru: 'Авиационный двухвальный ТРДД', en: 'Two-spool high-bypass jet engine' } },
     { id: 'vtwin', objects: 591, itch: 'https://eklirik.itch.io/v-twin-motorcycle-engine-3d',
       name: { ru: 'Мотоциклетный V-twin', en: 'Motorcycle V-twin' }, sub: { ru: '90°, DOHC 8V, сцепление, 6-ступенчатая КПП', en: '90°, DOHC 8V, clutch, 6-speed gearbox' } },
   ],
