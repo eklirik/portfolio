@@ -336,6 +336,26 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: сердце и сосуды — промо-петля, «Что внутри», ролики RU/EN (#heartVideos), покупка на itch ----------
+  function renderHeart() {
+    const H = C.heart || {};
+    if (!$('#heartFeat')) return;
+    $('#heartFeat').innerHTML = (t('heart_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('heart_buy'))}</a>`;
+    $('#heartBtns').innerHTML = html;
+    const pv = $('#heartPromo');
+    if (pv) {
+      const src = `media/heart/tour_${lang}.mp4`;
+      pv.poster = `media/heart/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#heartVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -438,6 +458,7 @@
     renderOrgans();
     renderHorse();
     renderHead();
+    renderHeart();
     renderEngines();
     renderContacts();
     renderStats();
