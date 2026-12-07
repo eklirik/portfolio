@@ -18,22 +18,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/organs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/organs/en/"/>
   </url>
-  <url><loc>https://eklirik.com/engines/i4/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/i4/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/i4/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/engines/i4/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/i4/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/i4/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/engines/v8/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/v8/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/v8/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/engines/v8/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/v8/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/v8/en/"/>
-  </url>
   <url><loc>https://eklirik.com/horse/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/horse/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/horse/en/"/>
@@ -57,5 +41,85 @@
   <url><loc>https://eklirik.com/heart/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/i4/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/i4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/i4/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/i4/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/i4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/i4/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/v8/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/v8/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/v8/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/v8/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/v8/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/v8/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/diesel/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/diesel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/diesel/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/diesel/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/diesel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/diesel/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/boxer/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/boxer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/boxer/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/boxer/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/boxer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/boxer/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/rotary/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/rotary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/rotary/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/rotary/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/rotary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/rotary/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/turbofan/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/turbofan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/turbofan/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/turbofan/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/turbofan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/turbofan/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/turboshaft/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/turboshaft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/turboshaft/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/turboshaft/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/turboshaft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/turboshaft/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/vtwin/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/vtwin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/vtwin/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/vtwin/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/vtwin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/vtwin/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/single/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/single/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/single/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/single/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/single/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/single/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/twostroke/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/twostroke/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/twostroke/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/engines/twostroke/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/twostroke/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/twostroke/en/"/>
   </url>
 </urlset>
