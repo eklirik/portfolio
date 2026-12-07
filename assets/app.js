@@ -296,6 +296,28 @@
     }
   }
 
+  // ---------- 3D: двигатели — карточка на каждый двигатель ----------
+  function partsWord(n) {
+    if (lang !== 'ru') return t('eng_parts');
+    const a = n % 10, b = n % 100;
+    return a === 1 && b !== 11 ? 'деталь' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'детали' : 'деталей';
+  }
+  function renderEngines() {
+    const box = $('#engCards');
+    if (!box) return;
+    box.innerHTML = (C.engines || []).map((g) => {
+      const page = g.page ? (g.page[lang] || g.page.ru) : '';
+      const href = page || g.itch;
+      const ext = page ? '' : ' target="_blank" rel="noopener"';
+      const name = g.name[lang] || g.name.ru;
+      return `<a class="eng reveal" href="${esc(href)}"${ext}>
+        <span class="eng__img"><img src="media/engines/card-${esc(g.id)}.webp" alt="${esc(name)} — 3D" loading="lazy" decoding="async" width="640" height="480"></span>
+        <span class="eng__body"><span class="eng__name">${esc(name)}</span><span class="eng__sub">${esc(g.sub[lang] || g.sub.ru)}</span>
+        <span class="eng__meta">${g.objects} ${esc(partsWord(g.objects))} · $99</span>
+        <span class="eng__cta">${esc(t(page ? 'eng_more' : 'eng_itch'))}</span></span></a>`;
+    }).join('');
+  }
+
   // промо-петля: без кнопок и звука, играет, пока окошко на экране
   function bindAnatomy() {
     const promos = $$('.anat__promo video');
@@ -372,6 +394,7 @@
     renderMusic();
     renderAnatomy();
     renderOrgans();
+    renderEngines();
     renderContacts();
     renderStats();
     watchReveal();

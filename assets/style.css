@@ -397,6 +397,28 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .anat__frame { aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid var(--dark-line); }
 .anat__frame video { width: 100%; height: 100%; object-fit: contain; background: #000; }
 
+/* ---------- двигатели: карточка на каждый двигатель, лёгкая анимация при наведении ---------- */
+.engs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.eng { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--on-dark);
+  background: var(--dark-2); border: 1px solid var(--dark-line);
+  transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s, border-color .35s; }
+.eng:hover, .eng:focus-visible { transform: translateY(-6px); border-color: rgba(255, 106, 43, .55);
+  box-shadow: 0 24px 50px -28px rgba(255, 106, 43, .55); }
+.eng__img { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 60%, #22232a, #111215); }
+.eng__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.eng:hover .eng__img img { transform: scale(1.07) rotate(-.6deg); }
+.eng__img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, .12) 50%, transparent 65%);
+  transform: translateX(-120%); transition: transform .8s; }
+.eng:hover .eng__img::after { transform: translateX(120%); }
+.eng__body { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; flex: 1; }
+.eng__name { font: 600 17px/1.2 var(--display); }
+.eng__sub { font-size: 13px; color: var(--on-dark-muted); }
+.eng__meta { font-size: 12px; color: #d3cfc8; margin-top: 4px; }
+.eng__cta { margin-top: auto; padding-top: 10px; font: 600 13px/1 var(--text); color: var(--accent-2); transition: letter-spacing .3s; }
+.eng:hover .eng__cta { letter-spacing: .02em; }
+@media (prefers-reduced-motion: reduce) { .eng, .eng__img img, .eng__img::after { transition: none; } }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
   .modal__box { grid-template-columns: 1fr 340px; }

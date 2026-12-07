@@ -24,6 +24,20 @@ window.CONTENT = {
     itch: 'https://eklirik.itch.io/internal-organs-3d',
     page: { ru: 'organs/', en: 'organs/en/' },
   },
+  // 3D: двигатели в разрезе — карточка на каждый двигатель (#engines); page = своя страница (tools/seo_engines.py),
+  // без страницы карточка ведёт на itch.io
+  engines: [
+    { id: 'i4', objects: 522, itch: 'https://eklirik.itch.io/inline-4-engine-3d', page: { ru: 'engines/i4/', en: 'engines/i4/en/' },
+      name: { ru: 'Рядный 4-цилиндровый', en: 'Inline-4' }, sub: { ru: 'Бензиновый DOHC 16V, цепь ГРМ', en: 'Petrol DOHC 16V, timing chain' } },
+    { id: 'v8', objects: 1009, itch: 'https://eklirik.itch.io/v8-engine-3d',
+      name: { ru: 'V8', en: 'V8' }, sub: { ru: 'V-образный 90°, DOHC 32V', en: '90° DOHC 32V' } },
+    { id: 'diesel', objects: 496, itch: 'https://eklirik.itch.io/turbo-diesel-engine-3d',
+      name: { ru: 'Турбодизель', en: 'Turbo-diesel' }, sub: { ru: 'Рядный 4-цилиндровый, Common Rail, турбина', en: 'Inline-4, common rail, turbocharger' } },
+    { id: 'turbofan', objects: 104, itch: 'https://eklirik.itch.io/turbofan-engine-3d',
+      name: { ru: 'Турбовентиляторный', en: 'Turbofan' }, sub: { ru: 'Авиационный двухвальный ТРДД', en: 'Two-spool high-bypass jet engine' } },
+    { id: 'vtwin', objects: 591, itch: 'https://eklirik.itch.io/v-twin-motorcycle-engine-3d',
+      name: { ru: 'Мотоциклетный V-twin', en: 'Motorcycle V-twin' }, sub: { ru: '90°, DOHC 8V, сцепление, 6-ступенчатая КПП', en: '90°, DOHC 8V, clutch, 6-speed gearbox' } },
+  ],
 
   // Музыкальные YouTube-каналы
   music: [
@@ -127,6 +141,10 @@ window.CONTENT = {
         'Тот же масштаб, что у модели мышц: обе кладутся в одну сцену',
       ],
       org_buy: 'Купить на itch.io',
+      eng_num: 'Модели 03 — 07',
+      eng_t: 'Двигатели в разрезе 3D',
+      eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя.',
+      eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_parts: 'деталей',
       hero_kicker: 'Студия цифрового контента',
       hero_title: 'Видео, 3D,<br><em>бренды</em> и&nbsp;игры',
       hero_text: 'Снимаем без съёмок ролики для застройщиков и отелей, делаем 3D-персонажей, фирменные стили, игры для Roblox и музыку. Каждую работу можно открыть и рассмотреть крупно.',
@@ -211,6 +229,10 @@ window.CONTENT = {
         'Same scale as the muscle model: both drop into one scene',
       ],
       org_buy: 'Buy on itch.io',
+      eng_num: 'Models 03 — 07',
+      eng_t: 'Engine cutaways in 3D',
+      eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page.',
+      eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_parts: 'parts',
       hero_kicker: 'Digital content studio',
       hero_title: 'Video, 3D,<br><em>brands</em> &amp;&nbsp;games',
       hero_text: 'We make videos for developers and hotels without a film crew, plus 3D characters, brand identities, Roblox games, and music. Open any project to see it up close.',
