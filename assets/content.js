@@ -30,9 +30,9 @@ window.CONTENT = {
     page: { ru: 'horse/', en: 'horse/en/' },
   },
   // 3D: анатомия коровы (Cow Anatomy 3D, eklirik\VET\COW) — блок #cow, ролики media/cow/tour_{ru,en}.mp4;
-  // своей страницы на itch пока нет: кнопка «Ссылка на покупку — скоро» (решение пользователя 2026-12-08)
+  // страница itch — на втором аккаунте KiruSho21 (у eklirik лимит проектов), с 2026-12-09
   cow: {
-    itch: '',
+    itch: 'https://kirusho21.itch.io/cow-anatomy-3d',
     page: { ru: 'cow/', en: 'cow/en/' },
   },
   // 3D: голова (Head 3D, eklirik\HEAD) — блок #head, ролики media/head/tour_{ru,en}.mp4
@@ -200,7 +200,7 @@ window.CONTENT = {
         'Карточки: у мышц — начало, прикрепление, функция и нерв; у вымени и лимфоузлов — свои поля',
         'Слои мышц от кожных до глубоких и скелет отдельно; щелчком можно убрать мышцу и увидеть, что под ней',
         '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX — около 3,6 миллиона граней, натуральный размер',
-        'Полный пакет — $99, с лицензией для приложений — $299; ссылка на покупку — скоро',
+        'Полный пакет — $99 на itch.io; лицензия для приложений и игр — $299',
       ],
       cow_soon: 'Ссылка на покупку — скоро',
       head_num: 'Модель 05',
@@ -344,7 +344,7 @@ window.CONTENT = {
         'Cards: origin, insertion, action and nerve for the muscles; their own fields for the udder and the lymph nodes',
         'Muscle layers from cutaneous to deep, the skeleton on its own; click a muscle away to see beneath it',
         '3D model for Blender, Unity and Unreal: .blend, GLB, FBX — about 3.6 million faces, real-world size',
-        'Complete package $99, with the App licence $299; buy link coming soon',
+        'Complete package — $99 on itch.io; the app and game licence — $299',
       ],
       cow_soon: 'Buy link coming soon',
       head_num: 'Model 05',
