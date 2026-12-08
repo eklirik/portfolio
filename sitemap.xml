@@ -18,30 +18,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/organs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/organs/en/"/>
   </url>
-  <url><loc>https://eklirik.com/horse/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/horse/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/horse/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/horse/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/horse/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/horse/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/head/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/head/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/head/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/head/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/head/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/head/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/heart/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart/en/"/>
-  </url>
-  <url><loc>https://eklirik.com/heart/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart/en/"/>
-  </url>
   <url><loc>https://eklirik.com/engines/i4/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/i4/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/i4/en/"/>
@@ -121,5 +97,37 @@
   <url><loc>https://eklirik.com/engines/twostroke/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/engines/twostroke/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/engines/twostroke/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/horse/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/horse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/horse/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/horse/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/horse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/horse/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/cow/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/cow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/cow/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/cow/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/cow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/cow/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/head/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/head/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/head/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/head/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/head/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/head/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/heart/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/heart/en/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart/en/"/>
   </url>
 </urlset>
