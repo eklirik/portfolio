@@ -316,6 +316,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: анатомия коровы — промо-петля, «Что внутри», ролики RU/EN (#cowVideos); ссылки на покупку пока нет ----------
+  function renderCow() {
+    const H = C.cow || {};
+    if (!$('#cowFeat')) return;
+    $('#cowFeat').innerHTML = (t('cow_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    html += H.itch ? `<a class="btn btn--ghost" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('horse_buy'))}</a>`
+      : `<span class="btn btn--ghost" aria-disabled="true" style="opacity:.75;cursor:default">${esc(t('cow_soon'))}</span>`;
+    $('#cowBtns').innerHTML = html;
+    const pv = $('#cowPromo');
+    if (pv) {
+      const src = `media/cow/tour_${lang}.mp4`;
+      pv.poster = `media/cow/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#cowVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: голова — промо-петля, «Что внутри», ролики RU/EN (#headVideos), покупка на itch ----------
   function renderHead() {
     const H = C.head || {};
@@ -457,6 +478,7 @@
     renderAnatomy();
     renderOrgans();
     renderHorse();
+    renderCow();
     renderHead();
     renderHeart();
     renderEngines();
