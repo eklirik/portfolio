@@ -377,6 +377,26 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: лицо и шея — промо-петля, «Что внутри», ролики RU/EN (#faceVideos), покупка на itch ----------
+  function renderFace() {
+    const H = C.face || {};
+    if (!$('#faceFeat')) return;
+    $('#faceFeat').innerHTML = (t('face_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('face_buy'))}</a>`;
+    $('#faceBtns').innerHTML = html;
+    const pv = $('#facePromo');
+    if (pv) {
+      const src = `media/face/tour_${lang}.mp4`;
+      pv.poster = `media/face/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#faceVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -481,6 +501,7 @@
     renderCow();
     renderHead();
     renderHeart();
+    renderFace();
     renderEngines();
     renderContacts();
     renderStats();
