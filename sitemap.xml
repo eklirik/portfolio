@@ -146,4 +146,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/face/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/face/en/"/>
   </url>
+  <url><loc>https://eklirik.com/dog/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/dog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/dog/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/dog/en/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/dog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/dog/en/"/>
+  </url>
 </urlset>
