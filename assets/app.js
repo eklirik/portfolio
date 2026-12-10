@@ -397,6 +397,26 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: собака — промо-петля, «Что внутри», ролики RU/EN (#dogVideos), покупка на itch ----------
+  function renderDog() {
+    const H = C.dog || {};
+    if (!$('#dogFeat')) return;
+    $('#dogFeat').innerHTML = (t('dog_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('dog_buy'))}</a>`;
+    $('#dogBtns').innerHTML = html;
+    const pv = $('#dogPromo');
+    if (pv) {
+      const src = `media/dog/tour_${lang}.mp4`;
+      pv.poster = `media/dog/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#dogVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -502,6 +522,7 @@
     renderHead();
     renderHeart();
     renderFace();
+    renderDog();
     renderEngines();
     renderContacts();
     renderStats();
