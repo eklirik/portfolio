@@ -491,3 +491,12 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
   border-radius: 8px; background: linear-gradient(180deg, #ff8f4f, #ff6a2b); color: #fff; line-height: 1.1; }
 .foot__stat b { font-size: 15px; font-weight: 700; }
 .foot__stat i { font-style: normal; font-size: 10px; opacity: .9; white-space: nowrap; }
+
+/* 3D-презентация новостройки (realty/) — баннер в разделе «Девелопмент» */
+.rlt{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center;margin-top:34px;padding:20px;border:1px solid var(--accent);border-radius:22px}
+.rlt__v{display:block;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.rlt__v video{width:100%;height:100%;object-fit:cover;display:block}
+.rlt__t h3{font-family:var(--display);font-size:clamp(20px,2.4vw,28px);line-height:1.15;margin:6px 0 10px}
+.rlt__t p{line-height:1.55;margin:0 0 6px}
+.rlt__b{margin-top:16px}
+@media(max-width:760px){.rlt{grid-template-columns:1fr}}
