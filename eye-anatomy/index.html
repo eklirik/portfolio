@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анатомия глаза 3D: слои, мышцы, разрезы, ход лучей | EKLIRIK</title>
+<meta name="description" content="3D-модель глаза человека: 63 части — слои глазного яблока, шесть мышц, нервы и слёзный аппарат. Разрезы, разнесённый вид, зрачок, ход лучей. Атлас + Blender, GLB, FBX, OBJ.">
+<meta name="keywords" content="анатомия глаза 3D, 3D модель глаза, строение глаза, глазное яблоко, мышцы глаза, глазодвигательные мышцы, роговица, радужка, хрусталик, сетчатка, зрительный нерв, слёзная железа, аккомодация, близорукость, дальнозоркость, офтальмология, оптометрия, модель глаза для Blender, Unity, Unreal">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://eklirik.com/eye-anatomy/">
+<link rel="alternate" hreflang="ru" href="https://eklirik.com/eye-anatomy/">
+<link rel="alternate" hreflang="en" href="https://eklirik.com/eye-anatomy/en/">
+<link rel="alternate" hreflang="x-default" href="https://eklirik.com/eye-anatomy/en/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="EKLIRIK">
+<meta property="og:url" content="https://eklirik.com/eye-anatomy/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Анатомия глаза 3D: слои, мышцы, разрезы, ход лучей | EKLIRIK">
+<meta property="og:description" content="3D-модель глаза человека: 63 части — слои глазного яблока, шесть мышц, нервы и слёзный аппарат. Разрезы, разнесённый вид, зрачок, ход лучей. Атлас + Blender, GLB, FBX, OBJ.">
+<meta property="og:image" content="https://eklirik.com/media/eye-anatomy/seo/og_ru.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-01">
+<style>
+.ap{background:var(--dark);color:var(--on-dark);font-family:var(--text);min-height:100vh}
+.ap a{color:inherit}
+.ap .wrap{max-width:1160px;margin:0 auto;padding:0 var(--gutter)}
+.ap-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.ap-top .brand{text-decoration:none;font-family:var(--display);font-weight:700;letter-spacing:.04em}
+.ap-top nav a{margin-left:18px;color:var(--on-dark-muted);text-decoration:none}
+.ap-top nav a:hover{color:var(--on-dark)}
+.crumbs{font-size:13px;color:var(--on-dark-muted);margin:8px 0 18px}
+.crumbs a{color:var(--on-dark-muted)}
+.ap h1{font-family:var(--display);font-size:clamp(28px,4.4vw,52px);line-height:1.08;margin:0 0 18px}
+.ap h2{font-family:var(--display);font-size:clamp(22px,3vw,34px);margin:56px 0 18px}
+.ap h3{font-size:18px;margin:12px 0 6px}
+.lead{font-size:clamp(16px,1.6vw,19px);line-height:1.55;max-width:860px;color:#dedad3}
+.who1{color:var(--on-dark-muted);max-width:860px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.btn{display:inline-flex;align-items:center;padding:13px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn--accent{background:var(--accent);color:#fff}
+.btn--ghost{border:1px solid var(--dark-line);color:var(--on-dark)}
+.promo{border-radius:var(--radius);overflow:hidden;background:#000;aspect-ratio:16/9;margin-top:8px}
+.promo video{width:100%;height:100%;object-fit:cover;display:block}
+.feats{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.feat{background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;overflow:hidden}
+.feat img,.shots img{width:100%;height:auto;display:block}
+.feat div{padding:6px 18px 18px}
+.feat p{color:#cfcac2;line-height:1.5;margin:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.shots figure{margin:0;background:#0b0d13;border-radius:14px;overflow:hidden}
+.shots figcaption{font-size:13px;color:var(--on-dark-muted);padding:8px 12px 10px}
+.eds{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.ed{border:1px solid var(--dark-line);border-radius:18px;padding:18px 22px}
+.ed h3{font-family:var(--display);color:var(--accent-2)}
+.ed li,.who li{margin:6px 0;line-height:1.45}
+table.spec{border-collapse:collapse;width:100%;max-width:900px}
+.spec th,.spec td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--dark-line);vertical-align:top}
+.spec th{width:200px;color:var(--on-dark-muted);font-weight:600}
+.vid{max-width:960px;border-radius:var(--radius);overflow:hidden;background:#000}
+.vid video{width:100%;display:block}
+.buy{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.buy a{display:block;border:1px solid var(--dark-line);border-radius:14px;padding:14px 16px;text-decoration:none}
+.buy a b{display:block;font-size:17px}.buy a span{color:var(--on-dark-muted);font-size:14px}
+.buy a:hover{border-color:var(--accent)}
+details{border-bottom:1px solid var(--dark-line);padding:14px 0;max-width:900px}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details p{color:#cfcac2;line-height:1.55}
+.credit{color:var(--on-dark-muted);font-size:13px;margin-top:48px;max-width:900px}
+.ap-foot{border-top:1px solid var(--dark-line);margin-top:40px;padding:24px 0 40px;color:var(--on-dark-muted);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+.ap-top nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ap-top nav a{margin-left:0}
+.ap-top .btn{padding:9px 16px;font-size:14px}
+.lsw{display:inline-flex;border:1px solid var(--accent);border-radius:999px;overflow:hidden}
+.lsw a{padding:8px 15px;font-weight:700;color:var(--on-dark)!important;text-decoration:none;font-size:14px}
+.lsw a.on{background:var(--accent);color:#fff!important}
+.h2row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:56px 0 18px}
+.h2row h2{margin:0}
+.note{color:var(--on-dark-muted);margin:-6px 0 18px;font-size:14px}
+.fv{position:relative;background:#000;aspect-ratio:16/9}
+.fv video,.fv img{width:100%;height:100%;object-fit:cover;display:block}
+.fv__play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.fv.on .fv__play{display:none}
+.vtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.vtabs button{padding:9px 16px;border-radius:999px;border:1px solid var(--dark-line);background:none;color:var(--on-dark);font:700 14px var(--text);cursor:pointer}
+.vtabs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+@media(max-width:640px){.ap-top nav>a:not(.btn){display:none}.spec th{width:120px}}
+
+.feats--guide{grid-template-columns:repeat(auto-fill,minmax(min(460px,100%),1fr))}
+.gv{aspect-ratio:16/9;background:#000;cursor:pointer}
+.gv video{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужен ли интернет для атласа (просмотрщика / Viewer)?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Атлас (просмотрщик / Viewer) — один HTML-файл: двойной щелчок, и он открывается в браузере на Windows, macOS или Linux без установки. Есть и программа .exe для Windows и .app для macOS."}}, {"@type": "Question", "name": "Подходит ли модель для Unity и Unreal Engine?", "acceptedAnswer": {"@type": "Answer", "text": "Да: GLB и FBX, группы по разделам анатомии глаза, названия в свойствах объектов. Для приложений и игр с моделью внутри нужна лицензия для приложений."}}, {"@type": "Question", "name": "Можно ли использовать модель в коммерческих целях?", "acceptedAnswer": {"@type": "Answer", "text": "Да: стандартная лицензия разрешает рендеры, видео, курсы, презентации и печать, в том числе коммерческие. Для приложений, игр и сайтов с моделью внутри есть отдельная лицензия для приложений (оплата один раз, пакет Complete включён). Продавать или передавать модель как отдельную 3D-модель нельзя."}}, {"@type": "Question", "name": "Можно ли вернуть покупку?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это цифровой товар: файлы доступны сразу после оплаты, поэтому возврата нет. Перед покупкой посмотрите видеообзор и прочитайте описание."}}, {"@type": "Question", "name": "Что показывает раздел «Оптика»?", "acceptedAnswer": {"@type": "Answer", "text": "Ход параллельных лучей и лучей от близкого предмета через роговицу и хрусталик: при норме они сходятся на сетчатке, при близорукости перед ней, при дальнозоркости за ней. Ошибку можно задать в диоптриях и включить очковую линзу. Это учебная схема, а не расчёт для конкретного глаза."}}, {"@type": "Question", "name": "Где лежит слёзная железа?", "acceptedAnswer": {"@type": "Answer", "text": "Большая, глазничная часть лежит поверх апоневроза мышцы, поднимающей верхнее веко, — так она и показана в модели. Меньшая, вековая часть находится под апоневрозом; отдельным объектом её нет."}}, {"@type": "Question", "name": "Это медицинская модель?", "acceptedAnswer": {"@type": "Answer", "text": "Это учебная и справочная модель, не медицинское изделие и не для диагностики или лечения. Движения и оптика — учебные схемы."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://eklirik.com/"}, {"@type": "ListItem", "position": 2, "name": "3D-модели", "item": "https://eklirik.com/#pro3d"}, {"@type": "ListItem", "position": 3, "name": "Глаз: анатомия 3D — слои, мышцы, оптика", "item": "https://eklirik.com/eye-anatomy/"}]}, {"@type": "VideoObject", "name": "Глаз: анатомия 3D — что умеет просмотрщик", "description": "Интерактивный 3D-атлас глаза за 51 секунду: карточки, прозрачный глаз, разрезы, разнесённый вид, движения мышц, зрачок и хрусталик, ход лучей.", "thumbnailUrl": "https://eklirik.com/media/eye-anatomy/guide_ru.jpg", "contentUrl": "https://eklirik.com/media/eye-anatomy/guide_ru.mp4", "uploadDate": "2026-12-12T18:00:00+04:00", "duration": "PT51S"}]}</script>
+</head>
+<body class="ap">
+<div class="wrap">
+<header class="ap-top">
+  <a class="brand" href="../">EKLIRIK</a>
+  <nav><a href="../#pro3d">3D-модели</a><a class="btn btn--ghost" href="../#eye">← На главную</a><div class="lsw" role="group" aria-label="Language"><a href="https://eklirik.com/eye-anatomy/" hreflang="ru" class="on" aria-current="page">RU</a><a href="https://eklirik.com/eye-anatomy/en/" hreflang="en">EN</a></div></nav>
+</header>
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../">Главная</a> › <a href="../#pro3d">3D-модели</a> › Глаз: анатомия 3D — слои, мышцы, оптика</nav>
+<main>
+<h1>Анатомия глаза в 3D — слои глазного яблока, мышцы, зрачок и ход лучей на интерактивной модели</h1>
+<p class="lead">Глаз человека крупно и подробно: 63 части, у каждой название на русском, английском и латыни, и 60 карточек. Это <strong>интерактивный 3D-атлас</strong> (просмотрщик / Viewer): прозрачный глаз, разрезы, разнесённый вид по слоям, работа мышц, зрачка и хрусталика, ход лучей при близорукости и дальнозоркости — без интернета в любом браузере. И это <strong>3D-модель</strong> для Blender, Unity, Unreal Engine и других 3D-программ.</p>
+<p class="who1">Для преподавателей офтальмологии, оптометрии, анатомии и физиологии, студентов-медиков, врачей и оптометристов, медицинских иллюстраторов, 3D-художников и разработчиков обучающих приложений.</p>
+<div class="btns"><span class="btn btn--accent" aria-disabled="true" style="opacity:.8;cursor:default">Ссылка на покупку — скоро</span><a class="btn btn--ghost" href="../#eye">← На главную</a></div>
+<div class="promo fv"><video controls preload="none" playsinline controlslist="nodownload" disablepictureinpicture poster="../media/eye-anatomy/guide_ru.jpg" aria-label="Глаз: анатомия 3D — что умеет просмотрщик"><source src="../media/eye-anatomy/guide_ru.mp4" type="video/mp4"></video><button class="fv__play" type="button" aria-label="Play">▶</button></div>
+<div class="h2row"><h2>Что умеет интерактивный атлас (просмотрщик / Viewer)</h2><div class="lsw" role="group" aria-label="Language"><a href="https://eklirik.com/eye-anatomy/" hreflang="ru" class="on" aria-current="page">RU</a><a href="https://eklirik.com/eye-anatomy/en/" hreflang="en">EN</a></div></div>
+<p class="note">Короткие ролики без звука идут сами; щелчок по ролику — пауза.</p>
+<div class="feats feats--guide"><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/1_menu_ru.jpg" src="../media/eye-anatomy/guide/1_menu_ru.mp4" aria-label="Шесть вкладок"></video></div><div><h3>Шесть вкладок</h3><p>Анатомия, Разрезы, Разнести, Движения, Оптика и «О модели» — всё управление в одной панели слева.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/2_inside_ru.jpg" src="../media/eye-anatomy/guide/2_inside_ru.mp4" aria-label="Внутренние части в прозрачном глазу"></video></div><div><h3>Внутренние части в прозрачном глазу</h3><p>Выберите часть: она мигает жёлтым, а глаз вокруг неё становится прозрачным. Карточка рассказывает о функции, строении, кровоснабжении и клинике.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/3_outside_ru.jpg" src="../media/eye-anatomy/guide/3_outside_ru.mp4" aria-label="Камера сама находит часть"></video></div><div><h3>Камера сама находит часть</h3><p>Мышца, нерв или слёзная железа снаружи — камера поворачивается нужной стороной. «Только эту» оставляет часть без соседей.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/4_sections_ru.jpg" src="../media/eye-anatomy/guide/4_sections_ru.mp4" aria-label="Разрезы"></video></div><div><h3>Разрезы</h3><p>Сагиттальный, горизонтальный, фронтальный и удалённая четверть. Ползунок двигает плоскость, «Другая половина» показывает вторую часть.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/5_explode_ru.jpg" src="../media/eye-anatomy/guide/5_explode_ru.mp4" aria-label="Глаз в разнесённом виде"></video></div><div><h3>Глаз в разнесённом виде</h3><p>17 слоёв от роговицы до зрительного нерва в ряд, с номерами, целиком или разрезанные пополам. Вторая кнопка отодвигает от глаза мышцы и слёзный аппарат.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/6_muscles_ru.jpg" src="../media/eye-anatomy/guide/6_muscles_ru.mp4" aria-label="Движения: шесть мышц"></video></div><div><h3>Движения: шесть мышц</h3><p>Выберите мышцу: она светится, глаз поворачивается, а подпись объясняет её действие и иннервацию. Ползунки направляют взгляд в любую сторону.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/7_pupil_lens_ru.jpg" src="../media/eye-anatomy/guide/7_pupil_lens_ru.mp4" aria-label="Зрачок и хрусталик"></video></div><div><h3>Зрачок и хрусталик</h3><p>Реакция зрачка на свет и темноту. Взгляд вблизи и вдаль: хрусталик становится выпуклее, ресничная мышца работает.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/8_optics_ru.jpg" src="../media/eye-anatomy/guide/8_optics_ru.mp4" aria-label="Оптика: ход лучей"></video></div><div><h3>Оптика: ход лучей</h3><p>Нормальный глаз, близорукость и дальнозоркость: видно, где сходятся лучи. Очковая линза возвращает фокус на сетчатку.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/9_views_ru.jpg" src="../media/eye-anatomy/guide/9_views_ru.mp4" aria-label="Виды, фон и цвет радужки"></video></div><div><h3>Виды, фон и цвет радужки</h3><p>Шесть готовых видов, три фона, три цвета радужки — по одной кнопке. Снимок экрана в PNG, клавиша H прячет меню.</p></div></article><article class="feat"><div class="gv" style="padding:0"><video muted loop playsinline preload="none" disablepictureinpicture poster="../media/eye-anatomy/guide/10_search_ru.jpg" src="../media/eye-anatomy/guide/10_search_ru.mp4" aria-label="Поиск на трёх языках"></video></div><div><h3>Поиск на трёх языках</h3><p>Русский, английский и латынь. Язык меню и карточек переключается одной кнопкой.</p></div></article></div>
+<h2>Что входит</h2>
+<div class="eds"><div class="ed"><h3>Complete</h3><ul><li>3D-модель: Blender (.blend) с процедурными материалами Cycles, студийной камерой и светом; GLB, FBX и OBJ с PBR-материалами и цветом в вершинах</li><li>Ключи формы (morph targets) в .blend, GLB и FBX: зрачок 2 и 7 мм, аккомодация</li><li>Интерактивный атлас (просмотрщик / Viewer) без интернета: один HTML-файл для Windows, macOS и Linux, а также программа .exe и .app</li><li>Данные (CSV / JSON): таблица частей, 60 карточек, действия мышц и схема оптики, на русском и английском</li></ul></div><div class="ed"><h3>Complete + лицензия для приложений</h3><ul><li>Всё из Complete</li><li>Право использовать модель в приложении, игре, на сайте или в VR / AR — платном или бесплатном, без отчислений</li></ul></div></div>
+<h2>Технические характеристики</h2>
+<table class="spec"><tr><th>Объекты</th><td>63: фиброзная оболочка с углом передней камеры, радужка с мышцами, ресничное тело и сосудистая оболочка, хрусталик с капсулой и ядрами, зонулярные волокна, водянистая влага и стекловидное тело, сетчатка с макулой и сосудами, зрительный нерв с оболочками, сосуды глазного яблока, наружные мышцы с блоком и сухожильным кольцом, нервы и глазная артерия, слёзный аппарат, хрящи век</td></tr><tr><th>Полигоны</th><td>около 4 000 000 треугольников</td></tr><tr><th>Материалы</th><td>процедурные материалы Cycles в .blend; в GLB, FBX и OBJ цвет запечён в вершины, прозрачные части полупрозрачные</td></tr><tr><th>Форматы</th><td>.blend (Cycles), GLB (glTF 2.0), FBX, OBJ + офлайн-атлас (просмотрщик) HTML, .exe, .app</td></tr><tr><th>Названия</th><td>у каждого объекта — на русском, английском и латыни; группа и вид — в свойствах</td></tr><tr><th>Масштаб</th><td>натуральная величина, 1 единица = 1 метр; левый глаз с содержимым глазницы — без кожи, век и костей</td></tr></table>
+<h2>Кому подходит</h2>
+<ul class="who"><li>Преподавателям офтальмологии, оптометрии, анатомии и физиологии, авторам курсов</li><li>Студентам-медикам, оптометристам, медсёстрам</li><li>Офтальмологам и оптикам — объяснить пациенту диагноз, очки или операцию</li><li>Медицинским иллюстраторам и 3D-художникам</li><li>Разработчикам обучающих, VR- и медицинских приложений (нужна лицензия для приложений)</li></ul>
+<h2>Где купить</h2>
+<div class="buy"><a aria-disabled="true" style="cursor:default"><b>itch.io — скоро</b><span>Complete</span></a><a aria-disabled="true" style="cursor:default"><b>itch.io — скоро</b><span>Complete + лицензия для приложений</span></a></div>
+<h2>Частые вопросы</h2>
+<details><summary>Нужен ли интернет для атласа (просмотрщика / Viewer)?</summary><p>Нет. Атлас (просмотрщик / Viewer) — один HTML-файл: двойной щелчок, и он открывается в браузере на Windows, macOS или Linux без установки. Есть и программа .exe для Windows и .app для macOS.</p></details><details><summary>Подходит ли модель для Unity и Unreal Engine?</summary><p>Да: GLB и FBX, группы по разделам анатомии глаза, названия в свойствах объектов. Для приложений и игр с моделью внутри нужна лицензия для приложений.</p></details><details><summary>Можно ли использовать модель в коммерческих целях?</summary><p>Да: стандартная лицензия разрешает рендеры, видео, курсы, презентации и печать, в том числе коммерческие. Для приложений, игр и сайтов с моделью внутри есть отдельная лицензия для приложений (оплата один раз, пакет Complete включён). Продавать или передавать модель как отдельную 3D-модель нельзя.</p></details><details><summary>Можно ли вернуть покупку?</summary><p>Нет. Это цифровой товар: файлы доступны сразу после оплаты, поэтому возврата нет. Перед покупкой посмотрите видеообзор и прочитайте описание.</p></details><details><summary>Что показывает раздел «Оптика»?</summary><p>Ход параллельных лучей и лучей от близкого предмета через роговицу и хрусталик: при норме они сходятся на сетчатке, при близорукости перед ней, при дальнозоркости за ней. Ошибку можно задать в диоптриях и включить очковую линзу. Это учебная схема, а не расчёт для конкретного глаза.</p></details><details><summary>Где лежит слёзная железа?</summary><p>Большая, глазничная часть лежит поверх апоневроза мышцы, поднимающей верхнее веко, — так она и показана в модели. Меньшая, вековая часть находится под апоневрозом; отдельным объектом её нет.</p></details><details><summary>Это медицинская модель?</summary><p>Это учебная и справочная модель, не медицинское изделие и не для диагностики или лечения. Движения и оптика — учебные схемы.</p></details>
+<p class="credit">Глазное яблоко со всеми слоями построено автором по размерам из учебников (Gray&#x27;s Anatomy, 1918; OpenStax Anatomy and Physiology 2e). Мышцы, нервы глазницы, глазная артерия, слёзный аппарат и хрящи век — на основе BodyParts3D, © The Database Center for Life Science, лицензия CC BY 4.0, переработаны и подогнаны автором. Блок, материалы, движения, оптика и тексты — работа автора.</p>
+</main>
+<footer class="ap-foot"><a href="../">← Все работы студии</a><span>© 2026 EKLIRIK — Студия цифрового контента EKLIRIK</span><a href="https://t.me/ekLirik19" target="_blank" rel="noopener">Telegram: @ekLirik19</a></footer>
+</div>
+<script>document.addEventListener('play',function(e){if(!e.target.controls)return;document.querySelectorAll('video[controls]').forEach(function(v){if(v!==e.target)v.pause()});var f=e.target.closest('.fv');if(f)f.classList.add('on')},true);document.querySelectorAll('.fv__play').forEach(function(b){b.onclick=function(){b.parentNode.querySelector('video').play()}});document.querySelectorAll('.vtabs button').forEach(function(b){b.onclick=function(){var v=document.getElementById('tourV');v.poster=b.dataset.poster;v.src=b.dataset.src;document.querySelectorAll('.vtabs button').forEach(function(x){x.classList.toggle('on',x===b)});v.play()}});</script><script>(function(){var vs=[].slice.call(document.querySelectorAll('.gv video'));if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){vs.forEach(function(v){v.controls=true});return}var go=function(v){var p=v.play();if(p)p.catch(function(){v.controls=true})};var io=new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;v._in=x.isIntersecting;if(!v._in)v.pause();else if(!v._stop)go(v)})},{threshold:.35});vs.forEach(function(v){v.muted=true;io.observe(v);v.onclick=function(){if(v.controls)return;v._stop=!v.paused;if(v._stop)v.pause();else go(v)}})})();</script>
+<script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');ym(114337925,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script><noscript><div><img src="https://mc.yandex.ru/watch/114337925" style="position:absolute;left:-9999px" alt=""></div></noscript>
+</body>
+</html>
