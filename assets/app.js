@@ -417,6 +417,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: анатомия сердца — промо-петля, «Что внутри», ролики RU/EN (#hanatVideos), покупка на itch ----------
+  function renderHanat() {
+    const H = C.hanat || {};
+    if (!$('#hanatFeat')) return;
+    $('#hanatFeat').innerHTML = (t('hanat_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('hanat_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('hanat_soon'))}</span>`;
+    $('#hanatBtns').innerHTML = html;
+    const pv = $('#hanatPromo');
+    if (pv) {
+      const src = `media/heart-anatomy/guide/8_cycle_${lang}.mp4`;
+      pv.poster = `media/heart-anatomy/guide/8_cycle_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#hanatVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -523,6 +544,7 @@
     renderHeart();
     renderFace();
     renderDog();
+    renderHanat();
     renderEngines();
     renderContacts();
     renderStats();
