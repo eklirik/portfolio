@@ -154,4 +154,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/dog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/dog/en/"/>
   </url>
+  <url><loc>https://eklirik.com/heart-anatomy/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart-anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/heart-anatomy/en/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/heart-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/heart-anatomy/en/"/>
+  </url>
 </urlset>
