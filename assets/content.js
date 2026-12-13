@@ -66,9 +66,9 @@ window.CONTENT = {
     page: { ru: 'heart-anatomy/', en: 'heart-anatomy/en/' },
   },
   // 3D: анатомия глаза (Eye Anatomy 3D, eklirik\EYE, 2026-12-12) — блок #eye, промо media/eye-anatomy/guide/5_explode_*
-  // (EYE\tools\eye_tour.py), страницы eye-anatomy/ (tools/seo_models.py eye-anatomy). itch ещё нет, цены не назначены
+  // (EYE\tools\eye_tour.py), страницы eye-anatomy/ (tools/seo_models.py eye-anatomy). itch опубликован 2026-12-12 ($79 / $149)
   eye: {
-    itch: null,
+    itch: 'https://eklirik.itch.io/eye-anatomy-3d',
     page: { ru: 'eye-anatomy/', en: 'eye-anatomy/en/' },
   },
   // 3D: анатомия уха (Ear Anatomy 3D, eklirik\EAR, 2026-12-13) — блок #ear, промо media/ear-anatomy/guide/4_explode_*
@@ -317,8 +317,9 @@ window.CONTENT = {
         'Движения: работа каждой из шести мышц, реакция зрачка на свет, хрусталик вблизи и вдаль',
         'Оптика: ход лучей в норме, при близорукости и дальнозоркости, очковая линза',
         '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX, OBJ — около 4 миллионов треугольников, натуральный размер',
+        'Полный пакет — $79; лицензия для приложений и игр — $149',
       ],
-      eye_more: 'Подробнее о модели и форматах →',
+      eye_more: 'Подробнее о модели, цены и форматы →',
       eye_buy: 'Купить на itch.io',
       eye_soon: 'Ссылка на покупку — скоро',
       ear_num: 'Модель 11',
@@ -540,8 +541,9 @@ window.CONTENT = {
         'Movements: each of the six muscles at work, the pupil light reflex, the lens for near and far',
         'Optics: light rays in a normal eye, in myopia and hyperopia, the spectacle lens',
         '3D model for Blender, Unity and Unreal: .blend, GLB, FBX, OBJ — about 4 million triangles, life size',
+        'Complete package — $79; the app and game licence — $149',
       ],
-      eye_more: 'More about the model and formats →',
+      eye_more: 'More about the model, prices and formats →',
       eye_buy: 'Buy on itch.io',
       eye_soon: 'Buy link coming soon',
       ear_num: 'Model 11',
