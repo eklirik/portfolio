@@ -170,4 +170,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/eye-anatomy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/eye-anatomy/en/"/>
   </url>
+  <url><loc>https://eklirik.com/ear-anatomy/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/ear-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/ear-anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/ear-anatomy/en/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/ear-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/ear-anatomy/en/"/>
+  </url>
 </urlset>
