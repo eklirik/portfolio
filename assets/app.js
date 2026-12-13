@@ -267,14 +267,31 @@
   // ---------- 3D-анатомия ----------
   function renderAnatomy() {
     const A = C.anatomy || {};
-    $('#anatFeat').innerHTML = (t('anat_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
-    // кнопки: страница модели (цены и форматы) и покупка — только itch.io; демо на сайте нет
+    // компактный блок версии 1: ролики и «Что внутри» — на странице anatomy/. Кнопки: страница модели (цены и форматы) и покупка — только itch.io; демо на сайте нет
     const page = A.page ? (A.page[lang] || A.page.ru) : 'anatomy/';
     let html = `<a class="btn btn--accent anat__more" id="anatMore" href="${esc(page)}">${esc(t('anat_more'))}</a>`;
     if (A.itch) html += `<a class="btn btn--ghost" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
     $('#anatBtns').innerHTML = html;
-    // ролик на языке посетителя — первым
-    $('.anat__videos').classList.toggle('en-first', lang === 'en');
+  }
+
+  // ---------- 3D-анатомия, версия 2: цифры и экраны атласа (кнопка справа меняет большую картинку) ----------
+  let an2View = 'squat';
+  function renderAnatomy2() {
+    const A = C.anatomy2, box = $('#an2Views'), img = $('#an2Img');
+    if (!A || !box) return;
+    $('#an2Stats').innerHTML = t('an2_stats').map(([n, s]) => `<li><b>${esc(n)}</b><span>${esc(s)}</span></li>`).join('');
+    $('#an2Split').innerHTML = t('an2_split').map((s) => `<li>${esc(s)}</li>`).join('');
+    const texts = t('an2_views');
+    box.innerHTML = A.views.map((k, i) => `<button type="button" data-view="${k}"><b>${esc(texts[i][0])}</b><span>${esc(texts[i][1])}</span></button>`).join('');
+    const show = (k) => {
+      an2View = k;
+      const src = `media/anatomy/v2/${k}_${lang}.jpg`;
+      if (img.getAttribute('src') !== src) img.src = src;
+      img.alt = texts[A.views.indexOf(k)].join('. ');
+      box.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k)));
+    };
+    box.onclick = (e) => { const b = e.target.closest('button'); if (b) show(b.dataset.view); };
+    show(an2View);
   }
 
   // ---------- 3D: внутренние органы ----------
@@ -600,6 +617,7 @@
     renderGames();
     renderMusic();
     renderAnatomy();
+    renderAnatomy2();
     renderOrgans();
     renderHorse();
     renderCow();
