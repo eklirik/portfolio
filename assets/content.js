@@ -37,7 +37,7 @@ window.CONTENT = {
   // 3D: анатомия коровы (Cow Anatomy 3D, eklirik\VET\COW) — блок #cow, ролики media/cow/tour_{ru,en}.mp4;
   // страница itch — на втором аккаунте KiruSho21 (у eklirik лимит проектов), с 2026-12-09
   cow: {
-    itch: 'https://kirusho21.itch.io/cow-anatomy-3d',
+    itch: 'https://eklirik.itch.io/cow-anatomy-3d',
     page: { ru: 'cow/', en: 'cow/en/' },
   },
   // 3D: голова (Head 3D, eklirik\HEAD) — блок #head, ролики media/head/tour_{ru,en}.mp4
@@ -54,7 +54,7 @@ window.CONTENT = {
   // 3D: лицо и шея (Face & Neck 3D, eklirik\FACE, 2026-12-10) — блок #face, промо 40 с media/face/tour_{ru,en}.mp4
   // (FACE\tools\face_store.py promo / site), страницы face/ (tools/seo_models.py face); itch — аккаунт KiruSho21
   face: {
-    itch: 'https://kirusho21.itch.io/face-and-neck-3d',
+    itch: 'https://eklirik.itch.io/face-and-neck-3d',
     page: { ru: 'face/', en: 'face/en/' },
   },
   // 3D: анатомия собаки (Dog Anatomy 3D, eklirik\VET\DOG_FULL_PACK, 2026-12-11) — блок #dog, промо 61 с
