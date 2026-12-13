@@ -480,6 +480,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: анатомия позвоночника — промо-петля, «Что внутри», ролики RU/EN (#spineVideos), покупка на itch ----------
+  function renderSpine() {
+    const H = C.spine || {};
+    if (!$('#spineFeat')) return;
+    $('#spineFeat').innerHTML = (t('spine_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('spine_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('spine_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('spine_soon'))}</span>`;
+    $('#spineBtns').innerHTML = html;
+    const pv = $('#spinePromo');
+    if (pv) {
+      const src = `media/spine-anatomy/guide/4_apart_${lang}.mp4`;
+      pv.poster = `media/spine-anatomy/guide/4_apart_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#spineVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -589,6 +610,7 @@
     renderHanat();
     renderEye();
     renderEar();
+    renderSpine();
     renderEngines();
     renderContacts();
     renderStats();
