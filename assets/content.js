@@ -72,10 +72,9 @@ window.CONTENT = {
     page: { ru: 'eye-anatomy/', en: 'eye-anatomy/en/' },
   },
   // 3D: анатомия уха (Ear Anatomy 3D, eklirik\EAR, 2026-12-13) — блок #ear, промо media/ear-anatomy/guide/4_explode_*
-  // (EAR\tools\ear_tour.py), страницы ear-anatomy/ (tools/seo_models.py ear-anatomy). $99 / $199; itch ещё не опубликован —
-  // когда будет ссылка, вписать её сюда и в seo_models.py (itch=...)
+  // (EAR\tools\ear_tour.py), страницы ear-anatomy/ (tools/seo_models.py ear-anatomy). $99 / $299; itch опубликован 2026-12-13
   ear: {
-    itch: '',
+    itch: 'https://eklirik.itch.io/ear-anatomy-3d',
     page: { ru: 'ear-anatomy/', en: 'ear-anatomy/en/' },
   },
   // 3D: анатомия позвоночника (Spine Anatomy 3D, eklirik\SPINE, 2026-12-13) — блок #spine, ролики media/spine-anatomy
@@ -339,7 +338,7 @@ window.CONTENT = {
         'Разрезы вдоль слухового прохода, через ось улитки и по височной кости; всё ухо в 13 группах с номерами',
         'Погружение в улитку до кортиева органа (схема 100 : 1) и шесть частых нарушений слуха и равновесия',
         '3D-модель для Blender, Unity и Unreal: .blend, GLB, FBX, OBJ — до 8,6 миллиона треугольников, натуральный размер',
-        'Полный пакет — $99; лицензия для приложений и игр — $199',
+        'Полный пакет — $99; лицензия для приложений и игр — $299',
       ],
       ear_more: 'Подробнее о модели, цены и форматы →',
       ear_buy: 'Купить на itch.io',
@@ -580,7 +579,7 @@ window.CONTENT = {
         'Sections along the ear canal, through the axis of the cochlea and of the temporal bone; the whole ear in 13 numbered groups',
         'A dive into the cochlea down to the organ of Corti (a scheme, 100 : 1) and six common disorders of hearing and balance',
         '3D model for Blender, Unity and Unreal: .blend, GLB, FBX, OBJ — up to 8.6 million triangles, life size',
-        'Complete package — $99; the app and game licence — $199',
+        'Complete package — $99; the app and game licence — $299',
       ],
       ear_more: 'More about the model, prices and formats →',
       ear_buy: 'Buy on itch.io',
