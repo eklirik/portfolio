@@ -459,6 +459,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: анатомия уха — промо-петля, «Что внутри», ролики RU/EN (#earVideos), покупка на itch ----------
+  function renderEar() {
+    const H = C.ear || {};
+    if (!$('#earFeat')) return;
+    $('#earFeat').innerHTML = (t('ear_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('ear_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('ear_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('ear_soon'))}</span>`;
+    $('#earBtns').innerHTML = html;
+    const pv = $('#earPromo');
+    if (pv) {
+      const src = `media/ear-anatomy/guide/4_explode_${lang}.mp4`;
+      pv.poster = `media/ear-anatomy/guide/4_explode_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#earVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -567,6 +588,7 @@
     renderDog();
     renderHanat();
     renderEye();
+    renderEar();
     renderEngines();
     renderContacts();
     renderStats();
