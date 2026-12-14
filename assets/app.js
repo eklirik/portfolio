@@ -518,6 +518,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: пищеварительная система — промо-петля, «Что внутри», ролики RU/EN (#digestVideos), покупка на itch ----------
+  function renderDigest() {
+    const H = C.digest || {};
+    if (!$('#digestFeat')) return;
+    $('#digestFeat').innerHTML = (t('digest_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('digest_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('digest_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('digest_soon'))}</span>`;
+    $('#digestBtns').innerHTML = html;
+    const pv = $('#digestPromo');
+    if (pv) {
+      const src = `media/digestive-system/guide/1_path_${lang}.mp4`;
+      pv.poster = `media/digestive-system/guide/1_path_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#digestVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -629,6 +650,7 @@
     renderEye();
     renderEar();
     renderSpine();
+    renderDigest();
     renderEngines();
     renderContacts();
     renderStats();
