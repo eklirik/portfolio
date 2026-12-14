@@ -194,4 +194,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/digestive-system/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/digestive-system/en/"/>
   </url>
+  <url><loc>https://eklirik.com/muscle-anatomy-v2/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/muscle-anatomy-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/muscle-anatomy-v2/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/muscle-anatomy-v2/en/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/muscle-anatomy-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/muscle-anatomy-v2/en/"/>
+  </url>
 </urlset>

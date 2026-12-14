@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2026-12-12-anat2">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-14-v2">
 </head>
 <body>
 
@@ -127,21 +127,39 @@
         <h2 data-i18n-html="secpro_t">Профессиональные <span class="nw">3D-модели</span></h2>
         <p class="head__text" data-i18n="secpro_d">Не игровые персонажи, а точные модели для работы: обучение, медицина, фитнес, визуализация. К каждой — интерактивный просмотрщик и файлы для Blender, Unity и Unreal.</p>
       </div>
-      <div class="an2" id="anatomy2">
-        <div class="an2__head">
-          <span class="anat__num" data-i18n="an2_num">Новинка · Версия 2</span>
-          <h3 class="an2__title" data-i18n="an2_t">Анатомия мышц в 3D: 173 упражнения</h3>
-          <p class="anat__lead" data-i18n="an2_d">Интерактивный атлас и анимированная 3D-модель для тренеров, врачей ЛФК, преподавателей, студентов и 3D-художников. Включите упражнение и смотрите в каждом кадре, какие мышцы работают. Открывается в браузере без интернета, на русском и английском.</p>
-          <div class="anat__btns"><a class="btn an2__buy" href="https://eklirik.itch.io/muscle-anatomy-3d-v2" target="_blank" rel="noopener" data-i18n="an2_buy">Купить на itch.io — $199</a><span class="an2__lic" data-i18n="an2_lic">С лицензией для приложений и игр — $499</span></div>
+      <div class="anat" id="anatomy2">
+      <div class="anat__head">
+        <span class="anat__num" data-i18n="an2_num">Модель 01 · Версия 2</span>
+        <h3 class="anat__title" data-i18n="an2_t">Анатомия мышц в 3D, версия 2: 173 упражнения</h3>
+        <p class="anat__lead" data-i18n="an2_d">Интерактивный атлас и анимированная 3D-модель для тренеров, врачей ЛФК, преподавателей, студентов, массажистов и 3D-художников. Включите упражнение и смотрите в каждом кадре, какие мышцы работают. Просмотрщик открывается в браузере без интернета, на русском и английском. Файлы для Blender, Unity и Unreal.</p>
+        <div class="anat__btns" id="an2Btns"><a class="btn btn--accent anat__more" href="muscle-anatomy-v2/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a><a class="btn btn--ghost" href="https://eklirik.itch.io/muscle-anatomy-3d-v2" target="_blank" rel="noopener">Купить на itch.io</a></div>
+      </div>
+      <div class="anat__grid">
+        <div class="anat__promo reveal">
+          <video id="an2Promo" muted loop playsinline preload="none" disablepictureinpicture
+            poster="media/muscle-anatomy-v2/guide/0_show_ru.jpg" data-src="media/muscle-anatomy-v2/guide/0_show_ru.mp4" aria-hidden="true"></video>
         </div>
-        <ul class="an2__stats" id="an2Stats"><li><b>173</b><span>упражнения с анимацией</span></li><li><b>193</b><span>мышцы, левая и правая отдельно</span></li><li><b>274</b><span>кости с названиями</span></li><li><b>158</b><span>упражнений с описанием техники</span></li></ul>
-        <ul class="an2__split" id="an2Split"><li>110 спорт и фитнес</li><li>35 ЛФК</li><li>14 растяжка</li><li>14 кардио</li><li>16 выражений лица</li></ul>
-        <div class="an2__show">
-          <div class="an2__screen"><img id="an2Img" src="media/anatomy/v2/squat_ru.jpg" alt="Спорт и фитнес" width="1600" height="900" loading="lazy" decoding="async"></div>
-          <div class="an2__views" id="an2Views"><button type="button" data-view="squat" aria-pressed="true"><b>Спорт и фитнес</b><span>110 упражнений со штангой, гантелями, гирями и своим весом</span></button><button type="button" data-view="rehab" aria-pressed="false"><b>ЛФК</b><span>35 упражнений: исходное положение, шаги, частые ошибки</span></button><button type="button" data-view="stretch" aria-pressed="false"><b>Растяжка</b><span>14 упражнений: видно, какие мышцы растягиваются</span></button><button type="button" data-view="cardio" aria-pressed="false"><b>Кардио</b><span>Дорожка, велотренажёр, гребля и скакалка</span></button><button type="button" data-view="card" aria-pressed="false"><b>Карточка мышцы</b><span>Начало, прикрепление, функция, нерв и упражнения для неё</span></button><button type="button" data-view="workout" aria-pressed="false"><b>Конструктор тренировки</b><span>Подходы, повторы, общая нагрузка и пропущенные мышцы</span></button><button type="button" data-view="quiz" aria-pressed="false"><b>Тест</b><span>Назвать мышцу, найти на модели, узнать по началу или действию</span></button><button type="button" data-view="video" aria-pressed="false"><b>Запись видео</b><span>9:16, 16:9 и 1:1, камера по кругу, своя подпись (Chrome, Edge)</span></button><button type="button" data-view="colour" aria-pressed="false"><b>Цветные мышцы</b><span>У каждой мышцы свой цвет; фон тёмный, серый или белый</span></button><button type="button" data-view="cut" aria-pressed="false"><b>Снять мышцу</b><span>Один щелчок — и видно, что под ней; есть отмена</span></button></div>
+        <div class="anat__feat reveal">
+          <h3 data-i18n="anat_feat_t">Что внутри</h3>
+          <ul id="an2Feat"><li>173 упражнения с анимацией: спорт и фитнес, ЛФК, растяжка, кардио</li><li>Работающие мышцы подсвечены в каждом кадре</li><li>Техника к 158 упражнениям: исходное положение, шаги, частые ошибки</li><li>193 мышцы, левая и правая отдельно, и 274 кости с названиями</li><li>Карточка мышцы: начало, прикрепление, функция, нерв и упражнения для неё</li><li>Конструктор тренировки: подходы, повторы, общая нагрузка, пропущенные мышцы</li><li>Тест для учеников и запись видео 9:16, 16:9 и 1:1</li><li>Цветные мышцы, слои, скелет и 16 выражений лица</li><li>3D-модель: .blend, GLB, FBX — скелет управления из 117 костей, 173 анимации, рост 1,78 м</li><li>Нагрузка рассчитана по механике движения: это оценка, не ЭМГ. Для обучения, не для лечения</li></ul>
         </div>
-        <p class="an2__files" data-i18n="an2_files">3D-модель для Blender, FBX и GLB: скелет управления из 117 костей, около 2,45 млн треугольников, рост 1,78 м.</p>
-        <p class="an2__note" data-i18n="an2_note">Нагрузка мышц рассчитана по механике движения: это оценка, а не измерение ЭМГ. Для обучения, не для диагностики и лечения. Штанги, скамьи и тренажёры есть только в просмотрщике, в файлах модели — тело.</p>
+      </div>
+      <div class="anat__videos" id="an2Videos">
+        <figure class="anat__vid reveal" data-lang="ru">
+          <figcaption><b>RU</b><span data-i18n="anat_vid_ru">Видеообзор на русском</span><i>1:05</i></figcaption>
+          <div class="anat__frame">
+            <video controls preload="none" playsinline disablepictureinpicture controlslist="nodownload noplaybackrate"
+              poster="media/muscle-anatomy-v2/guide_ru.jpg" src="media/muscle-anatomy-v2/guide_ru.mp4"></video>
+          </div>
+        </figure>
+        <figure class="anat__vid reveal" data-lang="en">
+          <figcaption><b>EN</b><span data-i18n="anat_vid_en">Видеообзор на английском</span><i>1:05</i></figcaption>
+          <div class="anat__frame">
+            <video controls preload="none" playsinline disablepictureinpicture controlslist="nodownload noplaybackrate"
+              poster="media/muscle-anatomy-v2/guide_en.jpg" src="media/muscle-anatomy-v2/guide_en.mp4"></video>
+          </div>
+        </figure>
+      </div>
       </div>
       <div class="anat anat--mini" id="anatomy">
         <div class="anat__promo reveal">
@@ -149,7 +167,7 @@
             poster="media/anatomy/promo.jpg" data-src="media/anatomy/promo.mp4" aria-hidden="true"></video>
         </div>
         <div class="anat__head">
-          <span class="anat__num" data-i18n="anat_num">Версия 1</span>
+          <span class="anat__num" data-i18n="anat_num">Модель 01 · Версия 1</span>
           <h3 class="anat__title" data-i18n="secanat_t">Анатомия мышц человека в 3D</h3>
           <p class="anat__lead" data-i18n="secanat_d">Первая версия: те же 193 мышцы и 274 кости, 31 анимация, мимика и карточки мышц. Видеообзор, все возможности и цены — на отдельной странице.</p>
           <div class="anat__btns" id="anatBtns"><a class="btn btn--accent anat__more" id="anatMore" href="anatomy/" data-i18n="anat_more">Подробнее о модели, цены и форматы →</a><a class="btn btn--ghost" href="https://eklirik.itch.io/muscle-anatomy-3d" target="_blank" rel="noopener">Купить на itch.io</a></div>
@@ -766,7 +784,7 @@
 </div>
 
 <script src="assets/media.js"></script>
-<script src="assets/content.js?v=2026-12-14-digest"></script>
-<script src="assets/app.js?v=2026-12-14-digest"></script>
+<script src="assets/content.js?v=2026-12-14-v2"></script>
+<script src="assets/app.js?v=2026-12-14-v2"></script>
 </body>
 </html>
