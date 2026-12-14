@@ -274,24 +274,25 @@
     $('#anatBtns').innerHTML = html;
   }
 
-  // ---------- 3D-анатомия, версия 2: цифры и экраны атласа (кнопка справа меняет большую картинку) ----------
-  let an2View = 'squat';
+  // ---------- 3D-анатомия, версия 2 ----------
   function renderAnatomy2() {
-    const A = C.anatomy2, box = $('#an2Views'), img = $('#an2Img');
-    if (!A || !box) return;
-    $('#an2Stats').innerHTML = t('an2_stats').map(([n, s]) => `<li><b>${esc(n)}</b><span>${esc(s)}</span></li>`).join('');
-    $('#an2Split').innerHTML = t('an2_split').map((s) => `<li>${esc(s)}</li>`).join('');
-    const texts = t('an2_views');
-    box.innerHTML = A.views.map((k, i) => `<button type="button" data-view="${k}"><b>${esc(texts[i][0])}</b><span>${esc(texts[i][1])}</span></button>`).join('');
-    const show = (k) => {
-      an2View = k;
-      const src = `media/anatomy/v2/${k}_${lang}.jpg`;
-      if (img.getAttribute('src') !== src) img.src = src;
-      img.alt = texts[A.views.indexOf(k)].join('. ');
-      box.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k)));
-    };
-    box.onclick = (e) => { const b = e.target.closest('button'); if (b) show(b.dataset.view); };
-    show(an2View);
+    const H = C.anatomy2 || {};
+    if (!$('#an2Feat')) return;
+    $('#an2Feat').innerHTML = (t('an2_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('anat_soon'))}</span>`;
+    $('#an2Btns').innerHTML = html;
+    const pv = $('#an2Promo');
+    if (pv) {
+      const src = `media/muscle-anatomy-v2/guide/0_show_${lang}.mp4`;
+      pv.poster = `media/muscle-anatomy-v2/guide/0_show_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#an2Videos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
   // ---------- 3D: внутренние органы ----------
