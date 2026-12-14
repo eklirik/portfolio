@@ -267,7 +267,7 @@
   // ---------- 3D-анатомия ----------
   function renderAnatomy() {
     const A = C.anatomy || {};
-    // компактный блок версии 1: ролики и «Что внутри» — на странице anatomy/. Кнопки: страница модели (цены и форматы) и покупка — только itch.io; демо на сайте нет
+    // компактный блок версии 1: ролики и «Что внутри» — на странице anatomy/. Кнопки: страница модели и покупка — только itch.io; демо на сайте нет
     const page = A.page ? (A.page[lang] || A.page.ru) : 'anatomy/';
     let html = `<a class="btn btn--accent anat__more" id="anatMore" href="${esc(page)}">${esc(t('anat_more'))}</a>`;
     if (A.itch) html += `<a class="btn btn--ghost" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
@@ -293,6 +293,38 @@
     }
     const vids = $('#an2Videos');
     if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
+  // ---------- 3D-анатомия, версия 3: кадры сменяются сами, щелчок по миниатюре выбирает кадр ----------
+  let an3i = 0, an3timer = 0;
+  function renderAnatomy3() {
+    const A = C.anatomy3, box = $('#an3Thumbs'), img = $('#an3Img');
+    if (!A || !box) return;
+    const names = t('an3_shots'), btns = [...box.querySelectorAll('button')];
+    const show = (i) => {
+      an3i = i;
+      const src = `media/anatomy/v3/${A.shots[i]}.jpg`;
+      if (img.getAttribute('src') !== src) {
+        const pre = new Image();               // новый кадр проявляется поверх старого, когда уже загружен
+        pre.onload = () => {
+          if (an3i !== i) return;
+          img.parentElement.style.background = `url(${img.currentSrc || img.src}) center / cover`;
+          img.src = src;
+          if (img.animate) img.animate([{ opacity: 0, transform: 'scale(1.05)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 900, easing: 'ease-out' });
+        };
+        pre.src = src;
+      }
+      img.alt = names[i];
+      btns.forEach((b, j) => { b.setAttribute('aria-pressed', String(j === i)); b.setAttribute('aria-label', names[j]); });
+    };
+    btns.forEach((b, i) => { b.onclick = () => { clearInterval(an3timer); show(i); }; });
+    show(an3i);
+    clearInterval(an3timer);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    an3timer = setInterval(() => {
+      const r = img.getBoundingClientRect();
+      if (!document.hidden && r.bottom > 0 && r.top < innerHeight) show((an3i + 1) % A.shots.length);
+    }, 4000);
   }
 
   // ---------- 3D: внутренние органы ----------
@@ -559,7 +591,7 @@
       return `<${tag} class="eng reveal${href ? '' : ' eng--soon'}"${href ? ` href="${esc(href)}"${ext}` : ''}>
         <span class="eng__img"><img src="media/engines/card-${esc(g.id)}.webp" alt="${esc(name)} — 3D" loading="lazy" decoding="async" width="640" height="480"></span>
         <span class="eng__body"><span class="eng__name">${esc(name)}</span><span class="eng__sub">${esc(g.sub[lang] || g.sub.ru)}</span>
-        <span class="eng__meta">${g.objects} ${esc(partsWord(g.objects))} · $99</span>
+        <span class="eng__meta">${g.objects} ${esc(partsWord(g.objects))}</span>
         <span class="eng__cta">${esc(t(cta))}</span></span></${tag}>`;
     }).join('');
   }
@@ -640,6 +672,7 @@
     renderMusic();
     renderAnatomy();
     renderAnatomy2();
+    renderAnatomy3();
     renderOrgans();
     renderHorse();
     renderCow();
