@@ -300,6 +300,9 @@
   function renderAnatomy3() {
     const A = C.anatomy3, box = $('#an3Thumbs'), img = $('#an3Img');
     if (!A || !box) return;
+    const bb = $('#an3Btns'), page = A.page ? (A.page[lang] || A.page.ru) : '';
+    if (bb) bb.innerHTML = (page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '')
+      + `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
     const names = t('an3_shots'), btns = [...box.querySelectorAll('button')];
     const show = (i) => {
       an3i = i;
@@ -593,6 +596,25 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: женская репродуктивная система — промо-петля, «Что внутри»; itch пока нет: «Купить» неактивна ----------
+  function renderRepro() {
+    const H = C.repro || {};
+    if (!$('#reproFeat')) return;
+    $('#reproFeat').innerHTML = (t('repro_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('repro_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn btn--ghost" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('repro_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8" title="${esc(t('repro_soon'))}">${esc(t('repro_buy'))}</span>`;
+    $('#reproBtns').innerHTML = html;
+    const pv = $('#reproPromo');
+    if (pv) {
+      const src = `media/female-reproductive-system/guide_${lang}.mp4`;
+      pv.poster = `media/female-reproductive-system/guide_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -707,6 +729,7 @@
     renderSpine();
     renderDigest();
     renderRabbit();
+    renderRepro();
     renderEngines();
     renderContacts();
     renderStats();

@@ -25,9 +25,9 @@ window.CONTENT = {
     itch: 'https://eklirik.itch.io/muscle-anatomy-3d-v2',
     page: { ru: 'muscle-anatomy-v2/', en: 'muscle-anatomy-v2/en/' },
   },
-  // 3D: анатомия мышц, версия 3 (eklirik\ANATOMY_V3) — короткий блок #anatomy3, кадры media/anatomy/v3; своей страницы нет.
+  // 3D: анатомия мышц, версия 3 (eklirik\ANATOMY_V3) — короткий блок #anatomy3, кадры media/anatomy/v3; страница muscle-anatomy-v3/ (tools/seo_models.py).
   // Цен на сайте нет нигде (слово автора 2026-12-14): они меняются на площадках
-  anatomy3: { itch: 'https://eklirik.itch.io/muscle-anatomy-v3', shots: ['torso', 'head', 'joints', 'back'] },
+  anatomy3: { itch: 'https://eklirik.itch.io/muscle-anatomy-v3', page: { ru: 'muscle-anatomy-v3/', en: 'muscle-anatomy-v3/en/' }, shots: ['torso', 'head', 'joints', 'back'] },
   // 3D: внутренние органы (Internal Organs 3D)
   organs: {
     itch: 'https://eklirik.itch.io/internal-organs-3d',
@@ -100,6 +100,13 @@ window.CONTENT = {
   },
   // 3D: анатомия кролика (Rabbit Anatomy 3D, eklirik\VET\RABBIT, 2026-12-15) — блок #rabbit, ролики media/rabbit-anatomy
   // (VET\tools\rabbit_site.py), страницы rabbit-anatomy/ (tools/seo_models.py rabbit-anatomy).
+  // 3D: женская репродуктивная система (Female Reproductive System 3D, eklirik\REPRO, 2026-12-15) — блок #repro,
+    // ролики media/female-reproductive-system (720p из REPRO\Store\video), страницы female-reproductive-system/
+    // (tools/seo_models.py). На itch с 2026-12-15.
+    repro: {
+      itch: 'https://eklirik.itch.io/female-reproductive-system-3d',
+      page: { ru: 'female-reproductive-system/', en: 'female-reproductive-system/en/' },
+    },
   rabbit: {
     itch: 'https://eklirik.itch.io/rabbit-anatomy-3d',
     page: { ru: 'rabbit-anatomy/', en: 'rabbit-anatomy/en/' },
@@ -408,6 +415,22 @@ window.CONTENT = {
       digest_more: 'Подробнее о модели и форматах →',
       digest_buy: 'Купить на itch.io',
       digest_soon: 'Ссылка на покупку — скоро',
+      repro_num: 'Модель 15',
+      repro_t: 'Женская репродуктивная система в 3D: от цикла до первого вдоха',
+      repro_d: 'Женская репродуктивная и детородная система — для преподавателей анатомии и акушерства, студентов-медиков, акушерок, курсов для будущих родителей и 3D-художников: матка со всеми слоями стенки, трубы, яичники с фолликулами, связки, сосуды, нервы, молочные железы и кости таза — 492 части с названиями. Интерактивный просмотрщик без интернета показывает цикл, беременность по неделям, роды и первый вдох. Файлы для Blender, Unity и Unreal.',
+      repro_feats: [
+      '492 части с названиями на русском, английском и латыни, в натуральную величину',
+      'Фильм «Путь новой жизни»: овуляция, встреча, имплантация, рост ребёнка, роды, первый вдох, молоко',
+      'Цикл 28 дней: яичник, слизистая и четыре гормона одним ползунком',
+      'Беременность по неделям, с 5-й по 40-ю: длина, вес, сердцебиение',
+      'Плацента и кровь, 10 процессов вблизи, 9 нарушений рядом с нормой',
+      '9 разрезов, разнесение по слоям, карточка и поиск у каждой части',
+      '3D-модель: Blender, GLB, FBX, OBJ — 16 наборов, около 8 миллионов треугольников',
+      'Таблицы (CSV / JSON): части, 229 карточек, недели, цикл по дням',
+    ],
+      repro_more: 'Подробнее о модели и форматах →',
+      repro_buy: 'Купить на itch.io',
+      repro_soon: 'Ссылка на покупку — скоро',
       rabbit_num: 'Модель 14',
       rabbit_t: 'Анатомия кролика в 3D: мышцы, кости, сухожилия и связки',
       rabbit_d: 'Домашний кролик — для ветеринаров и студентов-ветеринаров, ветеринаров экзотических животных, заводчиков, преподавателей и 3D-художников: кости по открытым КТ и 3D-сканам, мышцы с сухожилиями и апоневрозами, связки, хрящи, зубы и длинные уши — 901 часть с названиями. Файлы для Blender, Unity и Unreal и интерактивный просмотрщик без интернета.',
@@ -424,7 +447,7 @@ window.CONTENT = {
       rabbit_more: 'Подробнее о модели и форматах →',
       rabbit_buy: 'Купить на itch.io',
       rabbit_soon: 'Ссылка на покупку — скоро',
-      eng_num: 'Модели 15 — 24',
+      eng_num: 'Модели 16 — 25',
       eng_t: 'Двигатели в разрезе 3D',
       eng_d: 'Анимированные 3D-модели двигателей для автошкол, колледжей, автосервисов, обучающих роликов и игр: каждая деталь — отдельный объект с названием. В пакете — полная модель (Blender, FBX, GLB, USDZ) и интерактивный просмотрщик с уроками, ремонтом и тестом. Нажмите на карточку, чтобы открыть страницу двигателя: видео и ссылка на покупку на itch.io.',
       eng_more: 'Подробнее и видео →', eng_itch: 'Смотреть на itch.io ↗', eng_buy: 'Где купить ↗', eng_soon: 'Ссылка на покупку — скоро', eng_parts: 'деталей',
@@ -692,6 +715,22 @@ window.CONTENT = {
       digest_more: 'More about the model and formats →',
       digest_buy: 'Buy on itch.io',
       digest_soon: 'Buy link coming soon',
+      repro_num: 'Model 15',
+      repro_t: 'The female reproductive system in 3D: from the cycle to the first breath',
+      repro_d: 'The female reproductive and childbearing system, for teachers of anatomy and obstetrics, medical students, midwives, antenatal classes and 3D artists: the uterus with every layer of its wall, tubes, ovaries with follicles, ligaments, vessels, nerves, mammary glands and the pelvic bones — 492 named parts. The offline interactive viewer shows the cycle, pregnancy week by week, birth and the first breath. Files for Blender, Unity and Unreal.',
+      repro_feats: [
+      '492 parts named in English, Russian and Latin, in life size',
+      'The film “Way of a new life”: ovulation, the meeting, implantation, the baby growing, birth, the first breath, milk',
+      'The 28-day cycle: the ovary, the lining and four hormones on one slider',
+      'Pregnancy week by week, 5 to 40: length, weight, heartbeat',
+      'Placenta and blood, 10 processes up close, 9 disorders next to the norm',
+      '9 sections, layers taken apart, a card and search for every part',
+      '3D model: Blender, GLB, FBX, OBJ — 16 sets, about 8 million triangles',
+      'Tables (CSV / JSON): parts, 229 cards, weeks, the cycle by days',
+    ],
+      repro_more: 'More about the model and formats →',
+      repro_buy: 'Buy on itch.io',
+      repro_soon: 'Buy link coming soon',
       rabbit_num: 'Model 14',
       rabbit_t: 'Rabbit anatomy in 3D: muscles, bones, tendons and ligaments',
       rabbit_d: 'The domestic rabbit, for vets and vet students, exotic animal vets, breeders, teachers and 3D artists: bones from open CT and 3D scans, muscles with their tendons and aponeuroses, ligaments, cartilages, teeth and the long ears — 901 named parts. Files for Blender, Unity and Unreal plus an interactive offline viewer.',
@@ -708,7 +747,7 @@ window.CONTENT = {
       rabbit_more: 'More about the model and formats →',
       rabbit_buy: 'Buy on itch.io',
       rabbit_soon: 'Buy link coming soon',
-      eng_num: 'Models 15 — 24',
+      eng_num: 'Models 16 — 25',
       eng_t: 'Engine cutaways in 3D',
       eng_d: 'Animated 3D engine models for automotive schools, colleges, garages, explainer videos and games: every part is a separate, named object. Each package has the full model (Blender, FBX, GLB, USDZ) and an interactive viewer with lessons, repair training and a test. Click a card to open the engine page: videos and the itch.io purchase link.',
       eng_more: 'Details and videos →', eng_itch: 'View on itch.io ↗', eng_buy: 'Where to buy ↗', eng_soon: 'Purchase link coming soon', eng_parts: 'parts',
