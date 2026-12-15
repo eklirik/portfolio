@@ -572,6 +572,27 @@
     if (vids) vids.classList.toggle('en-first', lang === 'en');
   }
 
+  // ---------- 3D: анатомия кролика — промо-петля, «Что внутри», ролики RU/EN (#rabbitVideos), покупка на itch ----------
+  function renderRabbit() {
+    const H = C.rabbit || {};
+    if (!$('#rabbitFeat')) return;
+    $('#rabbitFeat').innerHTML = (t('rabbit_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('rabbit_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('rabbit_buy'))}</a>`;
+    else html += `<span class="btn btn--ghost" aria-disabled="true" style="cursor:default;opacity:.8">${esc(t('rabbit_soon'))}</span>`;
+    $('#rabbitBtns').innerHTML = html;
+    const pv = $('#rabbitPromo');
+    if (pv) {
+      const src = `media/rabbit-anatomy/guide/1_card_${lang}.mp4`;
+      pv.poster = `media/rabbit-anatomy/guide/1_card_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+    const vids = $('#rabbitVideos');
+    if (vids) vids.classList.toggle('en-first', lang === 'en');
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -685,6 +706,7 @@
     renderEar();
     renderSpine();
     renderDigest();
+    renderRabbit();
     renderEngines();
     renderContacts();
     renderStats();
