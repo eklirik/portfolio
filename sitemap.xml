@@ -202,4 +202,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/muscle-anatomy-v2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/muscle-anatomy-v2/en/"/>
   </url>
+  <url><loc>https://eklirik.com/rabbit-anatomy/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/rabbit-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/rabbit-anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/rabbit-anatomy/en/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/rabbit-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/rabbit-anatomy/en/"/>
+  </url>
 </urlset>
