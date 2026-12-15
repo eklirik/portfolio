@@ -350,6 +350,9 @@ const LANGS = ['ru', 'en', 'ka'];
 let L = (location.hash.match(/lang=(ru|en|ka)/) || [])[1];
 try { if (L) localStorage.setItem('lang', L); else L = localStorage.getItem('lang'); } catch (e) {}
 if (!LANGS.includes(L)){ const n = (navigator.language || 'ru').slice(0, 2); L = n === 'ka' ? 'ka' : ['ru', 'uk', 'be', 'kk'].includes(n) ? 'ru' : 'en'; }
+// #langs=en,ka — ссылка для рассылки: показываем только эти языки (без русского)
+const SHOW = ((location.hash.match(/langs=([a-z,]+)/) || [])[1] || '').split(',').filter(l => LANGS.includes(l));
+if (SHOW.length && !SHOW.includes(L)) L = SHOW[0];
 document.documentElement.lang = L;
 
 const D = {
@@ -568,7 +571,7 @@ function translateDom(root){
   }
   const t = PT('title'); if (t) document.title = t;
   const box = document.getElementById('lang');
-  if (box && !box.children.length) for (const l of LANGS){
+  if (box && !box.children.length) for (const l of (SHOW.length ? SHOW : LANGS)){
     const b = document.createElement('button'); b.textContent = {ru: 'RU', en: 'ENG', ka: 'GE'}[l]; b.title = {ru: 'Russian', en: 'English', ka: 'Georgian · ქართული'}[l]; if (l === L) b.className = 'on';
     b.onclick = () => { try { localStorage.setItem('lang', l); } catch (e) {}
       const h = location.hash.replace(/[#&]?lang=\w+/, '').replace(/^#?&?/, '');
