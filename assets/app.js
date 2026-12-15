@@ -615,6 +615,24 @@
     }
   }
 
+  // ---------- 3D: анатомия курицы — промо без звука, «Что внутри», «Подробнее» и itch; ролики — на странице модели ----------
+  function renderChicken() {
+    const H = C.chicken || {};
+    if (!$('#chickenFeat')) return;
+    $('#chickenFeat').innerHTML = (t('chicken_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+    const page = H.page ? (H.page[lang] || H.page.ru) : '';
+    let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('chicken_more'))}</a>` : '';
+    if (H.itch) html += `<a class="btn btn--ghost" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('chicken_buy'))}</a>`;
+    $('#chickenBtns').innerHTML = html;
+    const pv = $('#chickenPromo');
+    if (pv) {
+      const src = `media/chicken-anatomy/guide_${lang}.mp4`;
+      pv.poster = `media/chicken-anatomy/guide_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+    }
+  }
+
   // ---------- 3D: двигатели — карточка на каждый двигатель ----------
   function partsWord(n) {
     if (lang !== 'ru') return t('eng_parts');
@@ -637,7 +655,19 @@
         <span class="eng__meta">${g.objects} ${esc(partsWord(g.objects))}</span>
         <span class="eng__cta">${esc(t(cta))}</span></span></${tag}>`;
     }).join('');
+    fitEngNames();
   }
+  // название двигателя: слова целиком, длинное слово — меньше шрифт, а не перенос по буквам
+  function fitEngNames() {
+    $$('.eng__name').forEach((el) => {
+      el.style.fontSize = '';
+      let fs = parseFloat(getComputedStyle(el).fontSize);
+      while (el.scrollWidth > el.clientWidth + 1 && fs > 11) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
+    });
+  }
+  let engFitT;
+  window.addEventListener('resize', () => { clearTimeout(engFitT); engFitT = setTimeout(fitEngNames, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitEngNames);
 
   // промо-петля: без кнопок и звука, играет, пока окошко на экране
   function bindAnatomy() {
@@ -730,6 +760,7 @@
     renderDigest();
     renderRabbit();
     renderRepro();
+    renderChicken();
     renderEngines();
     renderContacts();
     renderStats();
