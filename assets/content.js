@@ -118,7 +118,7 @@ window.CONTENT = {
   proModels: [
     { id: 'skeleton', itch: 'https://eklirik.itch.io/skeleton-joints-v3', page: { ru: 'skeleton-anatomy/', en: 'skeleton-anatomy/en/' }, media: 'skeleton-anatomy', video: true, vid: 'tour' },
     { id: 'teeth', itch: 'https://eklirik.itch.io/teeth-and-jaws-3d', page: { ru: 'teeth-anatomy/', en: 'teeth-anatomy/en/' }, media: 'teeth-anatomy', video: true, vid: 'tour' },
-    { id: 'frog', itch: 'https://eklirik.itch.io/frog-anatomy-3d', page: { ru: 'frog-anatomy/', en: 'frog-anatomy/en/' }, media: 'frog-anatomy' },
+    { id: 'frog', itch: 'https://eklirik.itch.io/frog-anatomy-3d', page: { ru: 'frog-anatomy/', en: 'frog-anatomy/en/' }, media: 'frog-anatomy', video: true, vid: 'tour' },
     { id: 'cat', itch: 'https://eklirik.itch.io/cat-anatomy-3d', page: { ru: 'cat-anatomy/', en: 'cat-anatomy/en/' }, media: 'cat-anatomy' },
     { id: 'rat', itch: 'https://eklirik.itch.io/rat-anatomy-3d', page: { ru: 'rat-anatomy/', en: 'rat-anatomy/en/' }, media: 'rat-anatomy' },
     { id: 'pig', itch: 'https://eklirik.itch.io/pig-anatomy-3d', page: { ru: 'pig-anatomy/', en: 'pig-anatomy/en/' }, media: 'pig-anatomy', video: true, vid: 'tour' },
