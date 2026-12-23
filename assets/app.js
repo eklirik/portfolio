@@ -65,12 +65,12 @@
   function applyStatic() {
     document.documentElement.lang = lang;
     document.title = lang === 'ru'
-      ? 'EKLIRIK — 3D-модели, анатомия мышц 3D, видео, брендинг и игры Roblox'
-      : 'EKLIRIK — 3D models, muscle anatomy 3D, video, branding and Roblox games';
+      ? 'Анатомия человека 3D — 3D-модели анатомии, мышцы, скелет, органы | EKLIRIK'
+      : 'Human Anatomy 3D Models — muscles, skeleton, organs, interactive atlas | EKLIRIK';
     const md = document.querySelector('meta[name="description"]');
     if (md) md.content = lang === 'ru'
-      ? 'Студия EKLIRIK: 3D-модель анатомии мышц человека с интерактивным атласом, 3D-персонажи для игр и Roblox, видео для застройщиков и отелей, логотипы и фирменный стиль, музыка.'
-      : 'EKLIRIK studio: a human muscle anatomy 3D model with an interactive atlas, 3D characters for games and Roblox, videos for developers and hotels, logos, brand identities and music.';
+      ? '3D-модели анатомии человека и животных с интерактивным 3D-атласом: мышцы, скелет и суставы, органы, сердце, мозг, глаз, ухо, зубы, позвоночник. Blender, GLB, FBX. Студия EKLIRIK: 3D-моделирование, бренды, игры Roblox, видео.'
+      : 'Human and animal anatomy 3D models with an interactive 3D atlas: muscles, skeleton and joints, organs, heart, brain, eye, ear, teeth, spine. Blender, GLB, FBX. EKLIRIK studio: 3D modelling, brands, Roblox games, video.';
     $$('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     $$('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
     $$('[data-i18n-title]').forEach((el) => { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); });
@@ -736,8 +736,45 @@
     tryUrl(0);
   }
 
+  // ---------- «Что мы делаем»: плитки раскрываются по щелчку, второй щелчок — переход в раздел ----------
+  function renderServices() {
+    $$('.srv').forEach((el) => {
+      let go = el.querySelector('.srv__go');
+      if (!go) { go = document.createElement('span'); go.className = 'srv__go'; el.appendChild(go); }
+      go.textContent = t('srv_go');
+      if (el.dataset.bound) return;
+      el.dataset.bound = '1';
+      el.addEventListener('click', (e) => {
+        if (el.classList.contains('open') && e.target.closest('.srv__go')) return;   // «Перейти к разделу»
+        e.preventDefault();
+        el.classList.toggle('open');
+      });
+    });
+  }
+
+  // ---------- новые модели 3D Pro (скелет, зубы, лягушка, кошка, крыса, свинья): одна функция на всех ----------
+  function renderProModels() {
+    (C.proModels || []).forEach((H) => {
+      const id = H.id, feat = $('#' + id + 'Feat');
+      if (!feat) return;
+      feat.innerHTML = (t(id + '_feats') || []).map((s) => `<li>${esc(s)}</li>`).join('');
+      const page = H.page ? (H.page[lang] || H.page.ru) : '';
+      let html = page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '';
+      if (H.itch) html += `<a class="btn btn--ghost" href="${esc(H.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
+      $('#' + id + 'Btns').innerHTML = html;
+      const pv = $('#' + id + 'Promo');
+      if (pv && H.video) {
+        const v = H.vid || 'guide', src = `media/${H.media}/${v}_${lang}.mp4`;
+        pv.poster = `media/${H.media}/${v}_${lang}.jpg`;
+        pv.dataset.src = src;
+        if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+      }
+    });
+  }
+
   function renderAll() {
     applyStatic();
+    renderServices();
     renderReels();
     render3d();
     renderBrands();
@@ -761,6 +798,7 @@
     renderRabbit();
     renderRepro();
     renderChicken();
+    renderProModels();
     renderEngines();
     renderContacts();
     renderStats();

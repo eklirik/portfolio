@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анатомия крысы 3D — скелет, мышцы, органы и виртуальное вскрытие лабораторной крысы | EKLIRIK</title>
+<meta name="description" content="3D-модель анатомии лабораторной крысы (Wistar): скелет, мышцы, связки и 50 внутренних органов — 894 части с названиями. Две позы: стоя и вскрытая. Атлас без интернета + Blender, GLB, FBX.">
+<meta name="keywords" content="анатомия крысы 3D, вскрытие крысы, виртуальное вскрытие, лабораторная крыса, Wistar, 3D модель крысы, органы крысы, скелет крысы, лабораторные животные, ветеринарная анатомия, Blender, Unity">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://eklirik.com/rat-anatomy/">
+<link rel="alternate" hreflang="ru" href="https://eklirik.com/rat-anatomy/">
+<link rel="alternate" hreflang="en" href="https://eklirik.com/rat-anatomy/en/">
+<link rel="alternate" hreflang="x-default" href="https://eklirik.com/rat-anatomy/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EKLIRIK">
+<meta property="og:url" content="https://eklirik.com/rat-anatomy/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Анатомия крысы 3D — скелет, мышцы, органы и виртуальное вскрытие лабораторной крысы | EKLIRIK">
+<meta property="og:description" content="3D-модель анатомии лабораторной крысы (Wistar): скелет, мышцы, связки и 50 внутренних органов — 894 части с названиями. Две позы: стоя и вскрытая. Атлас без интернета + Blender, GLB, FBX.">
+<meta property="og:image" content="https://eklirik.com/media/rat-anatomy/seo/og_ru.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-01">
+<style>
+.ap{background:var(--dark);color:var(--on-dark);font-family:var(--text);min-height:100vh}
+.ap a{color:inherit}
+.ap .wrap{max-width:1160px;margin:0 auto;padding:0 var(--gutter)}
+.ap-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.ap-top .brand{text-decoration:none;font-family:var(--display);font-weight:700;letter-spacing:.04em}
+.ap-top nav a{margin-left:18px;color:var(--on-dark-muted);text-decoration:none}
+.ap-top nav a:hover{color:var(--on-dark)}
+.crumbs{font-size:13px;color:var(--on-dark-muted);margin:8px 0 18px}
+.crumbs a{color:var(--on-dark-muted)}
+.ap h1{font-family:var(--display);font-size:clamp(28px,4.4vw,52px);line-height:1.08;margin:0 0 18px}
+.ap h2{font-family:var(--display);font-size:clamp(22px,3vw,34px);margin:56px 0 18px}
+.ap h3{font-size:18px;margin:12px 0 6px}
+.lead{font-size:clamp(16px,1.6vw,19px);line-height:1.55;max-width:860px;color:#dedad3}
+.who1{color:var(--on-dark-muted);max-width:860px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.btn{display:inline-flex;align-items:center;padding:13px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn--accent{background:var(--accent);color:#fff}
+.btn--ghost{border:1px solid var(--dark-line);color:var(--on-dark)}
+.promo{border-radius:var(--radius);overflow:hidden;background:#000;aspect-ratio:16/9;margin-top:8px}
+.promo video{width:100%;height:100%;object-fit:cover;display:block}
+.feats{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.feat{background:var(--dark-2);border:1px solid var(--dark-line);border-radius:18px;overflow:hidden}
+.feat img,.shots img{width:100%;height:auto;display:block}
+.feat div{padding:6px 18px 18px}
+.feat p{color:#cfcac2;line-height:1.5;margin:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.shots figure{margin:0;background:#0b0d13;border-radius:14px;overflow:hidden}
+.shots figcaption{font-size:13px;color:var(--on-dark-muted);padding:8px 12px 10px}
+.eds{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.ed{border:1px solid var(--dark-line);border-radius:18px;padding:18px 22px}
+.ed h3{font-family:var(--display);color:var(--accent-2)}
+.ed li,.who li{margin:6px 0;line-height:1.45}
+table.spec{border-collapse:collapse;width:100%;max-width:900px}
+.spec th,.spec td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--dark-line);vertical-align:top}
+.spec th{width:200px;color:var(--on-dark-muted);font-weight:600}
+.vid{max-width:960px;border-radius:var(--radius);overflow:hidden;background:#000}
+.vid video{width:100%;display:block}
+.buy{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.buy a{display:block;border:1px solid var(--dark-line);border-radius:14px;padding:14px 16px;text-decoration:none}
+.buy a b{display:block;font-size:17px}.buy a span{color:var(--on-dark-muted);font-size:14px}
+.buy a:hover{border-color:var(--accent)}
+details{border-bottom:1px solid var(--dark-line);padding:14px 0;max-width:900px}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details p{color:#cfcac2;line-height:1.55}
+.credit{color:var(--on-dark-muted);font-size:13px;margin-top:48px;max-width:900px}
+.ap-foot{border-top:1px solid var(--dark-line);margin-top:40px;padding:24px 0 40px;color:var(--on-dark-muted);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+.ap-top nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ap-top nav a{margin-left:0}
+.ap-top .btn{padding:9px 16px;font-size:14px}
+.lsw{display:inline-flex;border:1px solid var(--accent);border-radius:999px;overflow:hidden}
+.lsw a{padding:8px 15px;font-weight:700;color:var(--on-dark)!important;text-decoration:none;font-size:14px}
+.lsw a.on{background:var(--accent);color:#fff!important}
+.h2row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:56px 0 18px}
+.h2row h2{margin:0}
+.note{color:var(--on-dark-muted);margin:-6px 0 18px;font-size:14px}
+.fv{position:relative;background:#000;aspect-ratio:16/9}
+.fv video,.fv img{width:100%;height:100%;object-fit:cover;display:block}
+.fv__play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.fv.on .fv__play{display:none}
+.vtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.vtabs button{padding:9px 16px;border-radius:999px;border:1px solid var(--dark-line);background:none;color:var(--on-dark);font:700 14px var(--text);cursor:pointer}
+.vtabs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+@media(max-width:640px){.ap-top nav>a:not(.btn){display:none}.spec th{width:120px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://eklirik.com/rat-anatomy/#product", "name": "Анатомия крысы 3D — виртуальное вскрытие", "description": "3D-модель анатомии лабораторной крысы (Wistar): скелет, мышцы, связки и 50 внутренних органов — 894 части с названиями. Две позы: стоя и вскрытая. Атлас без интернета + Blender, GLB, FBX.", "image": ["https://eklirik.com/media/rat-anatomy/seo/og_ru.jpg", "https://eklirik.com/media/rat-anatomy/seo/00_rat_muscles_ru.jpg", "https://eklirik.com/media/rat-anatomy/seo/03_dissected_organs_ru.jpg"], "creator": {"@type": "Organization", "name": "EKLIRIK"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужен ли интернет для атласа (просмотрщика / Viewer)?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Атлас (просмотрщик / Viewer) — один HTML-файл: двойной щелчок, и он открывается в браузере на Windows, macOS или Linux без установки."}}, {"@type": "Question", "name": "Подходит ли модель для Unity и Unreal Engine?", "acceptedAnswer": {"@type": "Answer", "text": "Да: GLB и FBX, группы по разделам тела и видам тканей, названия в свойствах объектов. Для приложений и игр с моделью внутри нужна лицензия для приложений."}}, {"@type": "Question", "name": "Можно ли использовать модель в коммерческих целях?", "acceptedAnswer": {"@type": "Answer", "text": "Да: стандартная лицензия разрешает рендеры, видео, курсы, презентации и печать, в том числе коммерческие. Для приложений, игр и сайтов с моделью внутри есть отдельная лицензия для приложений: оплата разовая, пакет Complete включён, продаётся на itch.io. Продавать или передавать модель как отдельную 3D-модель нельзя."}}, {"@type": "Question", "name": "Можно ли вернуть покупку?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это цифровой товар: файлы доступны сразу после оплаты, поэтому возврата нет. Перед покупкой посмотрите видеообзор и прочитайте описание."}}, {"@type": "Question", "name": "Это ветеринарная медицинская модель?", "acceptedAnswer": {"@type": "Answer", "text": "Это учебная и справочная модель, не для диагностики и лечения животных. Мягкие ткани схематичны: показывают, где лежит каждая часть, где начинается и кончается и как идут слои."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://eklirik.com/"}, {"@type": "ListItem", "position": 2, "name": "3D-модели", "item": "https://eklirik.com/#pro3d"}, {"@type": "ListItem", "position": 3, "name": "Анатомия крысы 3D — виртуальное вскрытие", "item": "https://eklirik.com/rat-anatomy/"}]}]}</script>
+<style id="ap-chrome">.ap{padding-top:64px}.ap .top .nav a{color:inherit}.ap .top .lsw{display:flex;gap:0;padding:3px;border-radius:99px;border:1px solid rgba(255,255,255,.25);margin:0}.ap .top .lsw a{margin:0;padding:5px 11px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.6;text-decoration:none;color:inherit;background:none}.ap .top .lsw a.on{background:var(--accent);color:#fff;opacity:1}.tours{display:grid;grid-template-columns:1fr 1fr;gap:18px}.tours figure{margin:0;border:1px solid var(--dark-line);border-radius:16px;overflow:hidden;background:#0b0b0d}.tours figcaption{display:flex;gap:10px;align-items:center;padding:12px 16px;font-weight:600}.tours figcaption b{color:var(--accent)}.tours video{width:100%;aspect-ratio:16/9;display:block;background:#000}@media(max-width:760px){.tours{grid-template-columns:1fr}}</style>
+</head>
+<body class="ap">
+<header class="top on-dark scrolled" id="top">
+  <a class="brand" href="../" aria-label="EKLIRIK"><span class="brand__mark">e</span><span class="brand__name">EKLIRIK</span></a>
+  <nav class="nav" aria-label="Main"><a href="../#video">Видео</a><a href="../#models">3D</a><a href="../#pro3d" class="active">3D Pro</a><a href="../#branding">Брендинг</a><a href="../#games">Игры</a><a href="../#music">Музыка</a><a href="../#contact">Контакты</a></nav>
+  <div class="lsw" role="group" aria-label="Language"><a href="https://eklirik.com/rat-anatomy/" hreflang="ru" class="on" aria-current="page">RU</a><a href="https://eklirik.com/rat-anatomy/en/" hreflang="en">EN</a></div>
+</header>
+<div class="wrap">
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../">Главная</a> › <a href="../#pro3d">3D-модели</a> › Анатомия крысы 3D — виртуальное вскрытие</nav>
+<main>
+<h1>Анатомия крысы в 3D: скелет, мышцы, органы и виртуальное вскрытие</h1>
+<p class="lead">Лабораторная крыса (Rattus norvegicus, линия Wistar): скелет, мышцы с сухожилиями и связками и <strong>50 внутренних органов</strong> — <strong>894 части с названиями</strong>. Две позы: <strong>крыса стоя</strong> и <strong>крыса на доске для вскрытия</strong> — грудь и живот вскрыты, все органы на месте. Интерактивный 3D-атлас без интернета и 3D-модель для Blender, Unity и Unreal.</p>
+<p class="who1">Для курсов по лабораторным животным, биологии и ветеринарии, виртуального вскрытия, иллюстраторов и разработчиков приложений.</p>
+<div class="btns"><a class="btn btn--accent" href="https://eklirik.itch.io/rat-anatomy-3d" target="_blank" rel="noopener">Купить на itch.io</a><a class="btn btn--ghost" href="../#rat">← На главную</a></div>
+<div class="promo"><img src="../media/rat-anatomy/seo/hero.jpg" width="1600" height="900" alt="Анатомия крысы 3D — виртуальное вскрытие" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+<div class="h2row"><h2>Что умеет интерактивный атлас (просмотрщик / Viewer)</h2><div class="lsw" role="group" aria-label="Language"><a href="https://eklirik.com/rat-anatomy/" hreflang="ru" class="on" aria-current="page">RU</a><a href="https://eklirik.com/rat-anatomy/en/" hreflang="en">EN</a></div></div>
+<p class="note">Картинки — снимки экрана атласа и кадры модели.</p>
+<div class="feats"><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/00_rat_muscles_ru.jpg" width="1200" height="675" alt="Мышцы крысы" loading="lazy"></div><div><h3>Мышцы крысы</h3><p>Все мышцы с сухожилиями и связками, левая и правая стороны отдельно.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/02_dissected_ru.jpg" width="1200" height="675" alt="Вскрытие" loading="lazy"></div><div><h3>Вскрытие</h3><p>Крыса на спине, лапы приколоты, грудь и живот вскрыты.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/03_dissected_organs_ru.jpg" width="1200" height="675" alt="Органы при вскрытии" loading="lazy"></div><div><h3>Органы при вскрытии</h3><p>Сердце, лёгкие, печень, желудок, кишечник и почки на своих местах.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/04_organs_ru.jpg" width="1200" height="675" alt="Внутренние органы" loading="lazy"></div><div><h3>Внутренние органы</h3><p>50 органов отдельными объектами.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/05_head_ru.jpg" width="1200" height="1500" alt="Голова" loading="lazy"></div><div><h3>Голова</h3><p>Мышцы челюстей, резцы, глаз.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/06_skeleton_ru.jpg" width="1200" height="675" alt="Скелет" loading="lazy"></div><div><h3>Скелет</h3><p>Все кости крысы.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/07_fore_paw_ru.jpg" width="1200" height="675" alt="Передняя лапа" loading="lazy"></div><div><h3>Передняя лапа</h3><p>Кости, мышцы и сухожилия лапы.</p></div></article><article class="feat"><div class="fv"><img src="../media/rat-anatomy/seo/08_back_ru.jpg" width="1200" height="675" alt="Спина" loading="lazy"></div><div><h3>Спина</h3><p>Мышцы спины и хвоста.</p></div></article></div>
+<h2>Что входит</h2>
+<div class="eds"><div class="ed"><h3>Complete</h3><ul><li>3D-модель: Blender (.blend), GLB и FBX, группы по разделам тела</li><li>Интерактивный атлас (просмотрщик / Viewer) без интернета: один HTML-файл для Windows, macOS и Linux</li><li>Таблица частей (CSV / JSON) и карточки на русском и английском</li><li>Чистовые рендеры и снимки атласа</li></ul></div><div class="ed"><h3>Complete + лицензия для приложений</h3><ul><li>Всё из Complete</li><li>Право использовать модель в одном приложении, игре, на сайте или в VR / AR — платном или бесплатном, без отчислений</li></ul></div></div>
+<h2>Технические характеристики</h2>
+<table class="spec"><tr><th>Объекты</th><td>894 части: кости, мышцы, сухожилия, связки и 50 внутренних органов</td></tr><tr><th>Позы</th><td>крыса стоя и вскрытая на доске</td></tr><tr><th>Полигоны</th><td>около 2,2 млн треугольников в GLB / FBX (около 10,6 млн в .blend)</td></tr><tr><th>Форматы</th><td>.blend, GLB, FBX + офлайн-атлас (просмотрщик) HTML</td></tr><tr><th>Названия</th><td>на русском, английском и латыни</td></tr><tr><th>Масштаб</th><td>реальный, метры</td></tr></table>
+<h2>Кому подходит</h2>
+<ul class="who"><li>Ветеринарам и студентам ветеринарных вузов</li><li>Преподавателям биологии, зоологии и анатомии</li><li>Разработчикам обучающих приложений, VR / AR (нужна лицензия для приложений)</li><li>3D-художникам и иллюстраторам — анатомический референс</li><li>Курсам по лабораторным животным</li></ul>
+<h2>Где купить</h2>
+<div class="buy"><a href="https://eklirik.itch.io/rat-anatomy-3d" target="_blank" rel="noopener"><b>itch.io</b><span>Complete</span></a><a href="https://eklirik.itch.io/rat-anatomy-3d" target="_blank" rel="noopener"><b>itch.io</b><span>Complete + лицензия для приложений</span></a></div>
+<h2>Частые вопросы</h2>
+<details><summary>Нужен ли интернет для атласа (просмотрщика / Viewer)?</summary><p>Нет. Атлас (просмотрщик / Viewer) — один HTML-файл: двойной щелчок, и он открывается в браузере на Windows, macOS или Linux без установки.</p></details><details><summary>Подходит ли модель для Unity и Unreal Engine?</summary><p>Да: GLB и FBX, группы по разделам тела и видам тканей, названия в свойствах объектов. Для приложений и игр с моделью внутри нужна лицензия для приложений.</p></details><details><summary>Можно ли использовать модель в коммерческих целях?</summary><p>Да: стандартная лицензия разрешает рендеры, видео, курсы, презентации и печать, в том числе коммерческие. Для приложений, игр и сайтов с моделью внутри есть отдельная лицензия для приложений: оплата разовая, пакет Complete включён, продаётся на itch.io. Продавать или передавать модель как отдельную 3D-модель нельзя.</p></details><details><summary>Можно ли вернуть покупку?</summary><p>Нет. Это цифровой товар: файлы доступны сразу после оплаты, поэтому возврата нет. Перед покупкой посмотрите видеообзор и прочитайте описание.</p></details><details><summary>Это ветеринарная медицинская модель?</summary><p>Это учебная и справочная модель, не для диагностики и лечения животных. Мягкие ткани схематичны: показывают, где лежит каждая часть, где начинается и кончается и как идут слои.</p></details>
+<p class="credit">Модель построена автором по открытым данным и анатомическим описаниям лабораторной крысы; латынь — по Nomina Anatomica Veterinaria.</p>
+</main>
+<footer class="ap-foot"><a href="../">← Все работы студии</a><span>© 2026 EKLIRIK — Студия цифрового контента EKLIRIK</span><a href="https://t.me/ekLirik19" target="_blank" rel="noopener">Telegram: @ekLirik19</a></footer>
+</div>
+<script>document.addEventListener('play',function(e){document.querySelectorAll('video[controls]').forEach(function(v){if(v!==e.target)v.pause()});var f=e.target.closest('.fv');if(f)f.classList.add('on')},true);document.querySelectorAll('.fv__play').forEach(function(b){b.onclick=function(){b.parentNode.querySelector('video').play()}});document.querySelectorAll('.vtabs button').forEach(function(b){b.onclick=function(){var v=document.getElementById('tourV');v.poster=b.dataset.poster;v.src=b.dataset.src;document.querySelectorAll('.vtabs button').forEach(function(x){x.classList.toggle('on',x===b)});v.play()}});</script>
+<script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');ym(114337925,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script><noscript><div><img src="https://mc.yandex.ru/watch/114337925" style="position:absolute;left:-9999px" alt=""></div></noscript>
+</body>
+</html>
