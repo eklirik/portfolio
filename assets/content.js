@@ -116,7 +116,7 @@ window.CONTENT = {
   // 3D Pro, 2026-12-23: скелет V3, зубы, лягушка, кошка, крыса, свинья — блоки #<id> (app.js renderProModels),
   // страницы <slug>/ (tools/seo_models_new.py); ролика пока нет — картинка (у свиньи — обзор tour_<lg>.mp4)
   proModels: [
-    { id: 'skeleton', itch: 'https://eklirik.itch.io/skeleton-joints-v3', page: { ru: 'skeleton-anatomy/', en: 'skeleton-anatomy/en/' }, media: 'skeleton-anatomy' },
+    { id: 'skeleton', itch: 'https://eklirik.itch.io/skeleton-joints-v3', page: { ru: 'skeleton-anatomy/', en: 'skeleton-anatomy/en/' }, media: 'skeleton-anatomy', video: true, vid: 'tour' },
     { id: 'teeth', itch: 'https://eklirik.itch.io/teeth-and-jaws-3d', page: { ru: 'teeth-anatomy/', en: 'teeth-anatomy/en/' }, media: 'teeth-anatomy' },
     { id: 'frog', itch: 'https://eklirik.itch.io/frog-anatomy-3d', page: { ru: 'frog-anatomy/', en: 'frog-anatomy/en/' }, media: 'frog-anatomy' },
     { id: 'cat', itch: 'https://eklirik.itch.io/cat-anatomy-3d', page: { ru: 'cat-anatomy/', en: 'cat-anatomy/en/' }, media: 'cat-anatomy' },
