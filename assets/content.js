@@ -117,7 +117,7 @@ window.CONTENT = {
   // страницы <slug>/ (tools/seo_models_new.py); ролика пока нет — картинка (у свиньи — обзор tour_<lg>.mp4)
   proModels: [
     { id: 'skeleton', itch: 'https://eklirik.itch.io/skeleton-joints-v3', page: { ru: 'skeleton-anatomy/', en: 'skeleton-anatomy/en/' }, media: 'skeleton-anatomy', video: true, vid: 'tour' },
-    { id: 'teeth', itch: 'https://eklirik.itch.io/teeth-and-jaws-3d', page: { ru: 'teeth-anatomy/', en: 'teeth-anatomy/en/' }, media: 'teeth-anatomy' },
+    { id: 'teeth', itch: 'https://eklirik.itch.io/teeth-and-jaws-3d', page: { ru: 'teeth-anatomy/', en: 'teeth-anatomy/en/' }, media: 'teeth-anatomy', video: true, vid: 'tour' },
     { id: 'frog', itch: 'https://eklirik.itch.io/frog-anatomy-3d', page: { ru: 'frog-anatomy/', en: 'frog-anatomy/en/' }, media: 'frog-anatomy' },
     { id: 'cat', itch: 'https://eklirik.itch.io/cat-anatomy-3d', page: { ru: 'cat-anatomy/', en: 'cat-anatomy/en/' }, media: 'cat-anatomy' },
     { id: 'rat', itch: 'https://eklirik.itch.io/rat-anatomy-3d', page: { ru: 'rat-anatomy/', en: 'rat-anatomy/en/' }, media: 'rat-anatomy' },
