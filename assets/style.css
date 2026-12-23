@@ -536,3 +536,5 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .pcat__row a:hover { border-color: var(--accent); background: rgba(255, 255, 255, .06); }
 @media (max-width: 560px) { .pcat__row b { width: 100%; } .pcat__row a { font-size: 12px; padding: 5px 10px; } }
 
+/* SEO-абзац под описанием модели (2026-12-23) */
+.anat__seo { margin: 10px 0 0; max-width: 760px; font-size: 14px; line-height: 1.55; color: var(--muted, #9aa0aa); }
