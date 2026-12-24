@@ -290,4 +290,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/male-reproductive-system/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/male-reproductive-system/en/"/>
   </url>
+  <url><loc>https://eklirik.com/ent-anatomy/</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/ent-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/ent-anatomy/en/"/>
+  </url>
+  <url><loc>https://eklirik.com/ent-anatomy/en/</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://eklirik.com/ent-anatomy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eklirik.com/ent-anatomy/en/"/>
+  </url>
 </urlset>
