@@ -538,3 +538,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 
 /* SEO-абзац под описанием модели (2026-12-23) */
 .anat__seo { margin: 10px 0 0; max-width: 760px; font-size: 14px; line-height: 1.55; color: var(--muted, #9aa0aa); }
+
+/* SEO-статья перед двигателями (2026-12-24) */
+.anat__article { max-width: 900px; margin: 56px auto 24px; padding: 28px 32px; border-radius: 18px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.07); line-height: 1.65; color: var(--muted, #b4b9c2); }
+.anat__article h2 { font-size: 26px; margin: 0 0 14px; color: var(--text, #fff); }
+.anat__article h3 { font-size: 18px; margin: 22px 0 8px; color: var(--text, #fff); }
+.anat__article p { margin: 0 0 10px; }
+.anat__article a { color: var(--accent, #ff7a1a); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 600px) { .anat__article { padding: 20px 18px; } .anat__article h2 { font-size: 21px; } }
