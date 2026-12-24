@@ -299,10 +299,20 @@
   let an3i = 0, an3timer = 0;
   function renderAnatomy3() {
     const A = C.anatomy3, box = $('#an3Thumbs'), img = $('#an3Img');
-    if (!A || !box) return;
+    if (!A) return;
     const bb = $('#an3Btns'), page = A.page ? (A.page[lang] || A.page.ru) : '';
     if (bb) bb.innerHTML = (page ? `<a class="btn btn--accent anat__more" href="${esc(page)}">${esc(t('anat_more'))}</a>` : '')
       + `<a class="btn ${page ? 'btn--ghost' : 'btn--accent'}" href="${esc(A.itch)}" target="_blank" rel="noopener">${esc(t('anat_buy_itch'))}</a>`;
+    // 2026-12-24: промо-ролик V3 вместо кадров (RU / EN по языку сайта)
+    const pv = $('#an3Promo');
+    if (pv && A.media) {
+      const src = `media/${A.media}/tour_${lang}.mp4`;
+      pv.poster = `media/${A.media}/tour_${lang}.jpg`;
+      pv.dataset.src = src;
+      if (pv.getAttribute('src') && pv.getAttribute('src') !== src) { pv.src = src; const p = pv.play(); if (p) p.catch(() => {}); }
+      return;
+    }
+    if (!box) return;
     const names = t('an3_shots'), btns = [...box.querySelectorAll('button')];
     const show = (i) => {
       an3i = i;

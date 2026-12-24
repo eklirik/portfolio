@@ -25,9 +25,10 @@ window.CONTENT = {
     itch: 'https://eklirik.itch.io/muscle-anatomy-3d-v2',
     page: { ru: 'muscle-anatomy-v2/', en: 'muscle-anatomy-v2/en/' },
   },
-  // 3D: анатомия мышц, версия 3 (eklirik\ANATOMY_V3) — короткий блок #anatomy3, кадры media/anatomy/v3; страница muscle-anatomy-v3/ (tools/seo_models.py).
+  // 3D: анатомия мышц, версия 3 (eklirik\ANATOMY_V3) — короткий блок #anatomy3: с 2026-12-24 промо-ролик media/muscle-anatomy-v3/tour_<lang>
+  // (раньше кадры media/anatomy/v3); страница muscle-anatomy-v3/ (tools/seo_models.py).
   // Цен на сайте нет нигде (слово автора 2026-12-14): они меняются на площадках
-  anatomy3: { itch: 'https://eklirik.itch.io/muscle-anatomy-v3', page: { ru: 'muscle-anatomy-v3/', en: 'muscle-anatomy-v3/en/' }, shots: ['torso', 'head', 'joints', 'back'] },
+  anatomy3: { itch: 'https://eklirik.itch.io/muscle-anatomy-v3', page: { ru: 'muscle-anatomy-v3/', en: 'muscle-anatomy-v3/en/' }, media: 'muscle-anatomy-v3', shots: ['torso', 'head', 'joints', 'back'] },
   // 3D: внутренние органы (Internal Organs 3D)
   organs: {
     itch: 'https://eklirik.itch.io/internal-organs-3d',
