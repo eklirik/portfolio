@@ -140,7 +140,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02
 .pack__media { position: relative; display: block; aspect-ratio: 504 / 400; background: #1d4a52; overflow: hidden; }
 .packs--hr { grid-template-columns: repeat(4, 1fr); }
 .packs--hr .pack__media { background: #2a0b0b; }
-@media (max-width: 1100px) { .packs--hr { grid-template-columns: repeat(2, 1fr); } }
+/* хоррор + собаки + кошки — 4 в ряд до 860px (2026-12-24) */
 .pack__media img, .pack__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pack__media video { opacity: 0; transition: opacity .35s; }
 .pack.playing .pack__media video { opacity: 1; }

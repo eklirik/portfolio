@@ -119,7 +119,7 @@
       const a = n % 10, b = n % 100;
       return a === 1 && b !== 11 ? ru[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? ru[1] : ru[2];
     };
-    const meta = `${p.chars} ${plural(p.chars, ['персонаж', 'персонажа', 'персонажей'], t('pk_chars'))}`
+    const meta = p.meta ? L(p.meta) : `${p.chars} ${plural(p.chars, ['персонаж', 'персонажа', 'персонажей'], t('pk_chars'))}`
       + (p.models ? ` · ${p.models.toLocaleString(lang === 'ru' ? 'ru-RU' : 'en-US')} ${plural(p.models, ['модель', 'модели', 'моделей'], t('pk_models'))}` : '');
     return `
       <article class="pack reveal" style="transition-delay:${(i % 3) * 60}ms">
@@ -130,7 +130,7 @@
         <div class="pack__body">
           <div><span class="pack__name">${esc(name)}</span><span class="pack__meta">${esc(meta)}</span></div>
           <div class="pack__links">
-            <button class="pack__btn" type="button" data-concepts="${src}-concepts.webp">${esc(t('pk_concepts'))}</button>
+            <button class="pack__btn" type="button" data-concepts="${src}-concepts.webp">${esc(p.clabel ? L(p.clabel) : t('pk_concepts'))}</button>
             <a class="pack__btn pack__btn--acc" href="${esc(p.url)}" target="_blank" rel="noopener">itch.io ↗</a>
           </div>
         </div>

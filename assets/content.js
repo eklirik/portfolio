@@ -571,7 +571,7 @@ window.CONTENT = {
       sec3d_k: '02 — 3D', sec3d_t: '3D-персонажи',
       sec3d_d: 'Готовые к игре персонажи для Roblox, Unity, Unreal и Godot: скелет, анимации, текстуры и четыре стиля у каждого, GLB и FBX. Все модели собраны в паки — смотрите анимацию, концепты и описание на itch.io.',
       br_t: 'Брейнроты: 66 персонажей', br_d: '2 пака уникальных моделей: каждый персонаж в четырёх стилях, 13–15 анимаций. И 2 сета Ready to Roblox: оригинал и 14 мутаций в трёх стилях.',
-      hr_t: 'Хоррор-монстры: 45 персонажей', hr_d: '2 пака монстров для хоррор-игр и Roblox: 8 анимаций и 4 стиля у каждого.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_models: 'моделей', m_pack: 'Где купить', m_pack_u: 'Пак на itch.io', m_pack_r: 'Версия для Roblox', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
+      hr_t: 'Хоррор-монстры, собаки и кошки', hr_d: '2 пака монстров для хоррор-игр и Roblox (8 анимаций, 4 стиля) и паки по 30 пород собак и кошек: детальная, low poly и Roblox-версия.', pk_vol: 'Пак', pk_chars: 'персонажей', pk_models: 'моделей', m_pack: 'Где купить', m_pack_u: 'Пак на itch.io', m_pack_r: 'Версия для Roblox', pk_concepts: 'Концепты', pk_itch: 'Смотреть на itch.io', pk_close: 'Закрыть',
       secbrand_k: '03 — Брендинг', secbrand_t: 'Фирменный стиль и логотипы',
       secbrand_d: 'Знак, цвет, типографика и все носители: от визитки и упаковки до формы и мерча. Откройте любой борд, чтобы рассмотреть детали.',
       secgames_k: '04 — Игры', secgames_t: 'Игры в Roblox',
@@ -942,7 +942,7 @@ window.CONTENT = {
       sec3d_k: '02 — 3D', sec3d_t: '3D characters',
       sec3d_d: 'Game-ready characters for Roblox, Unity, Unreal and Godot: skeleton, animations, textures and four styles each, GLB and FBX. All models come in packs — see the animation, concepts and details on itch.io.',
       br_t: 'Brainrots: 66 characters', br_d: '2 Unique packs: every character in four styles with 13–15 animations. And 2 Ready to Roblox sets: the original plus 14 mutations in three styles.',
-      hr_t: 'Horror monsters: 45 characters', hr_d: '2 packs of monsters for horror games and Roblox: 8 animations and 4 styles each.', pk_vol: 'Pack', pk_chars: 'characters', pk_models: 'models', m_pack: 'Where to buy', m_pack_u: 'Pack on itch.io', m_pack_r: 'Roblox edition', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
+      hr_t: 'Horror monsters, dogs and cats', hr_d: '2 monster packs for horror games and Roblox (8 animations, 4 styles) and packs of 30 dog and cat breeds: detailed, low poly and Roblox versions.', pk_vol: 'Pack', pk_chars: 'characters', pk_models: 'models', m_pack: 'Where to buy', m_pack_u: 'Pack on itch.io', m_pack_r: 'Roblox edition', pk_concepts: 'Concepts', pk_itch: 'View on itch.io', pk_close: 'Close',
       secbrand_k: '03 — Branding', secbrand_t: 'Brand identity & logos',
       secbrand_d: 'Mark, colour, typography and every touchpoint, from business cards and packaging to uniforms and merch. Open any board to see the details.',
       secgames_k: '04 — Games', secgames_t: 'Roblox games',
@@ -1064,6 +1064,9 @@ window.CONTENT = {
     horror: [
       { id: 'hr2', chars: 23, name: { ru: 'Жуткие существа', en: 'Creepy creatures' }, url: 'https://eklirik.itch.io/horror-3d-models-creepy-creatures' },
       { id: 'hr1', chars: 22, name: { ru: 'Монстры', en: 'Monsters' }, url: 'https://eklirik.itch.io/horror-3d-models-monsters' },
+      // 2026-12-24: паки реалистичных собак и кошек — в той же строке, что хоррор
+      { id: 'dogs', chars: 30, name: { ru: '30 собак 3D', en: '30 Dogs 3D' }, meta: { ru: '30 пород · 8 движений', en: '30 breeds · 8 moves' }, clabel: { ru: 'Породы', en: 'Breeds' }, url: 'https://eklirik.itch.io/30-dogs-3d' },
+      { id: 'cats', chars: 30, name: { ru: '30 кошек 3D', en: '30 Cats 3D' }, meta: { ru: '30 пород · 8 движений', en: '30 breeds · 8 moves' }, clabel: { ru: 'Породы', en: 'Breeds' }, url: 'https://eklirik.itch.io/30-cats-3d' },
     ],
   },
 
